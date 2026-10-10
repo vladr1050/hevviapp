@@ -1,0 +1,106 @@
+{#
+# Server-rendered SEO landing (Latvian). Keep crawlable HTML outside React islands.
+#}
+<!DOCTYPE html>
+<html lang="{{ lang|default('lv') }}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <meta name="description" content="{{ meta_description }}">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <link rel="canonical" href="{{ canonical }}">
+    {% for item in hreflang|default([]) %}
+        <link rel="alternate" hreflang="{{ item.lang }}" href="{{ item.href }}">
+    {% endfor %}
+    <meta property="og:type" content="{{ og_type|default('website') }}">
+    <meta property="og:site_name" content="Hevvi">
+    <meta property="og:title" content="{{ title }}">
+    <meta property="og:description" content="{{ meta_description }}">
+    <meta property="og:url" content="{{ canonical }}">
+    <meta property="og:locale" content="lv_LV">
+    <meta name="theme-color" content="#D7FF01">
+    <link rel="icon" href="{{ asset('favicon/favicon.ico') }}" sizes="any">
+    <link rel="icon" href="{{ asset('favicon/favicon.svg') }}" type="image/svg+xml">
+    {% include 'public/_google_analytics.html.twig' %}
+    {{ encore_entry_link_tags('app') }}
+    <style>
+        :root { color-scheme: light; }
+        body { margin: 0; background: #f3f3f3; color: #111; font-family: Instrument_Sans, system-ui, sans-serif; }
+        a { color: inherit; }
+        .wrap { max-width: 880px; margin: 0 auto; padding: 24px 20px 64px; }
+        .top { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 20px; }
+        .logo { font-weight: 700; font-size: 22px; text-decoration: none; }
+        .nav { display: flex; flex-wrap: wrap; gap: 14px; font-size: 14px; }
+        .card { background: #fff; border-radius: 28px; padding: 28px 24px; }
+        h1 { margin: 0 0 12px; font-size: clamp(1.8rem, 4vw, 2.4rem); line-height: 1.15; }
+        .intro { margin: 0 0 24px; font-size: 1.05rem; line-height: 1.55; color: #333; }
+        h2 { margin: 28px 0 10px; font-size: 1.25rem; }
+        p { margin: 0; line-height: 1.6; color: #333; }
+        .cta { display: inline-block; margin-top: 28px; background: #111; color: #D7FF01; text-decoration: none; padding: 14px 18px; border-radius: 999px; font-weight: 600; }
+        .related { margin-top: 36px; }
+        .related ul { padding-left: 18px; margin: 10px 0 0; }
+        .related li { margin: 6px 0; }
+        .muted { color: #666; font-size: 14px; margin-top: 28px; }
+    </style>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": {{ h1|json_encode|raw }},
+        "provider": {
+            "@type": "Organization",
+            "name": "Hevvi",
+            "url": "https://www.hevvi.app/",
+            "telephone": "+37126166597",
+            "email": "support@hevvi.app",
+            "areaServed": "LV"
+        },
+        "areaServed": {
+            "@type": "Country",
+            "name": "Latvia"
+        },
+        "description": {{ meta_description|json_encode|raw }},
+        "url": {{ canonical|json_encode|raw }}
+    }
+    </script>
+</head>
+<body>
+    <div class="wrap">
+        <header class="top">
+            <a class="logo" href="/">Hevvi</a>
+            <nav class="nav" aria-label="Galvenā navigācija">
+                <a href="/">Sākums</a>
+                <a href="/registration">Reģistrācija</a>
+                <a href="/login">Pieslēgties</a>
+                <a href="tel:+37126166597">+371 26166597</a>
+            </nav>
+        </header>
+
+        <article class="card">
+            <h1>{{ h1 }}</h1>
+            <p class="intro">{{ intro }}</p>
+
+            {% for section in sections %}
+                <h2>{{ section.h2 }}</h2>
+                <p>{{ section.body }}</p>
+            {% endfor %}
+
+            <a class="cta" href="/registration">{{ cta_label }}</a>
+
+            {% if related is defined and related|length %}
+                <section class="related" aria-label="Saistītās lapas">
+                    <h2>Saistītie pakalpojumi</h2>
+                    <ul>
+                        {% for item in related %}
+                            <li><a href="/lv/{{ item.slug }}">{{ item.title }}</a></li>
+                        {% endfor %}
+                    </ul>
+                </section>
+            {% endif %}
+
+            <p class="muted">Hevvi — smago un palešu kravu piegāde Latvijā. Atbalsts: <a href="mailto:support@hevvi.app">support@hevvi.app</a></p>
+        </article>
+    </div>
+</body>
+</html>

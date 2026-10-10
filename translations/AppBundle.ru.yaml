@@ -6,7 +6,8 @@ invoice:
 
 # Заголовок вкладки браузера (публичный сайт)
 public_site:
-    browser_title: hevvi
+    browser_title: Hevvi
+    meta_description: 'Доставка паллетных и тяжёлых грузов по Латвии с Hevvi — прозрачная цена, до 48 часов.'
 
 action:
     notification_replay:         Повторить отправку

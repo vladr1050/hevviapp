@@ -48,7 +48,7 @@ class PublicController extends AbstractController
     public function login(): Response
     {
         return $this->render('public/user/pages/login.html.twig', [
-            'title' => 'Dashboard',
+            'title' => 'Login | Hevvi',
         ]);
     }
 
@@ -56,7 +56,7 @@ class PublicController extends AbstractController
     public function registration(): Response
     {
         return $this->render('public/user/pages/registration.html.twig', [
-            'title' => 'Dashboard',
+            'title' => 'Registration | Hevvi',
         ]);
     }
 

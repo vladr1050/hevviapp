@@ -160,6 +160,10 @@ export const LandingPage: FC<LandingProps> = ({ device }) => {
 					<div className={styles.footerLinks}>
 						<a href="tel:+37126166597">+371 26166597</a>
 						<a href="mailto:support@hevvi.app">support@hevvi.app</a>
+						<a href="/lv/paletu-piegade">Palešu piegāde</a>
+						<a href="/lv/palesu-parvadajumi">Palešu pārvadājumi</a>
+						<a href="/lv/kravu-piegade-latvija">Kravu piegāde</a>
+						<a href="/lv/nestandarta-kravu-piegade">Nestandarta kravas</a>
 						<button type="button" className={styles.footerTerms} onClick={() => setTermsOpen(true)}>
 							Terms &amp; Conditions
 						</button>

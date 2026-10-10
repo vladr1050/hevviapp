@@ -1,12 +1,49 @@
 {#
 # Public marketing landing (waiting-list funnel entry point).
 # Mobile layout is supported; do not replace with the desktop-only beta stub.
+# Crawlable copy below helps search engines when JS islands are delayed.
 #}
 {% extends 'public/base.html.twig' %}
 
 {% set allow_mobile = true %}
 
+{% block title %}Hevvi — cargo delivery in Latvia in 48 hours{% endblock %}
+{% block og_title %}Hevvi — cargo delivery in Latvia in 48 hours{% endblock %}
+{% block meta_description %}
+    <meta name="description" content="Order 100kg+ pallet and heavy cargo delivery anywhere in Latvia with Hevvi — transparent price, delivery in up to 48 hours. Palešu piegāde un kravu piegāde Latvijā.">
+{% endblock %}
+{% block og_description %}Order 100kg+ pallet and heavy cargo delivery anywhere in Latvia with Hevvi — transparent price, delivery in up to 48 hours.{% endblock %}
+
+{% block head_extra %}
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Hevvi",
+        "url": "https://www.hevvi.app/",
+        "telephone": "+37126166597",
+        "email": "support@hevvi.app",
+        "areaServed": "LV",
+        "description": "Heavy and pallet cargo delivery across Latvia in up to 48 hours."
+    }
+    </script>
+{% endblock %}
+
 {% block body %}
+    <noscript>
+        <main style="max-width:880px;margin:24px auto;padding:0 16px;font-family:system-ui,sans-serif;">
+            <h1>Heavy cargo, delivered in 48 hours</h1>
+            <p>Order 100kg+ cargo anywhere in Latvia — as easy as booking a taxi ride. Hevvi is built for pallet and heavy shipments, not only small parcels.</p>
+            <h2>Latviešu valodā</h2>
+            <ul>
+                <li><a href="/lv/paletu-piegade">Palešu piegāde</a></li>
+                <li><a href="/lv/palesu-parvadajumi">Palešu pārvadājumi</a></li>
+                <li><a href="/lv/kravu-piegade-latvija">Kravu piegāde Latvijā</a></li>
+                <li><a href="/lv/nestandarta-kravu-piegade">Nestandarta kravu piegāde</a></li>
+            </ul>
+            <p><a href="/registration">Get early access / Reģistrācija</a></p>
+        </main>
+    </noscript>
     <div
         data-react-island="LandingPage"
         data-props='{{ { device: app.request.cookies.get('device') }|json_encode|e('html_attr') }}'
