@@ -142,8 +142,9 @@ RUN if [ "$APP_MODE" = "dev" ]; then \
 # Копируем package.json для кеширования слоев
 COPY package.json package-lock.json ./
 
-# Устанавливаем Node.js зависимости
-RUN npm install --frozen-lockfile
+# npm ci ставит зависимости строго по package-lock.json.
+# Флаг --frozen-lockfile есть у yarn, npm 11 его не принимает.
+RUN npm ci
 
 # Копируем webpack конфиг
 COPY webpack.config.js ./

@@ -38,17 +38,21 @@ jobs:
           DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
         run: |
           RSYNC_TARGET="${DEPLOY_USER}@${DEPLOY_HOST}:${DEPLOY_PATH}/"
+          # --delete снимает с сервера файлы, которых нет в git.
+          # Исключения ниже — runtime-данные: их нет в checkout, и без exclude rsync их сотрёт.
           rsync -az --delete \
             -e "ssh -i $HOME/.ssh/deploy_key -o IdentitiesOnly=yes" \
             --exclude='.git' \
+            --exclude='vendor' \
             --exclude='node_modules' \
             --exclude='public/build' \
-            --exclude='var/storage/' \
-            --exclude='var/invoices/' \
-            --exclude='var/cache/*' \
-            --exclude='var/log/*' \
+            --exclude='public/bundles' \
+            --exclude='public/uploads' \
+            --exclude='var' \
+            --exclude='docker/dumps' \
             --exclude='.env' \
             --exclude='.env.local' \
+            --exclude='.env.*.local' \
             --exclude='config/jwt/*.pem' \
             --exclude='.DS_Store' \
             ./ "$RSYNC_TARGET"
@@ -63,6 +67,7 @@ jobs:
             -i "$HOME/.ssh/deploy_key" -o IdentitiesOnly=yes \
             "${DEPLOY_USER}@${DEPLOY_HOST}" \
             "cd ${DEPLOY_PATH} && export COMPOSE_FILE=compose.yaml:compose.prod.yaml && \
+              docker compose exec -T php composer install --no-dev --optimize-autoloader --no-interaction && \
               docker compose build php && \
               docker compose up -d --force-recreate php nginx && \
               for i in 1 2 3 4 5 6 7 8 9 10; do \
@@ -78,4 +83,4 @@ jobs:
               docker compose restart php nginx && \
               sleep 3 && \
               docker compose exec -T php php bin/console cache:warmup --env=prod && \
-              docker compose exec -T php sh -c 'chown -R www-data:www-data /var/www/app/var/cache /var/www/app/var/log && chmod -R ug+rwX /var/www/app/var/cache /var/www/app/var/log'"
+              docker compose exec -T php sh -c 'mkdir -p /var/www/app/var/cache /var/www/app/var/log && chown -R www-data:www-data /var/www/app/var/cache /var/www/app/var/log && chmod -R ug+rwX /var/www/app/var/cache /var/www/app/var/log'"

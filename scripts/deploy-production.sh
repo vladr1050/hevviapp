@@ -23,14 +23,17 @@ if [[ "${SKIP_RSYNC:-0}" != "1" ]]; then
   echo "==> rsync (excluding .env, node_modules, .git)..."
   rsync -az \
     --exclude='.git' \
+    --exclude='vendor' \
     --exclude='node_modules' \
     --exclude='public/build' \
-    --exclude='var/storage/' \
-    --exclude='var/invoices/' \
-    --exclude='var/cache/*' \
-    --exclude='var/log/*' \
+    --exclude='public/bundles' \
+    --exclude='public/uploads' \
+    --exclude='var' \
+    --exclude='docker/dumps' \
     --exclude='.env' \
     --exclude='.env.local' \
+    --exclude='.env.*.local' \
+    --exclude='config/jwt/*.pem' \
     --exclude='.DS_Store' \
     ./ "${DEPLOY_HOST}:${DEPLOY_PATH}/"
 else
