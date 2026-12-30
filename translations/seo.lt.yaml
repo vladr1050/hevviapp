@@ -12,6 +12,7 @@ cta:
     quote: Gauti kainą
 
 footer:
+    team: Hevvi operacijų komanda
     services: Paslaugos
     pallet_delivery: Palečių pristatymas
     pallet_transport: Palečių pervežimas
@@ -34,10 +35,10 @@ service:
             text: 'Viena ar kelios paletės: kaina iškart, paėmimas per 24 val., pristatymas per 48 val.'
         pallet_transport:
             title: Palečių pervežimas
-            text: 'Įmonėms, kurios paletes siunčia dažnai: kabinetas, statusai ir viena Hevvi sąskaita.'
+            text: 'Įmonėms, kurios paletes siunčia dažnai: kliento paskyra, užsakymų būsenos ir viena Hevvi sąskaita.'
         cargo_delivery:
             title: Krovinių pristatymas
-            text: 'Sunkūs kroviniai nuo 45 kg iki 32 t Lietuvoje, taip pat tarp LV, LT ir EE.'
+            text: 'Sunkūs kroviniai nuo 45 kg iki 32 t Lietuvoje, Latvijoje ir Estijoje, šalių viduje ir tarp jų.'
         oversized_cargo:
             title: Nestandartiniai kroviniai
             text: 'Paletė virš %weight% kg ar %height% cm, nestandartinis pagrindas arba krovinys be paletės.'
@@ -65,7 +66,7 @@ pages:
               text: 'Standartinei paletei kaina parodoma iškart.'
             - title: Patvirtinkite užsakymą
               text: 'Po patvirtinimo paėmimas per 24 val.'
-            - title: Gaukite pristatymą
+            - title: Gaukite siuntą
               text: 'Per 48 val. po paėmimo.'
         facts:
             - label: Paletės
@@ -84,7 +85,7 @@ pages:
             - title: Palečių kiekis
               text: 'Kiek palečių yra vienoje siuntoje.'
             - title: Svoris ir aukštis
-              text: 'Paletės svoris ir aukštis veikia skaičiavimą.'
+              text: 'Paletės svoris ir aukštis turi įtakos kainai.'
             - title: Maršrutas LV/LT/EE
               text: 'Paėmimo ir pristatymo šalys.'
             - title: Adresai ir prieiga
@@ -100,28 +101,28 @@ pages:
               a: 'Paėmimas per 24 val. po patvirtinimo, pristatymas per 48 val. po paėmimo.'
             - q: 'Kur vežate paletes?'
               a: 'Lietuvoje, Latvijoje ir Estijoje, šalių viduje ir tarp jų.'
-            - q: 'Ar vežate ADR ir temperatūrinius krovinius?'
+            - q: 'Ar vežate pavojingus krovinius (ADR) ir krovinius, kuriems reikia palaikyti tam tikrą temperatūrą?'
               a: 'Ne.'
     pallet_transport:
         visual: status
         title: 'Palečių pervežimas įmonėms | Hevvi'
-        description: 'Palečių pervežimas įmonėms, kurios paletes siunčia dažnai: greitas užsakymas kabinete, viena Hevvi sąskaita, statusai ir sąskaita pagal susitarimą.'
+        description: 'Palečių pervežimas įmonėms, kurios paletes siunčia dažnai: greitas užsakymas kliento paskyroje, viena Hevvi sąskaita, užsakymų būsenos ir sąskaita pagal susitarimą.'
         h1: Palečių pervežimas
-        lead: 'Įmonėms, kurios paletes siunčia dažnai: greitas užsakymas kabinete, apmokėjimas sąskaita pagal susitarimą, viena Hevvi sąskaita ir matomi užsakymų statusai.'
+        lead: 'Įmonėms, kurios paletes siunčia dažnai: greitas užsakymas kliento paskyroje, mokėjimas pagal sąskaitą iš anksto susitarus, viena Hevvi sąskaita ir matomos užsakymų būsenos.'
         chips:
             - 'Greitas užsakymas'
             - 'Viena Hevvi sąskaita'
-            - 'Statusai kabinete'
+            - 'Užsakymų būsenos kliento paskyroje'
             - 'LV/LT/EE'
         steps:
             - title: Sukurkite užsakymą
               text: 'Paletės, svoris, adresai.'
             - title: Gaukite kainą
-              text: 'Iškart standartinėms paletėms arba iš vadybininko.'
+              text: 'Standartinių palečių kainą sužinosite iškart, kitų krovinių kainą pateiks vadybininkas.'
             - title: Patvirtinkite ir sekite
-              text: 'Statusas matomas nuo paėmimo iki pristatymo.'
-            - title: Gaukite pristatymą ir vieną Hevvi sąskaitą
-              text: 'Po pristatymo lieka viena Hevvi sąskaita už paslaugą.'
+              text: 'Būsena matomas nuo paėmimo iki pristatymo.'
+            - title: Gaukite siuntą ir vieną Hevvi sąskaitą
+              text: 'Hevvi išrašo vieną sąskaitą už kiekvieną užsakymą ir išsiunčia ją el. paštu.'
         facts:
             - label: Tipas
               value: 'Įmonėms'
@@ -131,8 +132,8 @@ pages:
               value: 'Sąskaita pagal susitarimą'
             - label: Atsiskaitymas
               value: 'Viena Hevvi sąskaita'
-            - label: Statusas
-              value: 'Statusas kabinete'
+            - label: Būsena
+              value: 'Būsena kliento paskyroje'
             - label: Geografija
               value: 'LV, LT, EE'
         price_items:
@@ -146,23 +147,23 @@ pages:
               text: 'Standartinei paletei kaina gali būti iškart; nestandartinei — iš vadybininko.'
         faq:
             - q: 'Ar Hevvi tinka įmonėms, kurios paletes siunčia dažnai?'
-              a: 'Taip. Kiekvieną siuntą įforminate kabinete, o užsakymų sąrašas su statusais yra vienoje vietoje. Sąskaitą Hevvi išrašo kiekvienam užsakymui ir išsiunčia el. paštu.'
+              a: 'Taip. Kiekvieną siuntą įforminate kliento paskyroje, o užsakymų sąrašas su būsenomis yra vienoje vietoje. Sąskaitą Hevvi išrašo kiekvienam užsakymui ir išsiunčia el. paštu.'
             - q: 'Ar įmonė gali mokėti pagal sąskaitą?'
               a: 'Taip, pagal susitarimą.'
             - q: 'Ar bus viena sąskaita?'
               a: 'Taip, Hevvi išrašo vieną sąskaitą už paslaugą.'
-            - q: 'Ar galima sekti statusą?'
+            - q: 'Ar galima sekti būseną?'
               a: 'Taip, nuo paėmimo iki pristatymo.'
             - q: 'Kokie maršrutai tinka?'
               a: 'Sandėlis–parduotuvė, sandėlis–klientas, taip pat tarp LV, LT ir EE.'
-            - q: 'Ar vežate ADR ir temperatūrinius krovinius?'
+            - q: 'Ar vežate pavojingus krovinius (ADR) ir krovinius, kuriems reikia palaikyti tam tikrą temperatūrą?'
               a: 'Ne.'
     cargo_delivery:
         visual: trucks
         title: 'Krovinių pristatymas iki 32 t — LV, LT, EE | Hevvi'
-        description: 'Sunkių krovinių pristatymas nuo 45 kg iki 32 t: statybinės medžiagos, įranga, baldai. Lietuvoje, taip pat tarp LV, LT ir EE.'
+        description: 'Sunkių krovinių pristatymas nuo 45 kg iki 32 t: statybinės medžiagos, įranga, baldai. Lietuvoje, Latvijoje ir Estijoje, šalių viduje ir tarp jų.'
         h1: Krovinių pristatymas
-        lead: 'Sunkūs kroviniai nuo 45 kg iki 32 t — paletės, statybinės medžiagos, įranga ir baldai. Lietuvoje, taip pat tarp LV, LT ir EE.'
+        lead: 'Sunkūs kroviniai nuo 45 kg iki 32 t — paletės, statybinės medžiagos, įranga ir baldai. Lietuvoje, Latvijoje ir Estijoje, šalių viduje ir tarp jų.'
         chips:
             - '45 kg–32 t'
             - 'Ne tik paletės'
@@ -172,10 +173,10 @@ pages:
             - title: Aprašykite krovinį
               text: 'Tipas, svoris, matmenys ir adresai.'
             - title: Gaukite kainą
-              text: 'Iškart arba iš vadybininko, jei krovinys nestandartinis.'
+              text: 'Standartinių palečių kaina pateikiama iškart; kitais atvejais kainą parengia vadybininkas.'
             - title: Patvirtinkite užsakymą
               text: 'Paėmimas per 24 val. po patvirtinimo.'
-            - title: Gaukite pristatymą
+            - title: Gaukite siuntą
               text: 'Per 48 val. po paėmimo.'
         facts:
             - label: Svoris
@@ -183,7 +184,7 @@ pages:
             - label: Kroviniai
               value: 'Paletės, statybinės medžiagos, įranga, baldai'
             - label: Geografija
-              value: 'Lietuvoje, taip pat tarp LV, LT ir EE'
+              value: 'Lietuvoje, Latvijoje ir Estijoje, šalių viduje ir tarp jų'
             - label: Paėmimas
               value: 'Per 24 val. po patvirtinimo'
             - label: Terminas
@@ -196,21 +197,21 @@ pages:
             - title: Gabaritai ir pakuotė
               text: 'Matmenys ir kaip krovinys paruoštas vežti.'
             - title: Maršrutas
-              text: 'Lietuvoje, taip pat tarp LV, LT ir EE.'
+              text: 'Lietuvoje, Latvijoje ir Estijoje, šalių viduje ir tarp jų.'
             - title: Pakrovimas ir prieiga
               text: 'Kaip krovinį galima paimti ir iškrauti.'
         faq:
             - q: 'Ar vežate tik paletes?'
               a: 'Ne. Vežame sunkius krovinius nuo 45 kg iki 32 t, taip pat statybines medžiagas, įrangą ir baldus.'
             - q: 'Kur vyksta pristatymas?'
-              a: 'Lietuvoje, taip pat tarp LV, LT ir EE.'
+              a: 'Lietuvoje, Latvijoje ir Estijoje, šalių viduje ir tarp jų.'
             - q: 'Koks didžiausias svoris?'
               a: 'Iki 32 t.'
             - q: 'Kaip greitai pristatote?'
               a: 'Paėmimas per 24 val. po patvirtinimo, pristatymas per 48 val. po paėmimo.'
             - q: 'Kada kainą pateikia vadybininkas?'
               a: 'Jei krovinys nėra standartinė paletė arba maršruto negalima įkainoti automatiškai.'
-            - q: 'Ar vežate ADR ir temperatūrinius krovinius?'
+            - q: 'Ar vežate pavojingus krovinius (ADR) ir krovinius, kuriems reikia palaikyti tam tikrą temperatūrą?'
               a: 'Ne.'
     oversized_cargo:
         visual: form
@@ -257,7 +258,7 @@ pages:
         faq:
             - q: 'Kas yra nestandartinis krovinys?'
               a: 'Paletė virš %weight% kg ar %height% cm, nestandartinis pagrindas arba krovinys be paletės.'
-            - q: 'Ar kaina gali būti iškart?'
+            - q: 'Ar kainą galima sužinoti iškart?'
               a: 'Ne. Nestandartiniam kroviniui kainą visada parengia vadybininkas.'
             - q: 'Ką pridėti prie užklausos?'
               a: 'Matmenis, svorį, adresus ir krovinio nuotraukas.'
@@ -265,5 +266,5 @@ pages:
               a: 'Paėmimo laiką suderiname patvirtinus kainą.'
             - q: 'Kur vežate nestandartinius krovinius?'
               a: 'Lietuvoje, Latvijoje ir Estijoje.'
-            - q: 'Ar vežate ADR ir temperatūrinius krovinius?'
+            - q: 'Ar vežate pavojingus krovinius (ADR) ir krovinius, kuriems reikia palaikyti tam tikrą temperatūrą?'
               a: 'Ne.'

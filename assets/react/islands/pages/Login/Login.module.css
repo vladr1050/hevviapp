@@ -84,3 +84,43 @@
 		}
 	}
 }
+
+@media (max-width: 767px) {
+	.page {
+		@apply items-start py-6;
+		width: 100%;
+		max-width: 100%;
+		overflow-x: hidden;
+		padding-inline: 16px;
+		box-sizing: border-box;
+	}
+
+	.page .content {
+		grid-template-columns: minmax(0, 1fr);
+		min-height: 0;
+		width: 100%;
+		max-width: 100%;
+		min-width: 0;
+	}
+
+	.page .content .left,
+	.page .content .right {
+		min-width: 0;
+		width: 100%;
+		box-sizing: border-box;
+	}
+
+	.page .content .left {
+		padding: 24px 20px 8px;
+	}
+
+	.page .content .left h1 {
+		font-size: 28px;
+		line-height: 30px;
+	}
+
+	.page .content .right {
+		padding: 24px 20px;
+		gap: 24px;
+	}
+}

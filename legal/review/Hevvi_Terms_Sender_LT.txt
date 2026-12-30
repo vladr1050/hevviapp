@@ -1,0 +1,444 @@
+HEVVI APP BENDROSIOS SĄLYGOS SIUNTĖJAMS
+
+Taikomos tiek juridiniams asmenims (įmonėms), tiek privatiems asmenims
+
+SIA "HEVVI BALTICS" | Įm. kodas 40203769832 | HEVVI BALTICS
+
+SVARBUS PRANEŠIMAS PRIVATIEMS ASMENIMS (VARTOTOJAMS):
+
+Jei esate fizinis asmuo, veikiantis ne savo ūkinės ar profesinės veiklos tikslais (vartotojas), jums taikomos nuostatos, pažymėtos [TIK VARTOTOJAMS], kurios suteikia papildomas teises pagal Vartotojų teisių apsaugos įstatymą. Nuostatos, pažymėtos [TIK ĮMONĖMS], taikomos tik juridiniams asmenims ir komersantams. Nepažymėtos nuostatos taikomos visiems Siuntėjams.
+
+Turinys
+
+Apibrėžtys
+
+Bendrosios sąlygos
+
+Įgaliojimai
+
+Užsakymų pateikimas ir atšaukimas
+
+Vežimo įvykdymo patvirtinimas
+
+Vežimo sauga, atsakomybė ir draudimas
+
+Vėlavimas, prastova, vežimo neįvykdymas
+
+Vežimo mokestis, Hevvi App komisinis atlygis ir kiti mokėjimai
+
+Vežėjų reitingas
+
+Informacija, konfidencialumas, privatumo taisyklės, intelektinė nuosavybė
+
+Vartotojų (privačių asmenų) įstatyminės teisės
+
+Priedas – Mokesčiai ir terminai
+
+1. Apibrėžtys
+
+Administratorius – fizinis asmuo, turintis teisę atstovauti Siuntėjui kaip: (i) jo teisėtas atstovas (valdybos narys, prokūristas ar pan.) – taikoma juridiniams asmenims; (ii) registruojantis Platformoje nurodytas Administratorius; arba (iii) Administratorius, kurį užregistravo kitas Administratorius. Jei Siuntėjas yra privatus asmuo, jis pats veikia Administratoriaus vaidmeniu.
+
+Hevvi App – SIA "HEVVI BALTICS", registracijos numeris Latvijos Respublikos komerciniame registre 40203769832, juridinis adresas: Jaunalstu iela 8, Spilve, Babītes pagasts, LV-2101, Mārupes novads, Latvija, veikianti Hevvi App prekės ženklu.
+
+Hevvi App sutartis – sutartis tarp Hevvi App ir Siuntėjo, sudaroma registruojantis Platformoje, kurią sudaro šios Sąlygos, įskaitant Priedą, registracijos metu nurodyti Siuntėjo duomenys ir specialios sąlygos (jei tokių yra), su visais pakeitimais, kurie gali būti daromi Sąlygose nustatyta tvarka.
+
+Hevvi App komisinis atlygis – atlygis, kurį Siuntėjas moka Hevvi App už kiekvieną Platformoje sudarytą Vežimo sutartį, nustatytas procentais nuo Vežimo mokesčio arba kaip fiksuotas mokestis už Užsakymą.
+
+Krovinys – turtas, dėl kurio vežimo Siuntėjas ir Vežėjas susitarė Platformoje per Hevvi App pagal Sąlygas.
+
+Vadybininkas – fizinis asmuo, kurį Administratorius užregistravo Platformoje kaip Vadybininką. Netaikoma privatiems asmenims.
+
+Siuntėjas – juridinis arba fizinis asmuo (įskaitant privatų asmenį), užregistruotas veiklai Platformoje Siuntėjo statusu ir užsakantis vežimo paslaugą Platformoje. Siuntėjo statusas nesikeičia ir tada, kai vežimas pradedamas pas trečiąjį asmenį.
+
+Sąlygos – šios Hevvi App bendrosios sąlygos siuntėjams ir visi jų pakeitimai.
+
+Užsakymas – prašymas atlikti konkretų vežimą, pateiktas Platformoje.
+
+Vežimo sutartis – sutartis dėl konkretaus vežimo, sudaroma tarp Siuntėjo ir Vežėjo per Platformą šiose Sąlygose nustatyta tvarka.
+
+Papildomi mokėjimai – visi mokėjimai, kuriuos pagal šias Sąlygas Siuntėjas turi mokėti Vežėjui arba atvirkščiai, įskaitant atšaukimo, vėlavimo ir prastovos mokesčius, išskyrus Vežimo mokestį.
+
+Vežimo mokestis – mokestis už vežimo paslaugą, kurį Siuntėjas įsipareigojo sumokėti Vežėjui per Hevvi App pagal Vežimo sutartį.
+
+Vežėjas – komersantas, užregistruotas veiklai Platformoje Vežėjo statusu.
+
+Pristatymo ataskaita – dokumentas, automatiškai sukuriamas Platformoje ir patvirtinantis vežimo įvykdymą bei pagrindinius vežimo metu atliktus veiksmus.
+
+Priedas – Sąlygų priedas, sudarantis neatskiriamą jų dalį.
+
+Platforma – elektroninė Hevvi App informacijos mainų sistema.
+
+Šalis – Hevvi App arba Siuntėjas; Šalys – Hevvi App ir Siuntėjas kartu.
+
+PVM – pridėtinės vertės mokestis, nustatytas pagal Latvijos Respublikos ir ES teisės aktus.
+
+Gavėjas – juridinis arba fizinis asmuo, kurį Siuntėjas Užsakyme nurodė kaip Krovinio gavėją, įskaitant patį Siuntėją.
+
+Vartotojas – Siuntėjas, kuris yra fizinis asmuo ir sudaro Hevvi App sutartį tikslais, nesusijusiais su jo ūkine ar profesine veikla.
+
+2. Bendrosios sąlygos
+
+2.1 Hevvi App sutartis sudaroma nuo momento, kai Siuntėjas užsiregistruoja Platformoje. Hevvi App turi teisę bet kuriam asmeniui atsisakyti registracijos Platformoje, neatskleisdama atsisakymo priežasties.
+
+2.2 Siuntėjas įsipareigoja vykdyti visas pareigas tiek Hevvi App, tiek Vežėjams, kylančias iš Hevvi App sutarties ir Vežimo sutarčių. Įmonės Siuntėjai prisiima visą atsakomybę už visus savo Administratorius, Vadybininkus ir kitus atstovus.
+
+2.3 Hevvi App užtikrina Platformos veikimą kaip informacinės visuomenės paslaugų teikėjas, suteikiantis techninę priemonę Siuntėjams ir Vežėjams Užsakymams pateikti ir akceptuoti (Vežimo sutartims sudaryti), vežimo įvykdymui patvirtinti, atsiskaitymams už vežimo paslaugas ir kitoms Sąlygose numatytoms paslaugoms.
+
+Hevvi App suteikia tik skaitmeninę platformą, jungiančią Siuntėjus su nepriklausomais Vežėjais. Vežimo sutartis sudaroma tiesiogiai tarp Siuntėjo ir Vežėjo. Hevvi App nėra šios sutarties šalis ir neatsako už jos vykdymą.
+
+2.4 Hevvi App informuoja Siuntėją, kad Vežėjai, registruodamiesi Platformoje, prisiima įsipareigojimus Siuntėjui pagal Hevvi App bendrąsias sąlygas vežėjams, tačiau Hevvi App neatsako už Vežėjų įsipareigojimų vykdymą, išskyrus tik Sąlygose aiškiai numatytus atvejus.
+
+2.5 Hevvi App turi teisę bet kuriuo metu keisti Hevvi App sutarties sąlygas, apie esminius pakeitimus informuodama Siuntėją Platformoje arba atskiru pranešimu. Vartotojams esminiai pakeitimai reikalauja pakartotinio akceptavimo, ir Vartotojas gali nutraukti sutartį be baudos, jei akceptavimo neatlieka. Įmonių Siuntėjams esminiai pakeitimai įsigalioja kitą darbo dieną po pranešimo.
+
+2.6 Bet kuri Šalis turi teisę bet kuriuo metu atšaukti Siuntėjo registraciją Platformoje, taip nutraukdama Hevvi App sutartį, neatskleisdama nutraukimo priežasties. Hevvi App sutarties nutraukimas neatleidžia Šalių nuo jau atsiradusių prievolių visiško įvykdymo, įskaitant 10 skyriuje numatytas konfidencialumo pareigas.
+
+2.7 Hevvi App turi teisę sustabdyti paslaugų teikimą, jei Siuntėjas pažeidė Hevvi App sutarties, Vežimo sutarties ar taikomų teisės aktų nuostatas.
+
+2.8 Visiems teisiniams santykiams taikoma Latvijos Respublikos teisė, nepažeidžiant Vartotojo nuolatinės gyvenamosios vietos valstybės privalomų vartotojų teisių apsaugos normų.
+
+2.9 Ginčai tarp Hevvi App ir įmonių Siuntėjų sprendžiami Latvijos Respublikos teismuose pagal Hevvi App juridinį adresą. Vartotojai gali kreiptis į Vartotojų teisių apsaugos centrą (PTAC) arba naudotis alternatyviu ginčų sprendimu (AGS).
+
+2.10 Siuntėjo patvirtinimas
+
+Siuntėjas supranta ir sutinka, kad:
+
+vežimo paslaugą teikia Vežėjas;
+
+Hevvi App veikia tik kaip tarpininkas;
+
+visos su vežimu susijusios rizikos tenka Vežėjui.
+
+2.11 Garantijų nebuvimas
+
+Hevvi App nesuteikia jokių garantijų dėl:
+
+pristatymo laiko;
+
+vežimo kokybės;
+
+Vežėjo veiksmų.
+
+3. Įgaliojimai
+
+3.1 [TIK ĮMONĖMS] Tik Administratoriai turi teisę Siuntėjo vardu sutikti su Hevvi App sutarties pakeitimais, registruoti, šalinti ir keisti Administratorius ir Vadybininkus bei pranešti apie Siuntėjo banko sąskaitos pakeitimą pagal 8.9 punktą. Administratoriai taip pat turi teisę atlikti visas Vadybininkų funkcijas.
+
+3.2 [TIK ĮMONĖMS] Vadybininkai turi teisę Siuntėjo vardu sudaryti ir atšaukti Vežimo sutartis, atstovauti Siuntėjui visais su jų vykdymu susijusiais klausimais, taip pat atlikti kitus 4, 5 ir 7 skyriuose numatytus veiksmus, kiek Vadybininko įgaliojimas Platformoje nėra apribotas.
+
+3.3 Siuntėjas sutinka, kad autentifikacija Platformoje vykdoma tikrinant prisijungimo duomenis, nepriklausomai nuo naudojamo įrenginio ar prieigos būdo (mobili programėlė ar interneto naršyklė). Siuntėjas atsako už tai, kad Platforma būtų naudojama tik iš saugių ir įgaliotų įrenginių, ir įsipareigoja pripažinti privalomais visus veiksmus, atliktus su atitinkamais prisijungimo duomenimis pagal įgaliojimo apimtį. Siuntėjas prisiima visas neteisėtos prieigos prie Platformos rizikas, nepriklausomai nuo naudojamo įrenginio ar prieigos būdo.
+
+3.4 Krovinio perdavimo ir priėmimo tikslais Siuntėjas pripažįsta asmenų identifikavimą pagal šiuos galiojančius dokumentus: (i) pasas; (ii) Latvijos Respublikoje ar kitoje ES valstybėje narėje išduota asmens tapatybės kortelė; (iii) Latvijos Respublikoje ar kitoje ES valstybėje narėje išduotas vairuotojo pažymėjimas.
+
+4. Užsakymų pateikimas ir atšaukimas
+
+4.1 Siuntėjo pateiktas Užsakymas prieinamas visiems Platformoje užregistruotiems Vežėjams, atitinkantiems Užsakyme nurodytus kriterijus (veiklos teritorija, transporto priemonių parametrai, darbo laikas, reitingas ir pan.; Siuntėjas turi teisę nurodyti arba atmesti konkrečius Vežėjus). Iki Užsakymo akceptavimo Siuntėjo tapatybė neatskleidžiama. Užsakymus galima pateikti fiksuotos kainos procedūra.
+
+4.2 Fiksuotos kainos procedūra:
+
+4.2.1 Platformoje gali būti rekomenduojama fiksuota kaina.
+
+4.2.2 Vežimo sutartis sudaroma su tuo Vežėju, kuris pirmasis akceptuoja Užsakymą. Jei per nustatytą laiką nė vienas Vežėjas kainos neakceptavo, Užsakymas netenka galios ir turi būti pateiktas iš naujo.
+
+4.2.3 Jei Siuntėjas Platformoje per nustatytą laiką akceptavo pasiūlymą, Vežimo sutartis yra sudaryta.
+
+4.2.4 Jei keli Vežėjai pasiūlė vienodą kainą ir nepakeitė kitų Užsakymo sąlygų, Vežimo sutartis sudaroma su tuo Vežėju, kuris savo pasiūlytą kainą pateikė anksčiau.
+
+4.3 Vežimo sutartį sudaro atitinkamame Užsakyme nurodytos sąlygos, nustatyta kaina ir 5–8 skyriuose numatytos sąlygos.
+
+4.4 Siuntėjas arba Vežėjas gali atšaukti sudarytą Vežimo sutartį, atlikdamas Priede nustatytus ir (arba) Platformoje nurodytus mokėjimus (priklausomai nuo atšaukimo laiko) arba neatlikdamas mokėjimų, jei tai numatyta Priede. Siuntėjas ir Vežėjas Platformoje gali susitarti dėl kitokio atšaukimo mokesčio.
+
+4.6 [TIK VARTOTOJAMS] Privatus asmuo, pateikęs Užsakymą būsimai datai, turi teisę atšaukti Užsakymą nemokamai likus daugiau kaip 12 valandų iki planuojamo vežimo pradžios. Užsakydamas neatidėliotiną vežimą, Vartotojas aiškiai prašo nedelsiant pradėti paslaugą ir supranta, kad pradėjus vežimą atsisakymo teisė netaikoma. Grąžinimo atveju (pavyzdžiui, atšaukus arba Vežėjui neįvykdžius) Hevvi App grąžina lėšas per 14 dienų į pradinį mokėjimo būdą.
+
+5. Vežimo įvykdymo patvirtinimas
+
+5.1 Krovinio priėmimas vežti ir pristatymas į paskirties vietą, taip pat kiti vežimo etapai fiksuojami Platformos žiniatinklio programėlėje pagal toliau aprašytas taisykles.
+
+Vežėjas neturi teisės gauti apmokėjimo iš Hevvi App už vežimus, kurių įvykdymas nėra tinkamai užfiksuotas Platformos mobiliojoje programėlėje.
+
+5.2 Krovinio priėmimą vežti savo Platformos žiniatinklio programėlėje fiksuoja Vežimo sutartyje nurodytas Vežėjas pagal ten numatytus nurodymus.
+
+5.3 Krovinio pristatymą į paskirties vietą Platformos žiniatinklio programėlėje fiksuoja Vežimo sutartyje nurodytas Vežėjas ir (arba) Gavėjo atstovas ir (arba) Siuntėjas pagal programėlėje nurodytus nurodymus.
+
+5.4 Siuntėjo patvirtinimas:
+
+5.4.1 Dėl Krovinio pristatymo į paskirties vietą Siuntėjas įsitikina savarankiškai susisiekdamas su Gavėju ir patvirtina tai Platformos žiniatinklio programėlėje. Siuntėjo patvirtinimo Platformoje pakanka.
+
+5.4.2 Jei krovinys pristatytas ir Vežėjas bandė patvirtinti pristatymą, bet Siuntėjas Platformoje patvirtinimo neatliko, Siuntėjo vėlavimas laikomas prastova priimant Krovinį.
+
+5.5 Popierinės formos aktas (važtaraštis):
+
+5.5.1 Krovinio pristatymą popierinės formos akte fiksuoja Vairuotojas ir Gavėjo atstovas, įrašydami identifikavimo duomenis ir jį pasirašydami. Prireikus aktą Vairuotojui išduoda Siuntėjas pakrovimo metu. Vieną egzempliorių saugo Vežėjas, kitus perduoda Siuntėjui.
+
+5.6 Vežėjo patvirtinimas:
+
+5.6.1 Krovinio pristatymą į paskirties vietą fiksuoja Vežėjas.
+
+5.6.2 Jei Krovinio pristatymo vietoje nėra Vežimo sutartyje nurodyto Gavėjo atstovo, Vežėjas privalo susisiekti su Siuntėju.
+
+5.7 Siuntėjas Užsakyme gali nustatyti reikalavimą nufotografuoti iškrautą Krovinį. Tokiu atveju pristatymą galima patvirtinti tik įkėlus nuotraukas. Hevvi App nuotraukų netikrina ir neatsako už jų turinį.
+
+5.8 Už Platformoje užfiksuotą Krovinio priėmimą ir perdavimą Platformoje sukuriama Pristatymo ataskaita ir išsiunčiama Siuntėjui ir Vežėjui Vežimo sutartyje nurodytais el. pašto adresais. Pristatymo ataskaita yra pakankamas vežimo paslaugos įvykdymo patvirtinimas.
+
+5.9 Jei to reikia ginčams spręsti ar pateikti institucijoms, Vežėjo prašymu Hevvi App išduoda Pristatymo ataskaitą, patvirtintą kvalifikuotu elektroniniu parašu.
+
+6. Vežimo sauga, atsakomybė ir draudimas
+
+6.1 Registruodamiesi Platformoje Vežėjai patvirtina, kad turi visas reikalingas licencijas, leidimus ir draudimą. Hevvi App turi teisę, bet ne pareigą, tikrinti Vežėjų atitiktį. Jei prieš pakrovimą nustatoma neatitiktis, Siuntėjas turi teisę atsisakyti pakrauti Krovinį, ir tokiu atveju Vežėjas laikomas Vežimo sutarties neįvykdžiusiu.
+
+6.2 Hevvi App informuoja Siuntėją, kad Platformoje užregistruoti Vežėjai pagal Hevvi App bendrąsias sąlygas vežėjams įsipareigoja: (a) naudoti tik techniškai tvarkingas transporto priemones; (b) leisti vairuoti tik kvalifikuotiems, blaiviems ir darbingiems vairuotojams; (c) saugiai pritvirtinti ir vežti Krovinį; ir (d) nepalikti transporto priemonės be priežiūros vietose, kuriose Krovinys gali būti sugadintas ar pavogtas.
+
+6.3 Jei Vežimo sutartyje nenumatyta Krovinio pakrovimo ir iškrovimo paslauga, Siuntėjas atsako už Krovinio pakrovimą ir iškrovimą, nepriklausomai nuo to, ar tai atlieka Siuntėjas, Gavėjas ar trečiasis asmuo. Jei tokia paslauga numatyta, už ją atsako Vežėjas.
+
+6.4 Siuntėjas privalo laikytis ir užtikrinti, kad Gavėjas laikytųsi Vežėjo nurodymų dėl saugaus Krovinio padėjimo transporto priemonėje ar iškrovimo iš jos.
+
+6.5 Siuntėjas atsako už Vežėjo transporto priemonės, kelio, trečiųjų asmenų turto sugadinimą ir žalą asmenims, jei tai įvyko dėl Krovinio savybių ar defektų, išskyrus atvejus, kai pavojinga Krovinio savybė ar defektas buvo akivaizdus ir Vežėjas veikė dideliu neatsargumu ar tyčia.
+
+6.6 Akivaizdūs Krovinio pažeidimai, kurie galėjo atsirasti vežimo metu, turi būti pranešti Platformoje Krovinio priėmimo metu kartu su fotofiksacija. Vėliau pranešti pažeidimai reikalauja Siuntėjo įrodymo, kada jie atsirado. Neakivaizdūs Krovinio pažeidimai turi būti pranešti Platformoje ne vėliau kaip kitą darbo dieną po Krovinio priėmimo. Reikalavimai dėl Krovinio pažeidimų po šiame punkte nustatyto termino negali būti pareikšti.
+
+6.7 Draudimas
+
+6.7.1 [TIK ĮMONĖMS] Įmonių Siuntėjai privalo apdrausti Krovinį visa jo verte, įskaitant vežimo, pakrovimo ir iškrovimo laiką, kiek toks draudimas yra protingai įmanomas ir atitinka įprastą komercinę praktiką.
+
+6.7.2 [TIK VARTOTOJAMS] Privatiems asmenims rekomenduojama apdrausti Krovinį visa jo verte.
+
+6.7.3 Hevvi App bendrosios sąlygos vežėjams numato, kad Vežėjai privalo apdrausti transporto priemonę visa verte, Krovinį – ne mažiau kaip 50 000 EUR suma ir civilinę atsakomybę už žalą Kroviniui – ne mažiau kaip 100 000 EUR suma.
+
+6.7.4 [TIK ĮMONĖMS] Jei įmonės Siuntėjas neįvykdė draudimo pareigų, jis negali reikšti Vežėjui tokių reikalavimų, kurie būtų buvę padengti draudimu, jei toks būtų buvęs.
+
+6.7.5 Hevvi App turi teisę, bet ne pareigą, apdrausti Krovinį ir (arba) civilinę atsakomybę. Hevvi App jokiomis aplinkybėmis neatsako už bet kokios draudimo išmokos neišmokėjimą.
+
+6.8 Hevvi App neatsako už Krovinį, vežimo įvykdymą ar Vežėjo veiksmus. Hevvi App atsakomybė bet kuriuo atveju ribojama Hevvi App komisinio atlygio dydžiu. Hevvi App neatsako už netiesioginius nuostolius ar negautą pelną.
+
+6.9 Krovinio deklaracija
+
+Siuntėjas patvirtina, kad Krovinys:
+
+nėra uždraustas;
+
+yra saugus vežti;
+
+yra tinkamai aprašytas Platformoje.
+
+7. Vėlavimas, prastova, vežimo neįvykdymas
+
+7.1 Už Vežimo sutartyje nustatyto Krovinio paėmimo ar pristatymo laiko vėlavimą Vežėjas moka Siuntėjo naudai (o Hevvi App gauna iš Vežėjo atitinkamą sumą ir gautą sumą sumoka Siuntėjui) Priede nustatytus mokėjimus. Jei Krovinio paėmimo vėlavimas viršija Priede nustatytą maksimalų laiką, laikoma, kad Vežėjas neįvykdė Vežimo sutarties ir ji atšaukta.
+
+7.2 Už Vežimo sutartyje nustatyto Krovinio pakrovimo, priėmimo ar iškrovimo laiko vėlavimą Siuntėjas moka Vežėjo naudai (o Hevvi App gauna iš Siuntėjo atitinkamą sumą ir gautą sumą perduoda Vežėjui) Priede nustatytus mokėjimus. Jei pakrovimo vėlavimas viršija Priede nustatytą laiką, Vežimo sutartis laikoma atšaukta.
+
+7.3 Jei Krovinio iškrovimo vėlavimas viršija Priede nustatytą laiką, Vežėjas turi teisę grąžinti Krovinį į išsiuntimo punktą, o Siuntėjas privalo Krovinį priimti atgal. Jei atgalinio priėmimo vėlavimas viršija nustatytą laiką, Vežėjas turi teisę Krovinį perduoti saugoti Siuntėjo sąskaita.
+
+7.4 Jei Vežimo sutartyje bet kuris terminas nustatytas kaip laiko koridorius (nuo–iki), vėlavimas skaičiuojamas nuo vėlesnio termino.
+
+7.5 Jei Krovinio pristatyti laiku neįmanoma dėl avarijos ar transporto priemonės gedimo ir Vežėjas apie tai pranešė Platformoje, terminai pratęsiami Priede nustatytam laikui.
+
+7.6 Šiame skyriuje nurodytus mokėjimus galima pareikšti Platformoje ne vėliau kaip per 24 valandas nuo Vežimo sutartyje nustatyto Krovinio pristatymo laiko. Siuntėjas neturi teisės į reikalavimus, kurie nepateikti nustatytu terminu ir tvarka.
+
+7.7 Reikalavimą galima ginčyti Platformoje per 2 darbo dienas nuo jo gavimo. Reikalavimas, kuris nenuginčytas nustatyta tvarka ir terminu, tampa neginčijamas ir Siuntėjui privalomas.
+
+7.8 Siuntėjas ir Vežėjas neatsako už nuostolius ar kitus reikalavimus dėl vėlavimo ar neįvykdymo, kurie nėra tiesiogiai nustatyti šiame skyriuje.
+
+7.9. Reikalavimų tvarka
+
+Visi reikalavimai dėl Krovinio pažeidimo, praradimo ar vėlavimo teikiami tiesiogiai Vežėjui. Hevvi App gali suteikti techninę pagalbą, bet neprisiima atsakomybės už ginčo baigtį.
+
+8. Vežimo mokestis, Hevvi App komisinis atlygis ir kiti mokėjimai
+
+8.1.1 Vežimo mokestis. Už vežimo paslaugas pagal Vežimo sutartis, sudarytas ir kurių įvykdymas patvirtintas pagal 4 ir 5 skyrius, Siuntėjas moka Vežimo mokestį Vežėjui per Hevvi App. Hevvi App veikia kaip mokėjimų surinkimo ir atsiskaitymų administravimo tarpininkas Siuntėjo vardu ir interesais. Mokėjimo gavimas į Hevvi App sąskaitą laikomas mokėjimo Vežėjui atlikimu.
+
+8.1.2 Siuntėjai Vežimo mokestį turi mokėti iš anksto Užsakymo pateikimo metu, naudodami Platformoje prieinamą mokėjimo būdą (banko kortelė, internetinis mokėjimas ar kitas Hevvi App nurodytas būdas). Užsakymas patvirtinamas tik po sėkmingo apmokėjimo.
+
+8.1.3 Nuo Vežimo sutarties sudarymo momento Vežėjas yra perleidęs Hevvi App reikalavimus Siuntėjui dėl Vežimo mokesčio sumokėjimo. Siuntėjas neturi teisės mokėti Vežėjui tiesiogiai.
+
+8.2 Hevvi App komisinis atlygis. Už kiekvieną Platformoje sudarytą Vežimo sutartį Siuntėjas moka Hevvi App komisinį atlygį pagal Hevvi App sutartyje nustatytus dydžius. Hevvi App gali netaikyti komisinio atlygio Užsakymams, atšauktiems pagal Sąlygas.
+
+8.3 Papildomi mokėjimai. Hevvi App tarpininkauja atsiskaitant už Papildomus mokėjimus pagal šias taisykles:
+
+8.3.1 Hevvi App sumokės Siuntėjui tik tokius Papildomus mokėjimus, kuriuos faktiškai apmokėjo Vežėjai. Hevvi App jokiu atveju neatsako už Papildomo mokėjimo sumokėjimą, jei jo neapmokėjo atitinkamas Vežėjas.
+
+8.3.2 Už Papildomus mokėjimus, pareikštus ir akceptuotus arba laikomus akceptuotais Platformoje kalendorinę savaitę, Hevvi App per 2 darbo dienas po atitinkamos kalendorinės savaitės pabaigos išrašys sąskaitą Siuntėjui arba atitinkamam Vežėjui.
+
+8.3.3 Jei sąskaita išrašyta Siuntėjui, jis ją apmoka iki tos pačios savaitės penktadienio. Už pavėluotą mokėjimą taikomos įstatyminės palūkanos.
+
+8.4 Kitos Hevvi App paslaugos. Hevvi App gali teikti papildomas paslaugas už papildomą mokestį. Už pavėluotą mokėjimą mokamos 0,2 % delspinigiai nuo vėluojamos sumos už kiekvieną pavėluotą dieną.
+
+8.5 [TIK ĮMONĖMS] Kredito limitas. Hevvi App Siuntėjui nustato kredito limitą, iki kurio gali siekti sudarytų ir neapmokėtų Vežimo sutarčių suma. Hevvi App gali bet kuriuo metu keisti kredito limitą. Pasiekus ar viršijus kredito limitą, galimybė pateikti naujus Užsakymus gali būti sustabdyta. Siuntėjas gali bet kuriuo metu atlikti avansinį mokėjimą.
+
+8.6 Visos Hevvi App išrašytos sąskaitos siunčiamos Siuntėjo Platformoje nurodytu el. pašto adresu ir įkeliamos į Platformą. Hevvi App išrašytos sąskaitos galioja be parašo. Siuntėjas privalo laiku susipažinti su sąskaitomis.
+
+8.7 [TIK ĮMONĖMS] Įmonės Siuntėjas nuo registracijos Platformoje momento įgaliojo Hevvi App išrašyti 8.3 punkte numatytas sąskaitas Vežėjo vardu. Siuntėjas įsipareigoja tokias sąskaitas įtraukti į savo PVM deklaracijas ir sumokėti PVM.
+
+8.8 Hevvi App turi teisę, bet ne pareigą, įskaitymu padengti tarpusavio mokėjimus tarp Hevvi App ir Siuntėjo.
+
+8.9 Visi mokėjimai Siuntėjui iš Hevvi App atliekami į registracijos metu nurodytą banko sąskaitą ar mokėjimo būdą. Apie banko sąskaitos pakeitimą Hevvi App turi būti pranešta Platformoje nustatyta tvarka.
+
+9. Vežėjų reitingas
+
+9.1 Po kiekvieno Užsakymo įvykdymo Siuntėjas bus pakviestas įvertinti Vežėjo suteiktą paslaugą skalėje nuo 1 iki 5. Siuntėjas už kiekvieną Užsakymą gali pateikti tik vieną įvertinimą.
+
+9.2 Einamąjį Vežėjo reitingą sudaro Siuntėjų įvertinimų vidurkis per pastaruosius 12 mėnesių. Registruojantis Platformoje Vežėjui suteikiamas reitingas 4.
+
+9.3 Einamasis Vežėjo reitingas prieinamas Siuntėjui. Platforma gali numatyti galimybę nustatyti minimalų reitingo reikalavimą Užsakymui siųsti.
+
+9.4 Hevvi App neatsako už kriterijus, pagal kuriuos Siuntėjai vertina Vežėjus, ar už tai, kaip reitingas naudojamas.
+
+10. Informacija, konfidencialumas, privatumo taisyklės, intelektinė nuosavybė
+
+10.1 Šalys neatskleidžia informacijos apie bet kokius sandorius tarp jų be atitinkamos Šalies sutikimo. Siuntėjas neatskleidžia informacijos apie mokėjimus ir kitas sandorių su Hevvi App sąlygas be aiškaus Hevvi App sutikimo, išskyrus atvejus, kai toks informacijos atskleidimas yra privalomas pagal teisės aktus. Privatiems asmenims konfidencialumo pareigos taikomos tik tiek, kiek tai atitinka taikomus teisės aktus. Konfidencialumo įsipareigojimai išlieka 2 metus po registracijos pabaigos.
+
+10.2 Šalys asmens duomenis tvarko pagal BDAR ir taikomus duomenų apsaugos teisės aktus. Įmonių Siuntėjai informuoja savo darbuotojus, kurių asmens duomenys perduodami Hevvi App. Informacija apie asmens duomenų tvarkymą pateikiama Hevvi App Privatumo politikoje svetainėje hevvi.app/privatuma-politika.
+
+10.3 [TIK VARTOTOJAMS] Kaip Vartotojas turite teisę prašyti prieigos prie savo asmens duomenų, jų ištaisymo, ištrynimo, tvarkymo apribojimo ir perkeliamumo, taip pat nesutikti su tvarkymu pagal BDAR. Norėdami pasinaudoti šiomis teisėmis, susisiekite su Hevvi App el. paštu support@hevvi.app.
+
+10.4 Klientų aptarnavimas skirtas padėti Siuntėjui naudotis Platformos privalumais. Siuntėjas kviečiamas teikti klausimus, pasiūlymus ir skundus Platformos skiltyje Kontaktai arba el. paštu support@hevvi.app. Į vartotojų skundus Hevvi App atsakys per protingą terminą ir pagal taikomus vartotojų teisių apsaugos teisės aktus.
+
+10.5 Visa programinė įranga, naudojama Hevvi App paslaugoms teikti, ir visos intelektinės nuosavybės teisės į Platformos turinį yra išskirtinė Hevvi App ar jos paslaugų teikėjų nuosavybė. Šios Sąlygos nesuteikia Siuntėjui intelektinės nuosavybės teisių į Hevvi App paslaugas ar Platformos turinį.
+
+10.6 Hevvi App išsaugo išskirtines nuosavybės teises į visą informaciją, gautą iš Siuntėjo ir kitų asmenų naudojantis Platforma, ir į Hevvi App duomenų bazę. Hevvi App turi teisę naudoti tokią informaciją pagal Privatumo politiką.
+
+10.7 Joks asmuo negali kopijuoti, išgauti, skelbti, integruoti ar kitaip naudoti Platformos turinio ar Hevvi App prekės ženklo be aiškaus rašytinio Hevvi App leidimo. Bet koks neteisėtas naudojimas yra esminis intelektinės nuosavybės teisių pažeidimas.
+
+11. Vartotojų (privačių asmenų) įstatyminės teisės
+
+Šis skyrius taikomas tik Siuntėjams, kurie yra Vartotojai (fiziniai asmenys, veikiantys ne savo ūkinės ar profesinės veiklos tikslais).
+
+11.1 Kainų skaidrumas. Prieš patvirtinant Užsakymą Vartotojui aiškiai nurodoma visa Užsakymo kaina, įskaitant Vežimo mokestį ir Hevvi App komisinį atlygį. Papildomos išlaidos nebus taikomos be aiškaus Vartotojo sutikimo.
+
+11.2 Atsisakymo teisė. Jei Vartotojas pateikia Užsakymą būsimai datai, jis turi teisę per 2 kalendorines dienas nuo Vežimo sutarties sudarymo dienos atsisakyti Vežimo sutarties, nenurodydamas priežasties ir be baudos, jei paslaugos teikimas nepradėtas. Jei Vartotojas užsako neatidėliotiną vežimą, jis aiškiai prašo nedelsiant pradėti paslaugą ir supranta, kad pradėjus paslaugą atsisakymo teisė netaikoma.
+
+11.3 Grąžinimas. Jei Vartotojui atsiranda teisė į grąžinimą (pvz., atsisakymo, atšaukimo ar Vežėjo neįvykdymo atveju), Hevvi App grąžina lėšas į pradinį mokėjimo būdą per 14 kalendorinių dienų nuo teisės į grąžinimą atsiradimo.
+
+11.4 Skundų pateikimas. Vartotojai gali teikti skundus dėl Hevvi App paslaugų el. paštu support@hevvi.app arba Platformos skiltyje Kontaktai. Hevvi App patvirtins skundo gavimą per 5 darbo dienas ir sieks jį išspręsti per 30 kalendorinių dienų. Jei skundas nebus išspręstas, Vartotojas gali kreiptis į Vartotojų teisių apsaugos centrą (PTAC), Brīvības iela 55, Rīga, LV-1010, tel. 65452554, www.ptac.gov.lv, arba naudotis Europos Komisijos internetine ginčų sprendimo platforma ec.europa.eu/odr.
+
+11.5 Atsakomybės ribojimai Vartotojams. Niekas šiose Sąlygose neriboja ir nepanaikina Hevvi App atsakomybės Vartotojams už: (i) žalą, padarytą dėl Hevvi App kaltės; (ii) klaidinančius teiginius; arba (iii) bet kurį kitą atvejį, kai atsakomybės ribojimas draudžiamas pagal taikomus teisės aktus.
+
+11.6 Taikoma teisė Vartotojams. Nepaisant teisės pasirinkimo šiose Sąlygose, Vartotojai visada naudojasi privalomomis vartotojų teisių apsaugos normomis pagal tos valstybės teisę, kurioje yra jų nuolatinė gyvenamoji vieta.
+
+Priedas – Mokesčiai ir terminai
+
+Šis Priedas yra neatskiriama Hevvi App bendrųjų sąlygų siuntėjams dalis. Didžiąja raide rašomos sąvokos turi tą pačią reikšmę kaip Sąlygose. Visos sumos nurodytos be PVM, kuris taikomas papildomai. Nuostatos, pažymėtos [TIK VARTOTOJAMS] arba [TIK ĮMONĖMS], taikomos tik atitinkamam Siuntėjo tipui.
+
+1. Užsakymo atšaukimo mokestis
+
+Kas atšaukia Užsakymą
+Atšaukimo laikas*
+Atšaukimo mokestis
+
+Siuntėjas arba Vežėjas
+Daugiau kaip 2 val.
+Platformoje prie konkretaus Užsakymo nurodytas mokestis; jei jo nėra – nemokamai
+
+Siuntėjas arba Vežėjas
+2 – 1 val.
+50 % Užsakymo kainos
+
+Siuntėjas
+Mažiau kaip 1 val.
+100 % Užsakymo kainos
+
+Vežėjas
+Mažiau kaip 1 val.
+100 % Užsakymo kainos
+
+* Valandomis iki Užsakyme nustatyto vežimo pradžios laiko (jei nustatytas laiko koridorius – iki anksčiausio nustatyto laiko).
+
+2. Vėlavimai, prastovos mokėjimai, Užsakymo neįvykdymas
+
+Kas vėlavo
+Vėlavimo rūšis
+Vėlavimo laikas*
+Mokėjimai
+
+Vežėjas
+Krovinio paėmimas
+Iki 3 val.
+Netaikoma
+
+Vežėjas
+Krovinio paėmimas
+Ilgiau kaip 4 val.
+50 % Užsakymo kainos
+
+Vežėjas
+Krovinio pristatymas
+Iki 24 val.
+Netaikoma
+
+Vežėjas
+Krovinio pristatymas
+Ilgiau kaip 48 val.
+50 % Užsakymo kainos
+
+Siuntėjas
+Krovinio pakrovimas
+Iki 1 val.
+Netaikoma
+
+Siuntėjas
+Krovinio pakrovimas
+1 – 3 val.
+Prastovos tarifas už kiekvieną valandą
+
+Siuntėjas
+Krovinio pakrovimas
+Ilgiau kaip 3 val.
+100 % Užsakymo kainos
+
+Siuntėjas
+Krovinio iškrovimas
+Iki 1 val.
+Netaikoma
+
+Siuntėjas
+Krovinio iškrovimas
+1 – 3 val.
+Prastovos tarifas už kiekvieną valandą
+
+Siuntėjas
+Krovinio iškrovimas
+Ilgiau kaip 3 val.
+100 % Užsakymo kainos + prastovos mokestis (Krovinys grąžinamas)
+
+Siuntėjas
+Krovinio priėmimas atgal
+Iki 1 val.
+Netaikoma
+
+Siuntėjas
+Krovinio priėmimas atgal
+1 – 3 val.
+Prastovos tarifas už kiekvieną valandą
+
+Siuntėjas
+Krovinio priėmimas atgal
+Ilgiau kaip 3 val.
+Krovinys perduodamas saugoti Siuntėjo sąskaita
+
+Vežėjas
+Bet koks vėlavimas dėl avarijos
+Iki 24 val.
+Netaikoma
+
+3. Prastovos mokestis už 1 valandą pagal transporto rūšį
+
+Transporto rūšis
+Tarifas
+
+Lengvieji automobiliai, SUV, SUV su priekabomis ir pan.
+20 EUR už kiekvieną valandą
+
+Mikroautobusai iki 3,5 t, mikroautobusai su priekabomis
+20 EUR už kiekvieną valandą
+
+Krovininiai automobiliai iki 24 t
+40 EUR už kiekvieną valandą
+
+Krovininiai automobiliai iki 24 t su manipuliatoriumi
+40 EUR už kiekvieną valandą
+
+Kiti specialūs krovininiai automobiliai
+50 EUR už kiekvieną valandą
+
+* Jei naudojamas kitas transporto tipas, taikomas mokestis, nustatytas artimiausiam analogiškam transporto tipui.
+
+HEVVI APP – Skaitmeninė krovinių platforma
+
+SIA "HEVVI BALTIC"  |  Įm. kodas 40203769832  | Jaunalstu iela 8, Spilve, Babites pagasts, LV-2101, Marupes novads, Latvia  |  support@hevvi.app  |  hevvi.app

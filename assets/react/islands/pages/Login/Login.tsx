@@ -279,8 +279,7 @@ export const LoginPage: FC = () => {
 														}
 													}}
 												>
-													{'Piekrītu\u00A0'}
-													Hevvi.app platformas lietošanas noteikumiem un privātuma politikai.
+													I agree to the Hevvi.app Terms & Conditions and Privacy Policy.
 												</span>
 											</span>
 										</Checkbox>
@@ -306,7 +305,7 @@ export const LoginPage: FC = () => {
 				<div className={profileStyles.termsModal}>
 					<div className={profileStyles.termsModalHeader}>
 						<h2 className={profileStyles.termsModalTitle}>
-							{termsData?.title?.trim() ? termsData.title : 'Terms & Conditions'}
+							Terms & Conditions
 						</h2>
 						{termsData?.subtitle ? (
 							<p className={profileStyles.termsModalSubtitle}>{termsData.subtitle}</p>

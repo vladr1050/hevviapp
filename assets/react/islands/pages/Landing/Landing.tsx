@@ -15,18 +15,44 @@ import styles from './Landing.module.css'
 interface LandingProps {
 	device?: DeviceType
 	registrationOpen?: boolean
+	palletMaxWeightKg?: number
+	palletHeightCm?: number
 }
 
 const scrollToEarlyAccess = () => {
 	document.getElementById('early-access')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
 }
 
-export const LandingPage: FC<LandingProps> = ({ device, registrationOpen = false }) => {
+export const LandingPage: FC<LandingProps> = ({
+	device,
+	registrationOpen = false,
+	palletMaxWeightKg = 900,
+	palletHeightCm = 188,
+}) => {
 	const { isMobile } = useDevice(device)
 	const [termsOpen, setTermsOpen] = useState(false)
 	const [termsLoading, setTermsLoading] = useState(false)
 	const [termsError, setTermsError] = useState<string | null>(null)
 	const [termsData, setTermsData] = useState<TermsCurrentResponse | null>(null)
+
+	useEffect(() => {
+		if (window.location.hash !== '#early-access') {
+			return
+		}
+
+		const scrollToHash = () => {
+			document.getElementById('early-access')?.scrollIntoView({ block: 'start' })
+		}
+
+		scrollToHash()
+		const frame = window.requestAnimationFrame(scrollToHash)
+		const timer = window.setTimeout(scrollToHash, 120)
+
+		return () => {
+			window.cancelAnimationFrame(frame)
+			window.clearTimeout(timer)
+		}
+	}, [])
 
 	useEffect(() => {
 		const openTerms = () => setTermsOpen(true)
@@ -140,7 +166,7 @@ export const LandingPage: FC<LandingProps> = ({ device, registrationOpen = false
 					</div>
 				</section>
 
-				<ProductCarousel />
+				<ProductCarousel palletMaxWeightKg={palletMaxWeightKg} palletHeightCm={palletHeightCm} />
 
 				<section id="early-access" className={styles.registration}>
 					<div className={styles.registrationWrap}>
@@ -173,7 +199,7 @@ export const LandingPage: FC<LandingProps> = ({ device, registrationOpen = false
 
 			<Modal isOpen={termsOpen} onClose={() => setTermsOpen(false)} maxWidth="min(92vw, 720px)">
 				<div className={styles.termsModal}>
-					<h2>{termsData?.title?.trim() ? termsData.title : 'Terms & Conditions'}</h2>
+					<h2>Terms & Conditions</h2>
 					{termsLoading && <p>Loading…</p>}
 					{termsError && <p className={styles.termsError}>{termsError}</p>}
 					{!termsLoading && !termsError && termsData?.html ? (

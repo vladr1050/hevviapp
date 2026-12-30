@@ -1,0 +1,444 @@
+HEVVI APP ÜLDISED TINGIMUSED SAATJATELE
+
+Kohaldatakse nii juriidilistele isikutele (ettevõtetele) kui ka eraisikutele
+
+SIA "HEVVI BALTICS" | Reg. nr 40203769832 | HEVVI BALTICS
+
+OLULINE TEADE ERAISIKUTELE (TARBIJATELE):
+
+Kui olete füüsiline isik, kes tegutseb väljaspool oma majandus- või kutsetegevust (tarbija), kohaldatakse teile sätteid, mis on tähistatud [AINULT TARBIJATELE] ja mis annavad lisaõigusi tarbijakaitseseaduse alusel. Sätted, mis on tähistatud [AINULT ETTEVÕTETELE], kohalduvad ainult juriidilistele isikutele ja ettevõtjatele. Tähistamata sätted kohalduvad kõigile Saatjatele.
+
+Sisukord
+
+Mõisted
+
+Üldtingimused
+
+Volitused
+
+Tellimuste esitamine ja tühistamine
+
+Veo täitmise kinnitamine
+
+Veo ohutus, vastutus ja kindlustus
+
+Hilinemine, seisuaeg, veo täitmata jätmine
+
+Veotasu, Hevvi Appi komisjonitasu ja muud maksed
+
+Vedajate reiting
+
+Teave, konfidentsiaalsus, privaatsusreeglid, intellektuaalomand
+
+Tarbijate (eraisikute) seadusjärgsed õigused
+
+Lisa – Tasud ja tähtajad
+
+1. Mõisted
+
+Administraator – füüsiline isik, kellel on õigus esindada Saatjat kui: (i) tema seaduslik esindaja (juhatuse liige, prokurist vms) – kohaldub juriidilistele isikutele; (ii) Platvormil registreerumisel märgitud Administraator; või (iii) Administraator, kelle on registreerinud teine Administraator. Kui Saatja on eraisik, tegutseb ta ise Administraatori rollis.
+
+Hevvi App – SIA "HEVVI BALTICS", registreerimisnumber Läti Vabariigi äriregistris 40203769832, juriidiline aadress: Jaunalstu iela 8, Spilve, Babītes pagasts, LV-2101, Mārupes novads, Läti, tegutseb kaubamärgi Hevvi App all.
+
+Hevvi Appi leping – leping Hevvi Appi ja Saatja vahel, mis sõlmitakse Platvormil registreerumisel ja mis koosneb nendest Tingimustest, sh Lisast, registreerimisel esitatud Saatja andmetest ja eritingimustest (kui neid on), koos kõigi muudatustega, mida võidakse teha Tingimustes sätestatud korras.
+
+Hevvi Appi komisjonitasu – tasu, mida Saatja maksab Hevvi Appile iga Platvormil sõlmitud veolepingu eest ning mis on määratud protsendina veotasu summast või fikseeritud tasuna tellimuse kohta.
+
+Kaup – vara, mille veos Saatja ja Vedaja on Platvormil Hevvi Appi vahendusel Tingimuste kohaselt kokku leppinud.
+
+Haldur – füüsiline isik, kelle Administraator on Platvormil registreerinud Haldurina. Ei kohaldu eraisikutele.
+
+Saatja – juriidiline või füüsiline isik (sealhulgas eraisik), kes on registreeritud Platvormil tegutsemiseks Saatja staatuses ja kes tellib Platvormil veoteenust. Saatja staatus ei muutu ka siis, kui vedu algab kolmanda isiku juures.
+
+Tingimused – need Hevvi Appi üldised tingimused saatjatele ja kõik nende muudatused.
+
+Tellimus – taotlus konkreetse veo tegemiseks, mis esitatakse Platvormil.
+
+Veoleping – leping konkreetse veo tegemiseks, mis sõlmitakse Saatja ja Vedaja vahel Platvormi kaudu nendes Tingimustes sätestatud korras.
+
+Lisamaksed – kõik maksed, mida Saatja peab nende Tingimuste kohaselt Vedajale maksma või vastupidi, sealhulgas tühistamis-, hilinemis- ja seisuajatasud, välja arvatud veotasu.
+
+Veotasu – tasu veoteenuse osutamise eest, mille Saatja on kohustunud Vedajale Hevvi Appi kaudu veolepingu alusel maksma.
+
+Vedaja – ettevõtja, kes on registreeritud Platvormil tegutsemiseks Vedaja staatuses.
+
+Tarnearuanne – dokument, mis luuakse Platvormil automaatselt ja mis kinnitab veo täitmist ning veo käigus tehtud peamisi toiminguid.
+
+Lisa – Tingimuste lisa, mis on nende lahutamatu osa.
+
+Platvorm – Hevvi Appi elektrooniline teabevahetussüsteem.
+
+Pool – Hevvi App või Saatja; Pooled – Hevvi App ja Saatja koos.
+
+Käibemaks – käibemaks, mis on määratud Läti Vabariigi ja EL-i õigusaktide kohaselt.
+
+Saaja – juriidiline või füüsiline isik, kelle Saatja on Tellimuses märkinud kauba saajaks, sealhulgas Saatja ise.
+
+Tarbija – Saatja, kes on füüsiline isik ja kes sõlmib Hevvi Appi lepingu eesmärkidel, mis ei ole seotud tema majandus- või kutsetegevusega.
+
+2. Üldtingimused
+
+2.1 Hevvi Appi leping on sõlmitud hetkest, mil Saatja on Platvormil registreerunud. Hevvi Appil on õigus keelduda mis tahes isiku registreerimisest Platvormil, avaldamata keeldumise põhjust.
+
+2.2 Saatja kohustub täitma nii Hevvi Appi kui ka Vedajate suhtes kõiki kohustusi, mis tulenevad Hevvi Appi lepingust ja veolepingutest. Ettevõttest Saatjad võtavad täieliku vastutuse kõigi oma Administraatorite, Haldurite ja muude esindajate eest.
+
+2.3 Hevvi App tagab Platvormi toimimise infoühiskonna teenuse osutajana, pakkudes tehnilist vahendit Saatjatele ja Vedajatele Tellimuste esitamiseks ja aktsepteerimiseks (veolepingute sõlmimiseks), veo täitmise kinnitamiseks, veoteenuste eest arveldamiseks ja muudeks Tingimustes sätestatud teenusteks.
+
+Hevvi App pakub ainult digitaalset platvormi, mis ühendab Saatjad sõltumatute Vedajatega. Veoleping sõlmitakse otse Saatja ja Vedaja vahel. Hevvi App ei ole selle lepingu pool ega vastuta selle täitmise eest.
+
+2.4 Hevvi App teavitab Saatjat, et Vedajad võtavad Platvormil registreerumisel Saatja suhtes kohustusi Hevvi Appi üldiste tingimuste vedajatele kohaselt, kuid Hevvi App ei vastuta Vedajate kohustuste täitmise eest, välja arvatud üksnes Tingimustes selgelt sätestatud juhtudel.
+
+2.5 Hevvi Appil on õigus igal ajal muuta Hevvi Appi lepingu tingimusi, teavitades Saatjat olulistest muudatustest Platvormil või eraldi teatega. Tarbijate puhul nõuavad olulised muudatused korduvat aktsepteerimist ning Tarbija võib lepingu trahvita lõpetada, kui ta aktsepteerimist ei tee. Ettevõttest Saatjate puhul jõustuvad olulised muudatused järgmisel tööpäeval pärast teavitamist.
+
+2.6 Kummalgi Poolel on õigus igal ajal tühistada Saatja registreering Platvormil, lõpetades sellega Hevvi Appi lepingu, avaldamata lõpetamise põhjust. Hevvi Appi lepingu lõpetamine ei vabasta Pooli juba tekkinud kohustuste täielikust täitmisest, sealhulgas 10. peatükis sätestatud konfidentsiaalsuskohustustest.
+
+2.7 Hevvi Appil on õigus teenuste osutamine peatada, kui Saatja on rikkunud Hevvi Appi lepingu, veolepingu või kohaldatavate õigusaktide sätteid.
+
+2.8 Kõigile õigussuhetele kohaldatakse Läti Vabariigi õigust, ilma et see piiraks Tarbija alalise elukoha riigi kohustuslikke tarbijakaitsenorme.
+
+2.9 Vaidlused Hevvi Appi ja ettevõttest Saatjate vahel lahendatakse Läti Vabariigi kohtutes Hevvi Appi juriidilise aadressi järgi. Tarbijad võivad pöörduda Tarbijakaitseameti (PTAC) poole või kasutada vaidluste kohtuvälist lahendamist.
+
+2.10 Saatja kinnitus
+
+Saatja mõistab ja nõustub, et:
+
+veoteenust osutab Vedaja;
+
+Hevvi App tegutseb ainult vahendajana;
+
+kõik veoga seotud riskid lasuvad Vedajal.
+
+2.11 Garantiide puudumine
+
+Hevvi App ei anna mingeid garantiisid seoses:
+
+tarneajaga;
+
+veo kvaliteediga;
+
+Vedaja tegevusega.
+
+3. Volitused
+
+3.1 [AINULT ETTEVÕTETELE] Ainult Administraatoritel on õigus Saatja nimel nõustuda Hevvi Appi lepingu muudatustega, registreerida, kustutada ja asendada Administraatoreid ja Haldureid ning teatada Saatja pangakonto muutumisest punkti 8.9 kohaselt. Administraatoritel on õigus täita ka kõiki Haldurite funktsioone.
+
+3.2 [AINULT ETTEVÕTETELE] Halduritel on õigus Saatja nimel sõlmida ja tühistada veolepinguid, esindada Saatjat kõigis nende täitmisega seotud küsimustes ning teha muid 4., 5. ja 7. peatükis sätestatud toiminguid, kuivõrd Halduri volitust ei ole Platvormil piiratud.
+
+3.3 Saatja nõustub, et autentimine Platvormil toimub sisselogimisandmete kontrollimisega sõltumata kasutatavast seadmest või juurdepääsuviisist (mobiilirakendus või veebibrauser). Saatja vastutab selle eest, et Platvormi kasutataks ainult turvalistest ja volitatud seadmetest, ning kohustub tunnistama siduvaks kõik toimingud, mis on tehtud asjakohaste sisselogimisandmetega volituse ulatuses. Saatja kannab kõik riskid seoses volitamata juurdepääsuga Platvormile sõltumata kasutatavast seadmest või juurdepääsuviisist.
+
+3.4 Kauba üleandmise ja vastuvõtmise eesmärgil tunnistab Saatja isikute tuvastamist järgmiste kehtivate dokumentide alusel: (i) pass; (ii) Läti Vabariigis või muus EL-i liikmesriigis väljastatud isikutunnistus; (iii) Läti Vabariigis või muus EL-i liikmesriigis väljastatud juhiluba.
+
+4. Tellimuste esitamine ja tühistamine
+
+4.1 Saatja esitatud Tellimus on kättesaadav kõigile Platvormil registreeritud Vedajatele, kes vastavad Tellimuses märgitud kriteeriumidele (tegutsemispiirkond, sõidukite parameetrid, tööaeg, reiting jms; Saatjal on õigus märkida või välistada konkreetseid Vedajaid). Kuni Tellimuse aktsepteerimiseni Saatja isikut ei avaldata. Tellimusi saab esitada fikseeritud hinna menetluses.
+
+4.2 Fikseeritud hinna menetlus:
+
+4.2.1 Platvormil võidakse soovitada fikseeritud hinda.
+
+4.2.2 Veoleping sõlmitakse Vedajaga, kes Tellimuse esimesena aktsepteerib. Kui ükski Vedaja ei ole määratud aja jooksul hinda aktsepteerinud, kaotab Tellimus kehtivuse ja tuleb esitada uuesti.
+
+4.2.3 Kui Saatja on Platvormil määratud aja jooksul pakkumise aktsepteerinud, on veoleping sõlmitud.
+
+4.2.4 Kui mitu Vedajat on pakkunud sama hinda ega ole muutnud muid Tellimuse tingimusi, sõlmitakse veoleping Vedajaga, kes esitas pakutud hinna varem.
+
+4.3 Veoleping koosneb vastavas Tellimuses märgitud tingimustest, määratud hinnast ja 5.–8. peatükis sätestatud tingimustest.
+
+4.4 Saatja või Vedaja võib sõlmitud veolepingu tühistada, tehes Lisas sätestatud ja/või Platvormil märgitud maksed (sõltuvalt tühistamise ajast) või makseid tegemata, kui Lisa seda ette näeb. Saatja ja Vedaja võivad Platvormil kokku leppida teistsuguses tühistamistasus.
+
+4.6 [AINULT TARBIJATELE] Eraisikul, kes on esitanud Tellimuse tulevaseks kuupäevaks, on õigus tühistada Tellimus tasuta rohkem kui 12 tundi enne kavandatud veo algust. Kohest vedu tellides palub Tarbija selgesõnaliselt teenuse osutamist viivitamata alustada ja mõistab, et pärast veo algust taganemisõigus ei kehti. Tagasimakse korral (näiteks tühistamise või Vedaja täitmata jätmise korral) teeb Hevvi App tagasimakse 14 päeva jooksul algsele makseviisile.
+
+5. Veo täitmise kinnitamine
+
+5.1 Kauba vastuvõtmine veoks ja kohaletoimetamine sihtkohta ning muud veo etapid fikseeritakse Platvormi veebirakenduses allpool kirjeldatud reeglite kohaselt.
+
+Vedajal ei ole õigust saada Hevvi Appilt tasu vedude eest, mille täitmine ei ole Platvormi mobiilirakenduses nõuetekohaselt fikseeritud.
+
+5.2 Kauba vastuvõtmise veoks fikseerib oma Platvormi veebirakenduses veolepingus märgitud Vedaja seal sätestatud juhiste kohaselt.
+
+5.3 Kauba kohaletoimetamise sihtkohta fikseerib Platvormi veebirakenduses veolepingus märgitud Vedaja ja/või Saaja esindaja ja/või Saatja rakenduses märgitud juhiste kohaselt.
+
+5.4 Saatja kinnitus:
+
+5.4.1 Kauba kohaletoimetamises sihtkohta veendub Saatja, võttes iseseisvalt ühendust Saajaga, ja kinnitab seda Platvormi veebirakenduses. Saatja kinnitusest Platvormil piisab.
+
+5.4.2 Kui kaup on kohale toimetatud ja Vedaja on püüdnud tarnet kinnitada, kuid Saatja ei ole Platvormil kinnitust teinud, käsitatakse Saatja viivitust seisuajana kauba vastuvõtmisel.
+
+5.5 Paberkandjal akt (saateleht):
+
+5.5.1 Kauba kohaletoimetamise fikseerivad paberkandjal aktis Juht ja Saaja esindaja, kandes sisse isikuandmed ja selle allkirjastades. Vajaduse korral annab Saatja akti Juhile laadimise ajal. Ühe eksemplari säilitab Vedaja, ülejäänud antakse Saatjale.
+
+5.6 Vedaja kinnitus:
+
+5.6.1 Kauba kohaletoimetamise sihtkohta fikseerib Vedaja.
+
+5.6.2 Kui kauba kohaletoimetamise kohas ei ole veolepingus märgitud Saaja esindajat, peab Vedaja võtma ühendust Saatjaga.
+
+5.7 Saatja võib Tellimuses nõuda mahalaaditud kauba pildistamist. Sellisel juhul saab tarnet kinnitada alles pärast fotode üleslaadimist. Hevvi App fotosid ei kontrolli ega vastuta nende sisu eest.
+
+5.8 Platvormil fikseeritud kauba vastuvõtmise ja üleandmise kohta luuakse Platvormil Tarnearuanne ning see saadetakse Saatjale ja Vedajale veolepingus märgitud e-posti aadressidele. Tarnearuanne on piisav kinnitus veoteenuse täitmise kohta.
+
+5.9 Kui seda on vaja vaidluste lahendamiseks või asutustele esitamiseks, väljastab Hevvi App Vedaja taotlusel kvalifitseeritud e-allkirjaga kinnitatud Tarnearuande.
+
+6. Veo ohutus, vastutus ja kindlustus
+
+6.1 Platvormil registreerumisel kinnitavad Vedajad, et neil on kõik vajalikud load, load ja kindlustus. Hevvi Appil on õigus, kuid mitte kohustus, kontrollida Vedajate vastavust. Kui enne laadimist tuvastatakse mittevastavus, on Saatjal õigus keelduda kauba laadimisest ning sel juhul käsitatakse Vedajat veolepingut täitmata jätnuna.
+
+6.2 Hevvi App teavitab Saatjat, et Platvormil registreeritud Vedajad kohustuvad Hevvi Appi üldiste tingimuste vedajatele kohaselt: (a) kasutama ainult tehniliselt korras sõidukeid; (b) lubama juhtida ainult kvalifitseeritud, kainetel ja töövõimelistel juhtidel; (c) kinnitama ja vedama kaupa ohutult; ning (d) mitte jätma sõidukit järelevalveta kohtades, kus kaup võib kahjustuda või varastatuks saada.
+
+6.3 Kui veolepingus ei ole ette nähtud kauba peale- ja mahalaadimise teenust, vastutab Saatja kauba peale- ja mahalaadimise eest sõltumata sellest, kas seda teeb Saatja, Saaja või kolmas isik. Kui selline teenus on ette nähtud, vastutab selle eest Vedaja.
+
+6.4 Saatja peab järgima ja tagama, et Saaja järgib Vedaja juhiseid kauba ohutu paigutamise kohta sõidukisse või sealt mahalaadimise kohta.
+
+6.5 Saatja vastutab Vedaja sõiduki, tee, kolmandate isikute vara kahjustuste ja isikukahju eest, kui see on tingitud kauba omadustest või puudustest, välja arvatud juhul, kui kauba ohtlik omadus või puudus oli ilmne ja Vedaja tegutses raske hooletuse või tahtlusega.
+
+6.6 Ilmsed kaubakahjustused, mis võisid tekkida veo ajal, tuleb Platvormil teatada kauba vastuvõtmise hetkel koos fotodega. Hiljem teatatud kahjustused nõuavad Saatjalt tõendit nende tekkimise aja kohta. Mitte ilmsed kaubakahjustused tuleb Platvormil teatada hiljemalt järgmisel tööpäeval pärast kauba vastuvõtmist. Nõudeid kaubakahjustuste kohta ei saa esitada pärast selles punktis sätestatud tähtaega.
+
+6.7 Kindlustus
+
+6.7.1 [AINULT ETTEVÕTETELE] Ettevõttest Saatjad peavad kindlustama kauba täisväärtuses, sh veo, peale- ja mahalaadimise ajal, kuivõrd selline kindlustus on mõistlikult võimalik ja vastab tavapärasele äritavale.
+
+6.7.2 [AINULT TARBIJATELE] Eraisikutel soovitatakse kindlustada kaup selle täisväärtuses.
+
+6.7.3 Hevvi Appi üldised tingimused vedajatele näevad ette, et Vedajad peavad kindlustama sõiduki täisväärtuses, kauba vähemalt 50 000 euro ulatuses ja tsiviilvastutuse kaubakahju eest vähemalt 100 000 euro ulatuses.
+
+6.7.4 [AINULT ETTEVÕTETELE] Kui ettevõttest Saatja ei ole kindlustuskohustusi täitnud, ei saa ta esitada Vedaja vastu nõudeid, mis oleksid olnud kindlustusega kaetud, kui see oleks olemas olnud.
+
+6.7.5 Hevvi Appil on õigus, kuid mitte kohustus, kindlustada kaup ja/või tsiviilvastutus. Hevvi App ei vastuta mingil juhul mis tahes kindlustushüvitise maksmata jätmise eest.
+
+6.8 Hevvi App ei vastuta kauba, veo täitmise ega Vedaja tegevuse eest. Hevvi Appi vastutus on igal juhul piiratud Hevvi Appi komisjonitasu suurusega. Hevvi App ei vastuta kaudse kahju ega saamata jäänud tulu eest.
+
+6.9 Kauba deklaratsioon
+
+Saatja kinnitab, et kaup:
+
+ei ole keelatud;
+
+on veoks ohutu;
+
+on Platvormil nõuetekohaselt kirjeldatud.
+
+7. Hilinemine, seisuaeg, veo täitmata jätmine
+
+7.1 Veolepingus määratud kauba kättesaamise või kohaletoimetamise aja ületamise eest maksab Vedaja Saatja kasuks (ja Hevvi App saab Vedajalt vastava summa ning maksab saadud summa Saatjale) Lisas sätestatud maksed. Kui kauba kättesaamise hilinemine ületab Lisas sätestatud maksimaalse aja, käsitatakse, et Vedaja ei ole veolepingut täitnud ja leping on tühistatud.
+
+7.2 Veolepingus määratud kauba pealelaadimise, vastuvõtmise või mahalaadimise aja ületamise eest maksab Saatja Vedaja kasuks (ja Hevvi App saab Saatjalt vastava summa ning kannab saadud summa Vedajale) Lisas sätestatud maksed. Kui pealelaadimise hilinemine ületab Lisas sätestatud aja, käsitatakse veolepingut tühistatuna.
+
+7.3 Kui kauba mahalaadimise hilinemine ületab Lisas sätestatud aja, on Vedajal õigus toimetada kaup tagasi lähtekohta ning Saatja peab kauba tagasi võtma. Kui tagasivõtmise hilinemine ületab määratud aja, on Vedajal õigus anda kaup hoiule Saatja kulul.
+
+7.4 Kui veolepingus on mis tahes tähtaeg määratud ajavahemikuna (alates–kuni), arvestatakse hilinemist hilisemast tähtajast.
+
+7.5 Kui kauba õigeaegne kohaletoimetamine ei ole võimalik õnnetuse või sõiduki rikke tõttu ja Vedaja on sellest Platvormil teatanud, pikenevad tähtajad Lisas sätestatud aja võrra.
+
+7.6 Selles peatükis nimetatud makseid saab Platvormil nõuda hiljemalt 24 tunni jooksul veolepingus määratud kauba kohaletoimetamise ajast. Saatjal ei ole õigust nõuetele, mida ei ole esitatud määratud tähtaja ja korra kohaselt.
+
+7.7 Nõuet saab Platvormil vaidlustada 2 tööpäeva jooksul selle kättesaamisest. Nõue, mida ei ole vaidlustatud määratud viisil ja tähtaja jooksul, muutub vaidlustamatuks ja Saatjale siduvaks.
+
+7.8 Saatja ja Vedaja ei vastuta kahju ega muude nõuete eest hilinemise või täitmata jätmise eest, mis ei ole selles peatükis otseselt sätestatud.
+
+7.9. Nõuete kord
+
+Kõik nõuded kauba kahjustuse, kaotsimineku või hilinemise kohta tuleb esitada otse Vedajale. Hevvi App võib anda tehnilist tuge, kuid ei võta vastutust vaidluse tulemuse eest.
+
+8. Veotasu, Hevvi Appi komisjonitasu ja muud maksed
+
+8.1.1 Veotasu. Veoteenuste eest veolepingute alusel, mis on sõlmitud ja mille täitmine on kinnitatud 4. ja 5. peatüki kohaselt, maksab Saatja veotasu Vedajale Hevvi Appi kaudu. Hevvi App tegutseb maksete kogumise ja arvelduste haldamise vahendajana Saatja nimel ja huvides. Makse laekumist Hevvi Appi kontole käsitatakse makse tegemisena Vedajale.
+
+8.1.2 Saatjad peavad veotasu maksma ettemaksuna Tellimuse esitamise hetkel, kasutades Platvormil saadaolevat makseviisi (pangakaart, veebimakse või muu Hevvi Appi märgitud viis). Tellimus kinnitatakse alles pärast edukat makset.
+
+8.1.3 Veolepingu sõlmimise hetkest on Vedaja loovutanud Hevvi Appile nõuded Saatja vastu veotasu maksmiseks. Saatjal ei ole õigust maksta Vedajale otse.
+
+8.2 Hevvi Appi komisjonitasu. Iga Platvormil sõlmitud veolepingu eest maksab Saatja Hevvi Appile komisjonitasu Hevvi Appi lepingus määratud suuruses. Hevvi App võib komisjonitasu mitte kohaldada Tellimustele, mis on tühistatud Tingimuste kohaselt.
+
+8.3 Lisamaksed. Hevvi App vahendab Lisamaksete arveldamist järgmiste reeglite kohaselt:
+
+8.3.1 Hevvi App maksab Saatjale ainult need Lisamaksed, mille Vedajad on tegelikult tasunud. Hevvi App ei vastuta mingil juhul Lisamakse tasumise eest, kui asjaomane Vedaja ei ole seda tasunud.
+
+8.3.2 Lisamaksete eest, mis on Platvormil kalendrinädalal esitatud ja aktsepteeritud või mida käsitatakse aktsepteerituna, väljastab Hevvi App 2 tööpäeva jooksul pärast vastava kalendrinädala lõppu arve Saatjale või asjaomasele Vedajale.
+
+8.3.3 Kui arve on väljastatud Saatjale, tasub ta selle sama nädala reede jooksul. Hilinenud makse korral kohaldatakse seadusjärgset intressi.
+
+8.4 Muud Hevvi Appi teenused. Hevvi App võib osutada lisateenuseid lisatasu eest. Hilinenud makse eest tuleb maksta viivist 0,2% hilinenud summast iga hilinenud päeva eest.
+
+8.5 [AINULT ETTEVÕTETELE] Krediidilimiit. Hevvi App määrab Saatjale krediidilimiidi, milleni võib ulatuda sõlmitud ja tasumata veolepingute kogusumma. Hevvi App võib krediidilimiiti igal ajal muuta. Krediidilimiidi saavutamisel või ületamisel võib uute Tellimuste esitamise võimalus peatuda. Saatja võib igal ajal teha ettemakse.
+
+8.6 Kõik Hevvi Appi väljastatud arved saadetakse Saatja Platvormil märgitud e-posti aadressile ja laaditakse Platvormile üles. Hevvi Appi väljastatud arved kehtivad ilma allkirjata. Saatja peab arvetega õigeaegselt tutvuma.
+
+8.7 [AINULT ETTEVÕTETELE] Ettevõttest Saatja on Platvormil registreerumise hetkest volitanud Hevvi Appi väljastama punktis 8.3 sätestatud arveid Vedaja nimel. Saatja kohustub sellised arved kandma oma käibedeklaratsioonidesse ja tasuma käibemaksu.
+
+8.8 Hevvi Appil on õigus, kuid mitte kohustus, tasaarvestada Hevvi Appi ja Saatja vastastikused maksed.
+
+8.9 Kõik maksed Hevvi Appilt Saatjale tehakse registreerimisel märgitud pangakontole või makseviisile. Pangakonto muutumisest tuleb Hevvi Appile teatada Platvormil sätestatud korras.
+
+9. Vedajate reiting
+
+9.1 Pärast iga Tellimuse täitmist kutsutakse Saatjat hindama Vedaja osutatud teenust skaalal 1–5. Saatja võib iga Tellimuse kohta esitada ainult ühe hinnangu.
+
+9.2 Vedaja jooksev reiting on Saatjate hinnangute keskmine viimase 12 kuu jooksul. Platvormil registreerumisel määratakse Vedajale reiting 4.
+
+9.3 Vedaja jooksev reiting on Saatjale kättesaadav. Platvorm võib ette näha võimaluse määrata Tellimuse saatmiseks minimaalse reitingunõude.
+
+9.4 Hevvi App ei vastuta kriteeriumide eest, mille alusel Saatjad Vedajaid hindavad, ega selle eest, kuidas reitingut kasutatakse.
+
+10. Teave, konfidentsiaalsus, privaatsusreeglid, intellektuaalomand
+
+10.1 Pooled ei avalda teavet nendevaheliste tehingute kohta ilma asjaomase Poole nõusolekuta. Saatja ei avalda teavet maksete ja muude Hevvi Appiga seotud tehingutingimuste kohta ilma Hevvi Appi selgesõnalise nõusolekuta, välja arvatud juhul, kui sellise teabe avaldamine on õigusaktide kohaselt kohustuslik. Eraisikute puhul kohalduvad konfidentsiaalsuskohustused ainult ulatuses, mis vastab kohaldatavatele õigusaktidele. Konfidentsiaalsuskohustused kehtivad 2 aastat pärast registreeringu lõppemist.
+
+10.2 Pooled töötlevad isikuandmeid GDPR-i ja kohaldatavate andmekaitseõigusaktide kohaselt. Ettevõttest Saatjad teavitavad oma töötajaid, kelle isikuandmed edastatakse Hevvi Appile. Teave isikuandmete töötlemise kohta on kättesaadav Hevvi Appi privaatsuspoliitikas aadressil hevvi.app/privatuma-politika.
+
+10.3 [AINULT TARBIJATELE] Tarbijana on teil õigus taotleda juurdepääsu oma isikuandmetele, nende parandamist, kustutamist, töötlemise piiramist ja ülekandmist ning esitada töötlemisele vastuväiteid GDPR-i kohaselt. Nende õiguste kasutamiseks võtke Hevvi Appiga ühendust e-posti aadressil support@hevvi.app.
+
+10.4 Klienditeenindus on mõeldud aitama Saatjal kasutada Platvormi eeliseid. Saatjat kutsutakse esitama küsimusi, ettepanekuid ja kaebusi Platvormi jaotises Kontaktid või e-posti aadressil support@hevvi.app. Tarbijate kaebustele vastab Hevvi App mõistliku aja jooksul ja kohaldatavate tarbijakaitseõigusaktide kohaselt.
+
+10.5 Kogu Hevvi Appi teenuste osutamiseks kasutatav tarkvara ja kõik Platvormi sisu intellektuaalomandi õigused on Hevvi Appi või tema teenusepakkujate ainuomand. Need Tingimused ei anna Saatjale intellektuaalomandi õigusi Hevvi Appi teenustele ega Platvormi sisule.
+
+10.6 Hevvi App säilitab ainuomandiõiguse kogu teabele, mis on saadud Saatjalt ja teistelt isikutelt Platvormi kasutamise kaudu, ning Hevvi Appi andmebaasile. Hevvi Appil on õigus sellist teavet kasutada privaatsuspoliitika kohaselt.
+
+10.7 Ükski isik ei tohi kopeerida, välja võtta, avaldada, integreerida ega muul viisil kasutada Platvormi sisu ega Hevvi Appi kaubamärki ilma Hevvi Appi selgesõnalise kirjaliku loata. Igasugune loata kasutamine on intellektuaalomandi õiguste oluline rikkumine.
+
+11. Tarbijate (eraisikute) seadusjärgsed õigused
+
+See peatükk kohaldub ainult Saatjatele, kes on Tarbijad (füüsilised isikud, kes tegutsevad väljaspool oma majandus- või kutsetegevust).
+
+11.1 Hindade läbipaistvus. Enne Tellimuse kinnitamist näidatakse Tarbijale selgelt Tellimuse täishind, sealhulgas veotasu ja Hevvi Appi komisjonitasu. Lisakulusid ei kohaldata ilma Tarbija selgesõnalise nõusolekuta.
+
+11.2 Taganemisõigus. Kui Tarbija esitab Tellimuse tulevaseks kuupäevaks, on tal õigus 2 kalendripäeva jooksul veolepingu sõlmimise päevast veolepingust taganeda põhjust avaldamata ja trahvita, kui teenuse osutamine ei ole alanud. Kui Tarbija tellib kohese veo, palub ta selgesõnaliselt teenuse osutamist viivitamata alustada ja mõistab, et pärast teenuse osutamise algust taganemisõigus ei kehti.
+
+11.3 Tagasimakse. Kui Tarbijal tekib õigus tagasimaksele (nt taganemise, tühistamise või Vedaja täitmata jätmise korral), teeb Hevvi App tagasimakse algsele makseviisile 14 kalendripäeva jooksul tagasimakseõiguse tekkimisest.
+
+11.4 Kaebuste esitamine. Tarbijad võivad esitada kaebusi Hevvi Appi teenuste kohta e-posti aadressil support@hevvi.app või Platvormi jaotises Kontaktid. Hevvi App kinnitab kaebuse kättesaamist 5 tööpäeva jooksul ja püüab selle lahendada 30 kalendripäeva jooksul. Kui kaebust ei lahendata, võib Tarbija pöörduda Tarbijakaitseameti (PTAC) poole, Brīvības iela 55, Rīga, LV-1010, tel 65452554, www.ptac.gov.lv, või kasutada Euroopa Komisjoni veebipõhist vaidluste lahendamise platvormi ec.europa.eu/odr.
+
+11.5 Vastutuse piirangud tarbijatele. Miski nendes Tingimustes ei piira ega välista Hevvi Appi vastutust Tarbijate ees: (i) Hevvi Appi süül tekitatud kahju eest; (ii) eksitavate väidete eest; ega (iii) ühelgi muul juhul, kui vastutuse piiramine on kohaldatavate õigusaktide kohaselt keelatud.
+
+11.6 Tarbijatele kohaldatav õigus. Sõltumata nendes Tingimustes tehtud õiguse valikust naudivad Tarbijad alati oma alalise elukoha riigi õiguse kohustuslikke tarbijakaitsenorme.
+
+Lisa – Tasud ja tähtajad
+
+See Lisa on Hevvi Appi üldiste tingimuste saatjatele lahutamatu osa. Suure algustähega mõistetel on sama tähendus kui Tingimustes. Kõik summad on esitatud ilma käibemaksuta, mis lisandub. Sätted, mis on tähistatud [AINULT TARBIJATELE] või [AINULT ETTEVÕTETELE], kohalduvad ainult vastavat tüüpi Saatjale.
+
+1. Tellimuse tühistamistasu
+
+Kes tühistab Tellimuse
+Tühistamise aeg*
+Tühistamistasu
+
+Saatja või Vedaja
+Rohkem kui 2 h
+Platvormil konkreetse Tellimuse juures märgitud tasu; kui seda ei ole – tasuta
+
+Saatja või Vedaja
+2 – 1 h
+50% Tellimuse hinnast
+
+Saatja
+Vähem kui 1 h
+100% Tellimuse hinnast
+
+Vedaja
+Vähem kui 1 h
+100% Tellimuse hinnast
+
+* Tundides enne Tellimuses määratud veo algusaega (kui on määratud ajavahemik – enne varaseimat määratud aega).
+
+2. Hilinemised, seisuaja maksed, Tellimuse täitmata jätmine
+
+Kes hilines
+Hilinemise liik
+Hilinemise aeg*
+Maksed
+
+Vedaja
+Kauba kättesaamine
+Kuni 3 h
+Ei kohaldata
+
+Vedaja
+Kauba kättesaamine
+Rohkem kui 4 h
+50% Tellimuse hinnast
+
+Vedaja
+Kauba kohaletoimetamine
+Kuni 24 h
+Ei kohaldata
+
+Vedaja
+Kauba kohaletoimetamine
+Rohkem kui 48 h
+50% Tellimuse hinnast
+
+Saatja
+Kauba pealelaadimine
+Kuni 1 h
+Ei kohaldata
+
+Saatja
+Kauba pealelaadimine
+1 – 3 h
+Seisuaja määr iga tunni eest
+
+Saatja
+Kauba pealelaadimine
+Rohkem kui 3 h
+100% Tellimuse hinnast
+
+Saatja
+Kauba mahalaadimine
+Kuni 1 h
+Ei kohaldata
+
+Saatja
+Kauba mahalaadimine
+1 – 3 h
+Seisuaja määr iga tunni eest
+
+Saatja
+Kauba mahalaadimine
+Rohkem kui 3 h
+100% Tellimuse hinnast + seisuajatasu (kaup tuleb tagastada)
+
+Saatja
+Kauba tagasivõtmine
+Kuni 1 h
+Ei kohaldata
+
+Saatja
+Kauba tagasivõtmine
+1 – 3 h
+Seisuaja määr iga tunni eest
+
+Saatja
+Kauba tagasivõtmine
+Rohkem kui 3 h
+Kaup antakse hoiule Saatja kulul
+
+Vedaja
+Mis tahes hilinemine õnnetuse tõttu
+Kuni 24 h
+Ei kohaldata
+
+3. Seisuajatasu 1 tunni eest sõiduki liigi järgi
+
+Sõiduki liik
+Määr
+
+Sõiduautod, maasturid, maasturid haagistega jms
+20 eurot iga tunni eest
+
+Kaubikud kuni 3,5 t, kaubikud haagistega
+20 eurot iga tunni eest
+
+Veokid kuni 24 t
+40 eurot iga tunni eest
+
+Veokid kuni 24 t kraanaga
+40 eurot iga tunni eest
+
+Muud eriotstarbelised veokid
+50 eurot iga tunni eest
+
+* Kui kasutatakse muud sõidukitüüpi, kohaldatakse tasu, mis on määratud lähimale sarnasele sõidukitüübile.
+
+HEVVI APP – Digitaalne kaubaplatvorm
+
+SIA "HEVVI BALTIC"  |  Reg. nr 40203769832  | Jaunalstu iela 8, Spilve, Babites pagasts, LV-2101, Marupes novads, Latvia  |  support@hevvi.app  |  hevvi.app

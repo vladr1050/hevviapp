@@ -12,6 +12,7 @@ cta:
     quote: Saņemt cenu
 
 footer:
+    team: Hevvi operāciju komanda
     services: Pakalpojumi
     pallet_delivery: Palešu piegāde
     pallet_transport: Palešu pārvadājumi
@@ -34,10 +35,10 @@ service:
             text: 'Viena vai vairākas paletes: cena uzreiz, paņemšana līdz 24 h, piegāde līdz 48 h.'
         pallet_transport:
             title: Palešu pārvadājumi
-            text: 'Uzņēmumiem, kas sūta paletes bieži: kabinets, statusi un viens Hevvi rēķins.'
+            text: 'Uzņēmumiem, kas sūta paletes bieži: klienta konts, statusi un viens Hevvi rēķins.'
         cargo_delivery:
             title: Kravu piegāde
-            text: 'Smagās kravas no 45 kg līdz 32 t Latvijā, kā arī starp LV, LT un EE.'
+            text: 'Smagās kravas no 45 kg līdz 32 t Latvijā, Lietuvā un Igaunijā, valstu iekšienē un starp tām.'
         oversized_cargo:
             title: Nestandarta kravas
             text: 'Palete virs %weight% kg vai %height% cm, nestandarta pamatne vai krava bez paletes.'
@@ -52,7 +53,7 @@ pages:
         title: 'Palešu piegāde — viena vai vairākas paletes | Hevvi'
         description: 'Pasūtiet palešu piegādi: viena vai vairākas paletes, cena uzreiz, paņemšana līdz 24 h pēc apstiprināšanas, piegāde līdz 48 h.'
         h1: Palešu piegāde
-        lead: 'Viena vai vairākas paletes — no pieprasījuma līdz piegādei. Cena uzreiz, ja palete ir līdz %weight% kg un %height% cm augsta.'
+        lead: 'Viena vai vairākas paletes — no pieprasījuma līdz piegādei. Cena uzreiz, ja palete sver līdz %weight% kg un tās augstums nepārsniedz %height% cm.'
         chips:
             - 'Paletes'
             - 'Cena uzreiz'
@@ -90,38 +91,38 @@ pages:
             - title: Adreses un piekļuve
               text: 'Iekraušanas un izkraušanas vietas.'
         faq:
-            - q: 'Cik paletes var sūtīt vienā pasūtījumā?'
+            - q: 'Cik palešu var nosūtīt vienā pasūtījumā?'
               a: 'Vienu vai vairākas, kamēr kopējais svars nepārsniedz 32 t.'
-            - q: 'Kad cena ir uzreiz?'
-              a: 'Ja palete ir līdz %weight% kg un %height% cm augsta. Citādi cenu dod menedžeris.'
+            - q: 'Kad cena ir pieejama uzreiz?'
+              a: 'Ja palete sver līdz %weight% kg un tās augstums nepārsniedz %height% cm. Citādi cenu dod menedžeris.'
             - q: 'Kādi palešu izmēri der?'
               a: '120×80, 120×100 un 120×120 cm.'
             - q: 'Cik ātri paņem un piegādā?'
               a: 'Paņemšana līdz 24 h pēc apstiprināšanas, piegāde līdz 48 h pēc paņemšanas.'
             - q: 'Kur ved paletes?'
               a: 'Latvijā, Lietuvā un Igaunijā, valstu iekšienē un starp tām.'
-            - q: 'Vai vedat ADR un temperatūras kravas?'
+            - q: 'Vai vedat bīstamas kravas (ADR) un kravas, kurām jānodrošina noteikta temperatūra?'
               a: 'Nē.'
     pallet_transport:
         visual: status
         title: 'Palešu pārvadājumi uzņēmumiem | Hevvi'
-        description: 'Palešu pārvadājumi uzņēmumiem, kas sūta paletes bieži: ātrs pasūtījums kabinetā, viens Hevvi rēķins, statusi un rēķins pēc vienošanās.'
+        description: 'Palešu pārvadājumi uzņēmumiem, kas sūta paletes bieži: ātrs pasūtījums klienta kontā, viens Hevvi rēķins, statusi un rēķins pēc vienošanās.'
         h1: Palešu pārvadājumi
-        lead: 'Uzņēmumiem, kas sūta paletes bieži: ātrs pasūtījums kabinetā, apmaksa pēc rēķina pēc vienošanās, viens Hevvi rēķins un redzami pasūtījumu statusi.'
+        lead: 'Uzņēmumiem, kas sūta paletes bieži: ātrs pasūtījums klienta kontā, pēc vienošanās — apmaksa pēc rēķina, viens Hevvi rēķins un redzami pasūtījumu statusi.'
         chips:
             - 'Ātrs pasūtījums'
             - 'Viens Hevvi rēķins'
-            - 'Statusi kabinetā'
+            - 'Statusi klienta kontā'
             - 'LV/LT/EE'
         steps:
             - title: Izveidojiet pasūtījumu
               text: 'Paletes, svars, adreses.'
             - title: Saņemiet cenu
               text: 'Uzreiz standarta paletēm vai no menedžera.'
-            - title: Apstipriniet un sekojiet
+            - title: Apstipriniet un sekojiet līdzi
               text: 'Statuss redzams no paņemšanas līdz piegādei.'
             - title: Saņemiet piegādi un vienu Hevvi rēķinu
-              text: 'Pēc piegādes paliek viens Hevvi rēķins par pakalpojumu.'
+              text: 'Hevvi izraksta vienu rēķinu par katru pasūtījumu un nosūta to e-pastā.'
         facts:
             - label: Tips
               value: 'Uzņēmumiem'
@@ -132,7 +133,7 @@ pages:
             - label: Norēķini
               value: 'Viens Hevvi rēķins'
             - label: Statuss
-              value: 'Statuss kabinetā'
+              value: 'Statuss klienta kontā'
             - label: Ģeogrāfija
               value: 'LV, LT, EE'
         price_items:
@@ -146,23 +147,23 @@ pages:
               text: 'Standarta paletei cena var būt uzreiz; nestandarta — no menedžera.'
         faq:
             - q: 'Vai Hevvi der uzņēmumiem, kas sūta paletes bieži?'
-              a: 'Jā. Katru sūtījumu noformējat kabinetā, un pasūtījumu saraksts ar statusiem ir vienuviet. Rēķinu Hevvi izraksta par katru pasūtījumu un nosūta e-pastā.'
+              a: 'Jā. Katru sūtījumu noformējat klienta kontā, un pasūtījumu saraksts ar statusiem ir vienuviet. Rēķinu Hevvi izraksta par katru pasūtījumu un nosūta e-pastā.'
             - q: 'Vai uzņēmums var maksāt pēc rēķina?'
               a: 'Jā, pēc vienošanās.'
             - q: 'Vai būs viens rēķins?'
               a: 'Jā, Hevvi izraksta vienu rēķinu par pakalpojumu.'
-            - q: 'Vai var sekot statusam?'
+            - q: 'Vai var sekot līdzi pasūtījuma statusam?'
               a: 'Jā, no paņemšanas līdz piegādei.'
             - q: 'Kādi maršruti der?'
               a: 'Noliktava–veikals, noliktava–klients, arī starp LV, LT un EE.'
-            - q: 'Vai vedat ADR un temperatūras kravas?'
+            - q: 'Vai vedat bīstamas kravas (ADR) un kravas, kurām jānodrošina noteikta temperatūra?'
               a: 'Nē.'
     cargo_delivery:
         visual: trucks
         title: 'Kravu piegāde līdz 32 t — LV, LT, EE | Hevvi'
-        description: 'Smago kravu piegāde no 45 kg līdz 32 t: būvmateriāli, iekārtas, mēbeles. Latvijā, kā arī starp LV, LT un EE.'
+        description: 'Smago kravu piegāde no 45 kg līdz 32 t: būvmateriāli, iekārtas, mēbeles. Latvijā, Lietuvā un Igaunijā, valstu iekšienē un starp tām.'
         h1: Kravu piegāde
-        lead: 'Smagās kravas no 45 kg līdz 32 t — paletes, būvmateriāli, iekārtas un mēbeles. Latvijā, kā arī starp LV, LT un EE.'
+        lead: 'Smagās kravas no 45 kg līdz 32 t — paletes, būvmateriāli, iekārtas un mēbeles. Latvijā, Lietuvā un Igaunijā, valstu iekšienē un starp tām.'
         chips:
             - '45 kg–32 t'
             - 'Ne tikai paletes'
@@ -172,7 +173,7 @@ pages:
             - title: Aprakstiet kravu
               text: 'Tips, svars, izmēri un adreses.'
             - title: Saņemiet cenu
-              text: 'Uzreiz vai no menedžera, ja krava ir nestandarta.'
+              text: 'Standarta paletēm cena parādās uzreiz; citos gadījumos cenu sagatavo menedžeris.'
             - title: Apstipriniet pasūtījumu
               text: 'Paņemšana līdz 24 h pēc apstiprināšanas.'
             - title: Saņemiet piegādi
@@ -183,7 +184,7 @@ pages:
             - label: Kravas
               value: 'Paletes, būvmateriāli, iekārtas, mēbeles'
             - label: Ģeogrāfija
-              value: 'Latvijā, kā arī starp LV, LT un EE'
+              value: 'Latvijā, Lietuvā un Igaunijā, valstu iekšienē un starp tām'
             - label: Paņemšana
               value: 'Līdz 24 h pēc apstiprināšanas'
             - label: Termiņš
@@ -194,23 +195,23 @@ pages:
             - title: Kravas svars
               text: 'Kopējais sūtījuma svars.'
             - title: Gabarīti un iepakojums
-              text: 'Izmēri un tas, kā krava ir sagatavota vešanai.'
+              text: 'Izmēri un tas, kā krava ir sagatavota transportēšanai.'
             - title: Maršruts
-              text: 'Latvijā, kā arī starp LV, LT un EE.'
+              text: 'Latvijā, Lietuvā un Igaunijā, valstu iekšienē un starp tām.'
             - title: Iekraušana un piekļuve
               text: 'Kā kravu var paņemt un izkraut.'
         faq:
             - q: 'Vai vedat tikai paletes?'
               a: 'Nē. Vedam smagās kravas no 45 kg līdz 32 t, arī būvmateriālus, iekārtas un mēbeles.'
             - q: 'Kur notiek piegāde?'
-              a: 'Latvijā, kā arī starp LV, LT un EE.'
+              a: 'Latvijā, Lietuvā un Igaunijā, valstu iekšienē un starp tām.'
             - q: 'Kāds ir maksimālais svars?'
               a: 'Līdz 32 t.'
             - q: 'Cik ātri piegādājat?'
               a: 'Paņemšana līdz 24 h pēc apstiprināšanas, piegāde līdz 48 h pēc paņemšanas.'
             - q: 'Kad cena nāk no menedžera?'
               a: 'Ja krava nav standarta palete vai maršrutu nevar aprēķināt automātiski.'
-            - q: 'Vai vedat ADR un temperatūras kravas?'
+            - q: 'Vai vedat bīstamas kravas (ADR) un kravas, kurām jānodrošina noteikta temperatūra?'
               a: 'Nē.'
     oversized_cargo:
         visual: form
@@ -265,5 +266,5 @@ pages:
               a: 'Paņemšanas laiku saskaņojam pēc cenas apstiprināšanas.'
             - q: 'Kur ved nestandarta kravas?'
               a: 'Latvijā, Lietuvā un Igaunijā.'
-            - q: 'Vai vedat ADR un temperatūras kravas?'
+            - q: 'Vai vedat bīstamas kravas (ADR) un kravas, kurām jānodrošina noteikta temperatūra?'
               a: 'Nē.'

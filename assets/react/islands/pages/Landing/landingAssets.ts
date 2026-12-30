@@ -38,7 +38,7 @@ export type LandingSlide = {
 	mobileVisualHeight: number
 }
 
-export const landingSlides: LandingSlide[] = [
+export const landingSlides = (palletMaxWeightKg = 900, palletHeightCm = 188): LandingSlide[] => [
 	{
 		step: '01',
 		title: 'Add your cargo',
@@ -54,7 +54,7 @@ export const landingSlides: LandingSlide[] = [
 	{
 		step: '02',
 		title: 'Get an instant price',
-		description: 'No tenders, no phone calls. The price appears immediately.',
+		description: `No tenders, no phone calls. For standard pallets up to ${palletMaxWeightKg} kg and ${palletHeightCm} cm high, the price appears immediately. For other cargo, a manager prepares a quote.`,
 		stageClass: 'stageSlide2',
 		visual: '',
 		visualWidth: 779,

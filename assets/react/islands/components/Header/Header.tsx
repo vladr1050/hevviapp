@@ -19,12 +19,13 @@ interface HeaderProps {
 	}
 	isCarrier?: boolean
 	device?: DeviceType
+	registrationOpen?: boolean
 }
 
 /** Set to `false` to hide the auth link in the header on login/registration pages. */
 const SHOW_AUTH_LINK_IN_HEADER = true
 
-export const Header: FC<HeaderProps> = ({ user, isCarrier, device }) => {
+export const Header: FC<HeaderProps> = ({ user, isCarrier, device, registrationOpen = false }) => {
 	const { push, pathname } = useLocation()
 
 	const { isMobile } = useDevice(device)
@@ -79,10 +80,16 @@ export const Header: FC<HeaderProps> = ({ user, isCarrier, device }) => {
 											href={
 												pathname === Routes.REGISTRATION
 													? Routes.LOGIN
-													: Routes.REGISTRATION
+													: registrationOpen
+														? Routes.REGISTRATION
+														: '/#early-access'
 											}
 										>
-											{pathname === Routes.REGISTRATION ? 'Login' : 'Register'}
+											{pathname === Routes.REGISTRATION
+												? 'Login'
+												: registrationOpen
+													? 'Register'
+													: 'Get early access'}
 										</a>
 									)}
 								</div>

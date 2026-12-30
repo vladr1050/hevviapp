@@ -1,0 +1,444 @@
+HEVVI APP GENERAL TERMS AND CONDITIONS FOR SENDERS
+
+Applicable to both legal entities (companies) and private individuals
+
+SIA "HEVVI BALTICS" | Reg. No. 40203769832 | HEVVI BALTICS
+
+IMPORTANT NOTICE FOR PRIVATE INDIVIDUALS (CONSUMERS):
+
+If you are a natural person acting outside your trade, business or profession (a consumer), the provisions marked [CONSUMERS ONLY] apply to you and grant additional rights under the Consumer Rights Protection Law. Provisions marked [COMPANIES ONLY] apply only to legal entities and merchants. Unmarked provisions apply to all Senders.
+
+Contents
+
+Definitions
+
+General terms
+
+Authorisations
+
+Placing and cancelling orders
+
+Confirmation of carriage performance
+
+Carriage safety, liability and insurance
+
+Delay, waiting time, non-performance of carriage
+
+Carriage fee, Hevvi App commission and other payments
+
+Carrier rating
+
+Information, confidentiality, privacy rules, intellectual property
+
+Statutory rights of consumers (private individuals)
+
+Annex – Fees and time limits
+
+1. Definitions
+
+Administrator – a natural person entitled to represent the Sender as: (i) its legal representative (board member, procurator or similar) – applies to legal entities; (ii) an Administrator indicated when registering on the Platform; or (iii) an Administrator registered by another Administrator. If the Sender is a private individual, that person acts as the Administrator.
+
+Hevvi App – SIA "HEVVI BALTICS", registration number 40203769832 in the Commercial Register of the Republic of Latvia, legal address: Jaunalstu iela 8, Spilve, Babītes pagasts, LV-2101, Mārupes novads, Latvia, operating under the Hevvi App brand.
+
+Hevvi App Agreement – the agreement between Hevvi App and the Sender concluded upon registration on the Platform, consisting of these Terms, including the Annex, the Sender data provided during registration and any special terms, as amended from time to time in the manner set out in the Terms.
+
+Hevvi App commission – the fee paid by the Sender to Hevvi App for each Carriage Contract concluded on the Platform, set as a percentage of the Carriage Fee or as a fixed fee per Order.
+
+Cargo – the goods that the Sender and the Carrier have agreed to carry on the Platform through Hevvi App in accordance with the Terms.
+
+Manager – a natural person registered on the Platform as a Manager by an Administrator. Not applicable to private individuals.
+
+Sender – a legal entity or natural person (including a private individual) registered to operate on the Platform as a Sender and ordering a carriage service on the Platform. The Sender status does not change even if carriage starts at a third party.
+
+Terms – these Hevvi App General Terms and Conditions for Senders and all amendments thereto.
+
+Order – a request to perform a specific carriage, submitted on the Platform.
+
+Carriage Contract – a contract for a specific carriage concluded between the Sender and the Carrier through the Platform in the manner provided in these Terms.
+
+Additional Payments – all payments that, under these Terms, the Sender must pay to the Carrier or vice versa, including cancellation fees, delay fees and waiting-time fees, excluding the Carriage Fee.
+
+Carriage Fee – the fee for the carriage service that the Sender has undertaken to pay to the Carrier through Hevvi App under the Carriage Contract.
+
+Carrier – a merchant registered to operate on the Platform as a Carrier.
+
+Delivery Report – a document automatically created on the Platform confirming performance of the carriage and the main actions taken during it.
+
+Annex – the annex to the Terms, forming an integral part of them.
+
+Platform – the Hevvi App electronic information-exchange system.
+
+Party – Hevvi App or the Sender; Parties – Hevvi App and the Sender together.
+
+VAT – value added tax determined under the laws of the Republic of Latvia and the EU.
+
+Consignee – a legal entity or natural person indicated by the Sender in the Order as the recipient of the Cargo, including the Sender itself.
+
+Consumer – a Sender who is a natural person and concludes the Hevvi App Agreement for purposes unrelated to that person’s trade, business or profession.
+
+2. General terms
+
+2.1 The Hevvi App Agreement is concluded when the Sender registers on the Platform. Hevvi App may refuse registration to any person without disclosing the reason.
+
+2.2 The Sender undertakes to perform all obligations towards both Hevvi App and the Carriers arising from the Hevvi App Agreement and the Carriage Contracts. Company Senders assume full responsibility for all their Administrators, Managers and other representatives.
+
+2.3 Hevvi App operates the Platform as an information society service provider, providing a technical tool for Senders and Carriers to place and accept Orders (to conclude Carriage Contracts), to confirm carriage performance, to settle payments for carriage services and to use the other services provided in the Terms.
+
+Hevvi App provides only a digital platform that connects Senders with independent Carriers. The Carriage Contract is concluded directly between the Sender and the Carrier. Hevvi App is not a party to that contract and is not liable for its performance.
+
+2.4 Hevvi App informs the Sender that Carriers, upon registering on the Platform, assume obligations towards the Sender under the Hevvi App General Terms and Conditions for Carriers; however, Hevvi App is not liable for performance of the Carriers’ obligations, except solely in the cases expressly provided in the Terms.
+
+2.5 Hevvi App may change the terms of the Hevvi App Agreement at any time, informing the Sender of material changes on the Platform or by a separate notice. For Consumers, material changes require re-acceptance, and the Consumer may terminate the agreement without penalty if acceptance is not given. For Company Senders, material changes take effect on the next business day after notice.
+
+2.6 Either Party may cancel the Sender’s registration on the Platform at any time, thereby terminating the Hevvi App Agreement, without disclosing the reason. Termination of the Hevvi App Agreement does not release the Parties from full performance of obligations already arisen, including the confidentiality duties in Chapter 10.
+
+2.7 Hevvi App may suspend services if the Sender has breached the Hevvi App Agreement, a Carriage Contract or applicable law.
+
+2.8 All legal relations are governed by the laws of the Republic of Latvia, without prejudice to the mandatory consumer-protection rules of the Consumer’s country of habitual residence.
+
+2.9 Disputes between Hevvi App and Company Senders shall be resolved in the courts of the Republic of Latvia at Hevvi App’s legal address. Consumers may apply to the Consumer Rights Protection Centre (PTAC) or use alternative dispute resolution (ADR).
+
+2.10 Sender’s acknowledgement
+
+The Sender understands and agrees that:
+
+the carriage service is provided by the Carrier;
+
+Hevvi App acts only as an intermediary;
+
+all risks related to the carriage rest with the Carrier.
+
+2.11 No warranties
+
+Hevvi App gives no warranties regarding:
+
+delivery time;
+
+quality of carriage;
+
+the Carrier’s actions.
+
+3. Authorisations
+
+3.1 [COMPANIES ONLY] Only Administrators are entitled, on behalf of the Sender, to accept changes to the Hevvi App Agreement, to register, delete and replace Administrators and Managers, and to notify a change of the Sender’s bank account under clause 8.9. Administrators may also perform all Manager functions.
+
+3.2 [COMPANIES ONLY] Managers are entitled, on behalf of the Sender, to conclude and cancel Carriage Contracts, to represent the Sender in all matters related to their performance, and to perform other actions provided in Chapters 4, 5 and 7, insofar as the Manager’s authorisation is not restricted on the Platform.
+
+3.3 The Sender agrees that authentication on the Platform is performed by checking login credentials regardless of the device or access method used (mobile app or web browser). The Sender is responsible for ensuring that the Platform is used only from secure and authorised devices and undertakes to treat as binding all actions performed with the relevant login credentials within the scope of authorisation. The Sender bears all risks of unauthorised access to the Platform regardless of the device or access method used.
+
+3.4 For handover and receipt of the Cargo, the Sender accepts identification of persons by the following valid documents: (i) passport; (ii) identity card issued in the Republic of Latvia or another EU Member State; (iii) driving licence issued in the Republic of Latvia or another EU Member State.
+
+4. Placing and cancelling orders
+
+4.1 An Order placed by the Sender is available to all Carriers registered on the Platform who meet the criteria indicated in the Order (operating territory, vehicle parameters, working hours, rating and similar; the Sender may indicate or exclude specific Carriers). Until the Order is accepted, the Sender’s identity is not disclosed. Orders may be placed under the fixed-price procedure.
+
+4.2 Fixed-price procedure:
+
+4.2.1 A fixed price may be recommended on the Platform.
+
+4.2.2 The Carriage Contract is concluded with the Carrier who first accepts the Order. If no Carrier accepts the price within the set time, the Order lapses and must be placed again.
+
+4.2.3 If the Sender has accepted the offer on the Platform within the set time, the Carriage Contract is concluded.
+
+4.2.4 If several Carriers have offered the same price and have not changed other Order terms, the Carriage Contract is concluded with the Carrier who submitted the offered price earlier.
+
+4.3 The Carriage Contract consists of the terms indicated in the relevant Order, the agreed price and the terms provided in Chapters 5–8.
+
+4.4 The Sender or the Carrier may cancel a concluded Carriage Contract by making the payments set out in the Annex and/or indicated on the Platform (depending on the time of cancellation), or without payment if the Annex so provides. The Sender and the Carrier may agree on the Platform on a different cancellation fee.
+
+4.6 [CONSUMERS ONLY] A private individual who has placed an Order for a future date may cancel the Order free of charge more than 12 hours before the planned start of carriage. When ordering immediate carriage, the Consumer expressly requests that performance start immediately and understands that the right of withdrawal does not apply after carriage has started. In the event of a refund (for example, cancellation or non-performance by the Carrier), Hevvi App refunds within 14 days to the original payment method.
+
+5. Confirmation of carriage performance
+
+5.1 Acceptance of the Cargo for carriage and delivery at destination, as well as other carriage stages, are recorded in the Platform web application according to the rules below.
+
+The Carrier is not entitled to receive payment from Hevvi App for carriage whose performance has not been duly recorded in the Platform mobile application.
+
+5.2 Acceptance of the Cargo for carriage is recorded in the Carrier’s Platform web application by the Carrier indicated in the Carriage Contract, according to the instructions provided there.
+
+5.3 Delivery of the Cargo at destination is recorded in the Platform web application by the Carrier indicated in the Carriage Contract and/or the Consignee’s representative and/or the Sender, according to the instructions in the application.
+
+5.4 Sender confirmation:
+
+5.4.1 The Sender verifies delivery of the Cargo at destination by contacting the Consignee independently and confirms it in the Platform web application. The Sender’s confirmation on the Platform is sufficient.
+
+5.4.2 If the Cargo has been delivered and the Carrier has attempted to confirm delivery, but the Sender has not confirmed it on the Platform, the Sender’s delay is treated as waiting time at Cargo receipt.
+
+5.5 Paper-form report (consignment note):
+
+5.5.1 Delivery of the Cargo is recorded in a paper-form report by the Driver and the Consignee’s representative by entering identification data and signing it. If necessary, the Sender issues the report to the Driver at loading. One copy is kept by the Carrier; the others are handed to the Sender.
+
+5.6 Carrier confirmation:
+
+5.6.1 Delivery of the Cargo at destination is recorded by the Carrier.
+
+5.6.2 If the Consignee’s representative indicated in the Carriage Contract is not present at the delivery place, the Carrier must contact the Sender.
+
+5.7 The Sender may require in the Order that the unloaded Cargo be photographed. In that case, delivery may be confirmed only after the photos have been uploaded. Hevvi App does not review the photos and is not liable for their content.
+
+5.8 For Cargo acceptance and handover recorded on the Platform, a Delivery Report is created on the Platform and sent to the Sender and the Carrier at the email addresses indicated in the Carriage Contract. The Delivery Report is sufficient confirmation of performance of the carriage service.
+
+5.9 If needed for dispute resolution or submission to authorities, at the Carrier’s request Hevvi App issues a Delivery Report certified with a qualified electronic signature.
+
+6. Carriage safety, liability and insurance
+
+6.1 Upon registering on the Platform, Carriers confirm that they hold all necessary licences, permits and insurance. Hevvi App has the right, but not the duty, to check Carrier compliance. If non-compliance is found before loading, the Sender may refuse to load the Cargo, and the Carrier is then treated as having failed to perform the Carriage Contract.
+
+6.2 Hevvi App informs the Sender that Carriers registered on the Platform undertake, under the Hevvi App General Terms and Conditions for Carriers: (a) to use only technically sound vehicles; (b) to allow only qualified, sober and fit drivers to drive; (c) to secure and carry the Cargo safely; and (d) not to leave the vehicle unattended where the Cargo could be damaged or stolen.
+
+6.3 If the Carriage Contract does not provide a Cargo loading and unloading service, the Sender is responsible for loading and unloading the Cargo, whether performed by the Sender, the Consignee or a third party. If such a service is provided, the Carrier is responsible for it.
+
+6.4 The Sender must follow, and ensure that the Consignee follows, the Carrier’s instructions on safe placement of the Cargo in the vehicle or unloading from it.
+
+6.5 The Sender is liable for damage to the Carrier’s vehicle, the road or third-party property and for personal injury caused by the Cargo’s properties or defects, unless the dangerous property or defect was obvious and the Carrier acted with gross negligence or intent.
+
+6.6 Obvious Cargo damage that may have arisen during carriage must be reported on the Platform at the time of Cargo receipt, together with photographs. Damage reported later requires the Sender to prove when it arose. Cargo damage that is not obvious must be reported on the Platform no later than the next business day after Cargo receipt. Claims for Cargo damage cannot be brought after the time limit in this clause.
+
+6.7 Insurance
+
+6.7.1 [COMPANIES ONLY] Company Senders must insure the Cargo for its full value, including during transport, loading and unloading, insofar as such insurance is reasonably available and consistent with normal commercial practice.
+
+6.7.2 [CONSUMERS ONLY] Private individuals are advised to insure the Cargo for its full value.
+
+6.7.3 The Hevvi App General Terms and Conditions for Carriers require Carriers to insure the vehicle for its full value, the Cargo for at least EUR 50,000 and civil liability for damage to the Cargo for at least EUR 100,000.
+
+6.7.4 [COMPANIES ONLY] If a Company Sender has not fulfilled the insurance duties, it cannot bring against the Carrier claims that would have been covered by insurance had it been in place.
+
+6.7.5 Hevvi App has the right, but not the duty, to insure the Cargo and/or civil liability. Hevvi App is in no circumstances liable for non-payment of any insurance indemnity.
+
+6.8 Hevvi App is not liable for the Cargo, performance of carriage or the Carrier’s actions. Hevvi App’s liability is in any event limited to the amount of the Hevvi App commission. Hevvi App is not liable for indirect losses or lost profit.
+
+6.9 Cargo declaration
+
+The Sender confirms that the Cargo:
+
+is not prohibited;
+
+is safe to carry;
+
+is properly described on the Platform.
+
+7. Delay, waiting time, non-performance of carriage
+
+7.1 For delay beyond the Cargo collection or delivery time set in the Carriage Contract, the Carrier pays the Sender (and Hevvi App receives the corresponding amount from the Carrier and pays the received amount to the Sender) the payments set out in the Annex. If delay in Cargo collection exceeds the maximum time in the Annex, the Carrier is treated as having failed to perform the Carriage Contract, and the contract is cancelled.
+
+7.2 For delay beyond the Cargo loading, acceptance or unloading time set in the Carriage Contract, the Sender pays the Carrier (and Hevvi App receives the corresponding amount from the Sender and transfers the received amount to the Carrier) the payments set out in the Annex. If loading delay exceeds the time in the Annex, the Carriage Contract is treated as cancelled.
+
+7.3 If unloading delay exceeds the time in the Annex, the Carrier may return the Cargo to the point of dispatch, and the Sender must take the Cargo back. If delay in taking the Cargo back exceeds the set time, the Carrier may place the Cargo in storage at the Sender’s expense.
+
+7.4 If any deadline in the Carriage Contract is set as a time window (from–to), delay is counted from the later deadline.
+
+7.5 If Cargo delivery on time is impossible because of an accident or vehicle breakdown and the Carrier has notified this on the Platform, the deadlines are extended by the time set in the Annex.
+
+7.6 The payments mentioned in this Chapter may be claimed on the Platform no later than 24 hours after the Cargo delivery time set in the Carriage Contract. The Sender has no right to claims that are not submitted within the set time and manner.
+
+7.7 A claim may be disputed on the Platform within 2 business days of receipt. A claim not disputed in the set manner and time becomes indisputable and binding on the Sender.
+
+7.8 The Sender and the Carrier are not liable for losses or other claims for delay or non-performance that are not expressly set out in this Chapter.
+
+7.9. Claims procedure
+
+All claims for Cargo damage, loss or delay must be submitted directly to the Carrier. Hevvi App may provide technical support but does not assume liability for the outcome of the dispute.
+
+8. Carriage fee, Hevvi App commission and other payments
+
+8.1.1 Carriage Fee. For carriage services under Carriage Contracts concluded and whose performance is confirmed under Chapters 4 and 5, the Sender pays the Carriage Fee to the Carrier through Hevvi App. Hevvi App acts as a payment-collection and settlement-administration intermediary in the Sender’s name and interest. Receipt of payment in Hevvi App’s account is treated as payment to the Carrier.
+
+8.1.2 Senders must pay the Carriage Fee in advance at the time of placing the Order, using a payment method available on the Platform (bank card, online payment or another method indicated by Hevvi App). The Order is confirmed only after successful payment.
+
+8.1.3 Upon conclusion of the Carriage Contract, the Carrier has assigned to Hevvi App the claims against the Sender for payment of the Carriage Fee. The Sender is not entitled to pay the Carrier directly.
+
+8.2 Hevvi App commission. For each Carriage Contract concluded on the Platform, the Sender pays Hevvi App a commission according to the amounts set in the Hevvi App Agreement. Hevvi App may waive the commission for Orders cancelled in accordance with the Terms.
+
+8.3 Additional Payments. Hevvi App intermediates settlement of Additional Payments under the following rules:
+
+8.3.1 Hevvi App will pay the Sender only those Additional Payments that the Carriers have actually paid. Hevvi App is in no case liable for payment of an Additional Payment if the relevant Carrier has not paid it.
+
+8.3.2 For Additional Payments claimed and accepted, or treated as accepted, on the Platform in a calendar week, Hevvi App will issue an invoice to the Sender or the relevant Carrier within 2 business days after the end of that calendar week.
+
+8.3.3 If the invoice is issued to the Sender, the Sender pays it by Friday of the same week. Statutory interest applies to late payment.
+
+8.4 Other Hevvi App services. Hevvi App may provide additional services for an additional fee. Late-payment interest of 0.2% of the overdue amount is payable for each day of delay.
+
+8.5 [COMPANIES ONLY] Credit limit. Hevvi App sets a credit limit for the Sender up to which the total of concluded and unpaid Carriage Contracts may reach. Hevvi App may change the credit limit at any time. When the credit limit is reached or exceeded, the ability to place new Orders may be suspended. The Sender may make an advance payment at any time.
+
+8.6 All invoices issued by Hevvi App are sent to the Sender’s email address indicated on the Platform and uploaded to the Platform. Invoices issued by Hevvi App are valid without signature. The Sender must review invoices in good time.
+
+8.7 [COMPANIES ONLY] Upon registering on the Platform, a Company Sender authorises Hevvi App to issue the invoices provided in clause 8.3 in the Carrier’s name. The Sender undertakes to include such invoices in its VAT returns and to pay VAT.
+
+8.8 Hevvi App has the right, but not the duty, to set off mutual payments between Hevvi App and the Sender.
+
+8.9 All payments from Hevvi App to the Sender are made to the bank account or payment method indicated during registration. A change of bank account must be notified to Hevvi App according to the procedure set on the Platform.
+
+9. Carrier rating
+
+9.1 After each Order is performed, the Sender will be invited to rate the Carrier’s service on a scale from 1 to 5. The Sender may submit only one rating per Order.
+
+9.2 The Carrier’s current rating is the average of Sender ratings over the last 12 months. Upon registering on the Platform, the Carrier is assigned a rating of 4.
+
+9.3 The Carrier’s current rating is available to the Sender. The Platform may allow a minimum rating requirement to be set for sending an Order.
+
+9.4 Hevvi App is not liable for the criteria by which Senders rate Carriers or for how the rating is used.
+
+10. Information, confidentiality, privacy rules, intellectual property
+
+10.1 The Parties do not disclose information about any transactions between them without the relevant Party’s consent. The Sender does not disclose information about payments and other transaction terms with Hevvi App without Hevvi App’s express consent, except where disclosure is mandatory under law. For private individuals, confidentiality duties apply only to the extent consistent with applicable law. Confidentiality obligations survive for 2 years after registration ends.
+
+10.2 The Parties process personal data in accordance with the GDPR and applicable data-protection law. Company Senders inform their employees whose personal data are transferred to Hevvi App. Information on personal-data processing is available in the Hevvi App Privacy Policy at hevvi.app/privatuma-politika.
+
+10.3 [CONSUMERS ONLY] As a Consumer, you have the right to request access to your personal data, rectification, erasure, restriction of processing and portability, and to object to processing under the GDPR. To exercise these rights, please contact Hevvi App at support@hevvi.app.
+
+10.4 Customer service is intended to help the Sender use the Platform. The Sender is invited to submit questions, suggestions and complaints in the Platform Contacts section or by email to support@hevvi.app. Hevvi App will respond to consumer complaints within a reasonable time and in accordance with applicable consumer-protection law.
+
+10.5 All software used to provide Hevvi App services and all intellectual-property rights in Platform content are the exclusive property of Hevvi App or its service providers. These Terms do not grant the Sender intellectual-property rights in Hevvi App services or Platform content.
+
+10.6 Hevvi App retains exclusive ownership of all information obtained from the Sender and others through the Platform and of the Hevvi App database. Hevvi App may use such information in accordance with the Privacy Policy.
+
+10.7 No person may copy, extract, publish, integrate or otherwise use Platform content or the Hevvi App brand without Hevvi App’s express written permission. Any unauthorised use is a material infringement of intellectual-property rights.
+
+11. Statutory rights of consumers (private individuals)
+
+This Chapter applies only to Senders who are Consumers (natural persons acting outside their trade, business or profession).
+
+11.1 Price transparency. Before the Order is confirmed, the Consumer is clearly shown the full Order price, including the Carriage Fee and the Hevvi App commission. No additional costs will be applied without the Consumer’s express consent.
+
+11.2 Right of withdrawal. If the Consumer places an Order for a future date, the Consumer may withdraw from the Carriage Contract within 2 calendar days from the date the Carriage Contract is concluded, without giving a reason and without penalty, unless performance has started. If the Consumer orders immediate carriage, the Consumer expressly requests that the service start immediately and understands that the right of withdrawal does not apply after performance has started.
+
+11.3 Refund. If the Consumer becomes entitled to a refund (for example, withdrawal, cancellation or non-performance by the Carrier), Hevvi App refunds to the original payment method within 14 calendar days from the moment the refund right arises.
+
+11.4 Submitting complaints. Consumers may submit complaints about Hevvi App services by email to support@hevvi.app or in the Platform Contacts section. Hevvi App will acknowledge receipt of the complaint within 5 business days and will seek to resolve it within 30 calendar days. If the complaint is not resolved, the Consumer may apply to the Consumer Rights Protection Centre (PTAC), Brīvības iela 55, Rīga, LV-1010, tel. 65452554, www.ptac.gov.lv, or use the European Commission online dispute-resolution platform at ec.europa.eu/odr.
+
+11.5 Liability limitations for Consumers. Nothing in these Terms limits or excludes Hevvi App’s liability to Consumers for: (i) harm caused by Hevvi App’s fault; (ii) misleading statements; or (iii) any other case in which limiting liability is prohibited under applicable law.
+
+11.6 Applicable law for Consumers. Regardless of the choice of law in these Terms, Consumers always enjoy the mandatory consumer-protection rules of the law of the country of their habitual residence.
+
+Annex – Fees and time limits
+
+This Annex is an integral part of the Hevvi App General Terms and Conditions for Senders. Capitalised terms have the same meaning as in the Terms. All amounts are exclusive of VAT, which applies in addition. Provisions marked [CONSUMERS ONLY] or [COMPANIES ONLY] apply only to the relevant type of Sender.
+
+1. Order cancellation fee
+
+Who cancels the Order
+Cancellation time*
+Cancellation fee
+
+Sender or Carrier
+More than 2 h
+The fee indicated on the Platform for the specific Order; if none, free of charge
+
+Sender or Carrier
+2 – 1 h
+50% of the Order price
+
+Sender
+Less than 1 h
+100% of the Order price
+
+Carrier
+Less than 1 h
+100% of the Order price
+
+* Hours before the carriage start time set in the Order (if a time window is set – before the earliest set time).
+
+2. Delays, waiting-time payments, Order non-performance
+
+Who delayed
+Type of delay
+Delay time*
+Payments
+
+Carrier
+Cargo collection
+Up to 3 h
+Not applied
+
+Carrier
+Cargo collection
+More than 4 h
+50% of the Order price
+
+Carrier
+Cargo delivery
+Up to 24 h
+Not applied
+
+Carrier
+Cargo delivery
+More than 48 h
+50% of the Order price
+
+Sender
+Cargo loading
+Up to 1 h
+Not applied
+
+Sender
+Cargo loading
+1 – 3 h
+Waiting-time rate for each hour
+
+Sender
+Cargo loading
+More than 3 h
+100% of the Order price
+
+Sender
+Cargo unloading
+Up to 1 h
+Not applied
+
+Sender
+Cargo unloading
+1 – 3 h
+Waiting-time rate for each hour
+
+Sender
+Cargo unloading
+More than 3 h
+100% of the Order price + waiting-time fee (Cargo to be returned)
+
+Sender
+Taking the Cargo back
+Up to 1 h
+Not applied
+
+Sender
+Taking the Cargo back
+1 – 3 h
+Waiting-time rate for each hour
+
+Sender
+Taking the Cargo back
+More than 3 h
+Cargo to be placed in storage at the Sender’s expense
+
+Carrier
+Any delay due to an accident
+Up to 24 h
+Not applied
+
+3. Waiting-time fee per hour by vehicle type
+
+Vehicle type
+Rate
+
+Passenger cars, SUVs, SUVs with trailers and similar
+EUR 20 per hour
+
+Vans up to 3.5 t, vans with trailers
+EUR 20 per hour
+
+Trucks up to 24 t
+EUR 40 per hour
+
+Trucks up to 24 t with a crane
+EUR 40 per hour
+
+Other special trucks
+EUR 50 per hour
+
+* If another vehicle type is used, the fee set for the closest similar vehicle type applies.
+
+HEVVI APP – Digital cargo platform
+
+SIA "HEVVI BALTIC"  |  Reg. No. 40203769832  | Jaunalstu iela 8, Spilve, Babites pagasts, LV-2101, Marupes novads, Latvia  |  support@hevvi.app  |  hevvi.app

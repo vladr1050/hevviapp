@@ -12,6 +12,7 @@ cta:
     quote: Get a quote
 
 footer:
+    team: Hevvi Operations Team
     services: Services
     pallet_delivery: Pallet delivery
     pallet_transport: Pallet transport
@@ -34,7 +35,7 @@ service:
             text: 'One or several pallets: instant price, pickup within 24 h, delivery within 48 h.'
         pallet_transport:
             title: Pallet transport
-            text: 'For companies that send pallets often: cabinet, statuses and one Hevvi invoice.'
+            text: 'For companies that send pallets often: customer account, statuses and one Hevvi invoice.'
         cargo_delivery:
             title: Cargo delivery
             text: 'Heavy cargo from 45 kg to 32 t in Latvia, Lithuania and Estonia, including cross-border routes.'
@@ -52,7 +53,7 @@ pages:
         title: 'Pallet delivery — one or several pallets | Hevvi'
         description: 'Book pallet delivery: one or several pallets, instant price, pickup within 24 h after confirmation, delivery within 48 h.'
         h1: Pallet delivery
-        lead: 'One or several pallets — from request to delivery. Instant price when a pallet is up to %weight% kg and %height% cm high.'
+        lead: 'One or several pallets — from request to delivery. Instant price when a pallet weighs up to %weight% kg and is no more than %height% cm high.'
         chips:
             - 'Pallets'
             - 'Instant price'
@@ -93,10 +94,10 @@ pages:
             - q: 'How many pallets can I send in one order?'
               a: 'One or several, as long as the total weight stays within 32 t.'
             - q: 'When is the price instant?'
-              a: 'When a pallet is up to %weight% kg and %height% cm high. Otherwise a manager quotes the price.'
+              a: 'When a pallet weighs up to %weight% kg and is no more than %height% cm high. Otherwise a manager quotes the price.'
             - q: 'Which pallet sizes work?'
               a: '120×80, 120×100 and 120×120 cm.'
-            - q: 'How fast is pickup and delivery?'
+            - q: 'How fast are pickup and delivery?'
               a: 'Pickup within 24 h after confirmation, delivery within 48 h after pickup.'
             - q: 'Where do you deliver pallets?'
               a: 'In Latvia, Lithuania and Estonia, domestically and between these countries.'
@@ -105,13 +106,13 @@ pages:
     pallet_transport:
         visual: status
         title: 'Pallet transport for companies | Hevvi'
-        description: 'Pallet transport for companies that send pallets often: fast cabinet orders, one Hevvi invoice, statuses and invoicing by agreement.'
+        description: 'Pallet transport for companies that send pallets often: fast customer account orders, one Hevvi invoice, statuses and invoicing by agreement.'
         h1: Pallet transport
-        lead: 'For companies that send pallets often: a fast cabinet order, invoice payment by agreement, one Hevvi invoice and visible order statuses.'
+        lead: 'For companies that send pallets often: a fast customer account order, invoice payment by agreement, one Hevvi invoice and visible order statuses.'
         chips:
             - 'Fast order'
             - 'One Hevvi invoice'
-            - 'Cabinet statuses'
+            - 'Customer account statuses'
             - 'LV/LT/EE'
         steps:
             - title: Create the order
@@ -121,7 +122,7 @@ pages:
             - title: Confirm and track
               text: 'The status is visible from pickup to delivery.'
             - title: Receive delivery and one Hevvi invoice
-              text: 'After delivery, one Hevvi invoice remains for the service.'
+              text: 'Hevvi issues one invoice for each order and sends it by email.'
         facts:
             - label: Type
               value: 'For companies'
@@ -132,7 +133,7 @@ pages:
             - label: Billing
               value: 'One Hevvi invoice'
             - label: Status
-              value: 'Status in the cabinet'
+              value: 'Status in the customer account'
             - label: Geography
               value: 'LV, LT, EE'
         price_items:
@@ -146,7 +147,7 @@ pages:
               text: 'A standard pallet may be priced instantly; oversized cargo is quoted by a manager.'
         faq:
             - q: 'Is Hevvi suitable if we send pallets often?'
-              a: 'Yes. You place each shipment in the cabinet, and the order list with statuses stays in one place. Hevvi issues an invoice for each order and emails it.'
+              a: 'Yes. You place each shipment in the customer account, and the order list with statuses stays in one place. Hevvi issues an invoice for each order and emails it.'
             - q: 'Can a company pay by invoice?'
               a: 'Yes, by agreement.'
             - q: 'Will there be one invoice?'
@@ -165,14 +166,14 @@ pages:
         lead: 'Heavy cargo from 45 kg to 32 t — pallets, building materials, equipment and furniture. In Latvia, Lithuania and Estonia, including routes between them.'
         chips:
             - '45 kg–32 t'
-            - 'Not only pallets'
+            - 'Pallets and other cargo'
             - 'LV, LT, EE'
             - 'Delivery 48 h'
         steps:
             - title: Describe the cargo
               text: 'Type, weight, sizes and addresses.'
             - title: Get the price
-              text: 'Instantly, or from a manager if the cargo is oversized.'
+              text: 'Instantly for standard pallets; otherwise, a manager prepares the quote.'
             - title: Confirm the order
               text: 'Pickup within 24 h after confirmation.'
             - title: Receive the delivery
@@ -217,7 +218,7 @@ pages:
         title: 'Oversized cargo delivery — manager quote | Hevvi'
         description: 'Oversized cargo: a pallet over %weight% kg or %height% cm, a non-standard base, or cargo without a pallet. A manager always prepares the quote.'
         h1: Oversized cargo delivery
-        lead: 'A pallet over %weight% kg or %height% cm, a non-standard base, or cargo without a pallet. A manager always prepares the quote from sizes and photos.'
+        lead: 'A pallet over %weight% kg or %height% cm, a non-standard base, or cargo without a pallet. A manager always prepares the quote based on the dimensions and photos.'
         chips:
             - 'Over %weight% kg'
             - 'Over %height% cm'
@@ -229,7 +230,7 @@ pages:
             - title: A manager calculates the price
               text: 'Oversized cargo is always quoted by a manager.'
             - title: Confirm the offer
-              text: 'After you accept the price, we agree pickup.'
+              text: 'After you accept the price, we agree on a pickup time.'
             - title: Pickup and delivery
               text: 'Pickup time is agreed after the price is confirmed.'
         facts:

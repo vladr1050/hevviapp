@@ -21,6 +21,7 @@ namespace App\Controller;
 use App\Entity\Carrier;
 use App\Entity\User;
 use App\Repository\RefreshTokenRepository;
+use App\Service\OrderOffer\Oversized\OversizedCargoCalculator;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\Cookie;
 use Symfony\Component\HttpFoundation\Response;
@@ -42,7 +43,10 @@ class PublicController extends AbstractController
     #[Route('/', name: 'public_index')]
     public function index(): Response
     {
-        return $this->render('public/user/pages/landing.html.twig');
+        return $this->render('public/user/pages/landing.html.twig', [
+            'pallet_max_weight_kg' => (int) OversizedCargoCalculator::PALLET_MAX_WEIGHT_KG,
+            'pallet_height_cm' => (int) OversizedCargoCalculator::PALLET_HEIGHT_CM,
+        ]);
     }
 
      #[Route('/login', name: 'public_login')]

@@ -28,7 +28,7 @@ final class MarketingPagesTwigExtension extends AbstractExtension
      */
     public function footerLinks(string $lang): array
     {
-        if (!$this->marketingPages->isKnownLanguage($lang) || ($lang === 'nl' && !$this->marketingPages->isNlPublished())) {
+        if (!$this->marketingPages->isKnownLanguage($lang)) {
             $lang = 'en';
         }
 

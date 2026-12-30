@@ -10,15 +10,24 @@ import styles from './ProductCarousel.module.css'
 
 const AUTOPLAY_MS = 5000
 
-export const ProductCarousel: FC = () => {
+interface ProductCarouselProps {
+	palletMaxWeightKg?: number
+	palletHeightCm?: number
+}
+
+export const ProductCarousel: FC<ProductCarouselProps> = ({
+	palletMaxWeightKg = 900,
+	palletHeightCm = 188,
+}) => {
+	const slides = landingSlides(palletMaxWeightKg, palletHeightCm)
 	const [active, setActive] = useState(0)
 	const sectionRef = useRef<HTMLElement>(null)
 	const [isVisible, setIsVisible] = useState(false)
 	const manualUntilRef = useRef(0)
 
 	const goNext = useCallback(() => {
-		setActive((prev) => (prev + 1) % landingSlides.length)
-	}, [])
+		setActive((prev) => (prev + 1) % slides.length)
+	}, [slides.length])
 
 	const handleNext = useCallback(() => {
 		manualUntilRef.current = Date.now() + AUTOPLAY_MS
@@ -55,7 +64,7 @@ export const ProductCarousel: FC = () => {
 		return () => window.clearInterval(timer)
 	}, [isVisible, goNext])
 
-	const slide = landingSlides[active]
+	const slide = slides[active]
 
 	return (
 		<section ref={sectionRef} className={styles.section} aria-label="How does it work">
@@ -101,7 +110,7 @@ export const ProductCarousel: FC = () => {
 
 						<div className={styles.slideNav}>
 							<div className={styles.indicators} aria-hidden="true">
-								{landingSlides.map((item, index) => (
+								{slides.map((item, index) => (
 									<span
 										key={item.step}
 										className={cn(styles.indicator, {

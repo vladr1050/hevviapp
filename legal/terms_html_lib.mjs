@@ -11,14 +11,14 @@ const CONFIG = {
 		input: 'Hevvi_Noteikumi_Carrier.txt',
 		output: 'Hevvi_Noteikumi_Carrier.html',
 		divClass: 'terms-carrier-doc',
-		titleLine: (t) => /^HEVVI APP VISPARIGIE NOTEIKUMI/i.test(t),
+		titleLine: (t) => /^HEVVI APP VISP[AĀ]R[IĪ]GIE NOTEIKUMI/i.test(t),
 		defsEndLine: (line) => /^2\.\s+Vispārīgie/.test(line),
 	},
 	sender: {
 		input: 'Hevvi_Noteikumi_Sender.txt',
 		output: 'Hevvi_Noteikumi_Sender.html',
 		divClass: 'terms-sender-doc',
-		titleLine: (t) => /^HEVVI APP VISPARIGIE NOTEIKUMI/i.test(t),
+		titleLine: (t) => /^HEVVI APP VISP[AĀ]R[IĪ]GIE NOTEIKUMI/i.test(t),
 		defsEndLine: (line) => /^2\.\s+Vispārīgie/.test(line),
 	},
 }

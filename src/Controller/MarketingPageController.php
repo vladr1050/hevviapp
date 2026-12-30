@@ -140,6 +140,19 @@ final class MarketingPageController extends AbstractController
 
         $visualKey = $t($pageKey . '.visual');
         $visual = self::VISUALS[$visualKey] ?? null;
+        if (\is_array($visual) && $lang !== 'en') {
+            $localized = preg_replace('/\.png$/', '-' . $lang . '.png', $visual['src']);
+            if (\is_string($localized) && is_file($this->getParameter('kernel.project_dir') . '/public/' . $localized)) {
+                $visual['src'] = $localized;
+            }
+        }
+        $heroPanel = 'images/seo/hero-delivery-panel.png';
+        if ($lang !== 'en') {
+            $localizedPanel = 'images/seo/hero-delivery-panel-' . $lang . '.png';
+            if (is_file($this->getParameter('kernel.project_dir') . '/public/' . $localizedPanel)) {
+                $heroPanel = $localizedPanel;
+            }
+        }
 
         $faqSchema = [
             '@context' => 'https://schema.org',
@@ -170,6 +183,7 @@ final class MarketingPageController extends AbstractController
             'cta_label' => $registrationOpen ? $t('cta.quote') : $t('cta.early_access'),
             'visual_key' => $visualKey,
             'visual' => $visual,
+            'hero_panel' => $heroPanel,
             'how_title' => $t('service.how_title'),
             'steps' => $steps,
             'facts_title' => $t('service.facts_title'),

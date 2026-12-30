@@ -1,6 +1,7 @@
 {#
  # Shared public footer. Service links follow the current language.
- # Unpublished Dutch pages stay out of the public footer.
+ # Unpublished Dutch pages stay noindex and unlinked from other languages;
+ # the Dutch footer itself still points at the Dutch service URLs.
  #}
 {% set footer_lang = footer_lang|default(app.request.pathInfo|split('/')[1]|default('en')) %}
 {% if footer_lang not in ['en', 'lv', 'lt', 'et', 'nl'] %}
@@ -16,7 +17,7 @@
             <a class="site-footer__logo-link" href="/" aria-label="Hevvi">
                 <img class="site-footer__logo" src="{{ asset('images/logo-footer.png') }}" alt="Hevvi" width="75" height="19">
             </a>
-            <p class="site-footer__team">Hevvi Operations Team</p>
+            <p class="site-footer__team">{{ 'footer.team'|trans({}, 'seo', footer_lang) }}</p>
             <a class="site-footer__link" href="tel:+37126166597">+371 26166597</a>
             <a class="site-footer__link" href="mailto:support@hevvi.app">support@hevvi.app</a>
         </div>
@@ -62,7 +63,6 @@
                         .then(function (res) { return res.json().then(function (data) { return { ok: res.ok, data: data }; }); })
                         .then(function (result) {
                             if (!result.ok) throw new Error('terms');
-                            title.textContent = (result.data.title || '').trim() || title.textContent;
                             body.innerHTML = result.data.html || '';
                         })
                         .catch(function () {
