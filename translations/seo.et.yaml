@@ -44,7 +44,7 @@ service:
     final_early_title: Taotlege varajast ligipääsu
     final_early_text: 'Jätke päring ja võtame ühendust, kui Hevvi on teie kaupadeks valmis.'
     final_quote_title: Küsige hinda oma kaubale
-    final_quote_text: 'Märkige kaup ja marsruut — hind ilmub kohe või pärast juhi kontrolli.'
+    final_quote_text: 'Märkige kaup ja marsruut — hind ilmub kohe või pärast meie spetsialisti kontrolli.'
 
 pages:
     pallet_delivery:
@@ -93,7 +93,7 @@ pages:
             - q: 'Mitu kaubaalust saab ühe tellimusega saata?'
               a: 'Ühe või mitu, kuni kogukaal ei ületa 32 t.'
             - q: 'Millal on hind kohe?'
-              a: 'Kui alus kaalub kuni %weight% kg ja on kuni %height% cm kõrge. Muul juhul annab hinna juht.'
+              a: 'Kui alus kaalub kuni %weight% kg ja on kuni %height% cm kõrge. Muul juhul hinna arvutab meie spetsialist.'
             - q: 'Millised kaubaaluse mõõdud sobivad?'
               a: '120×80, 120×100 ja 120×120 cm.'
             - q: 'Kui kiiresti toimub pealevõtt ja tarne?'
@@ -117,7 +117,7 @@ pages:
             - title: Looge tellimus
               text: 'Kaubaalused, kaal, aadressid.'
             - title: Saage hind
-              text: 'Kohe standardsetele alustele või juhilt.'
+              text: 'Kohe standardsetele alustele või meie spetsialistilt.'
             - title: Kinnitage ja jälgige
               text: 'Staatus on nähtav pealevõtust tarneni.'
             - title: Võtke tarne ja üks Hevvi arve
@@ -143,7 +143,7 @@ pages:
             - title: Aadressid ja ligipääs
               text: 'Peale- ja mahalaadimise kohad.'
             - title: Standardne või erimõõduline alus
-              text: 'Standardsele alusele võib hind tulla kohe; erimõõdulisele — juhilt.'
+              text: 'Standardsele alusele võib hind tulla kohe; erimõõdulisele — meie spetsialistilt.'
         faq:
             - q: 'Kas Hevvi sobib ettevõtetele, kes saadavad kaubaaluseid sageli?'
               a: 'Jah. Iga saadetise vormistate kabinetis ja tellimuste nimekiri staatustega on ühes kohas. Hevvi väljastab arve iga tellimuse kohta ja saadab selle e-postiga.'
@@ -172,7 +172,7 @@ pages:
             - title: Kirjeldage kaupa
               text: 'Tüüp, kaal, mõõdud ja aadressid.'
             - title: Saage hind
-              text: 'Kohe või juhilt, kui kaup on erimõõduline.'
+              text: 'Kohe või meie spetsialistilt, kui kaup on erimõõduline.'
             - title: Kinnitage tellimus
               text: 'Pealevõtt 24 h jooksul pärast kinnitamist.'
             - title: Võtke tarne vastu
@@ -189,7 +189,7 @@ pages:
             - label: Tähtaeg
               value: 'Tarne 48 h jooksul pärast pealevõttu'
             - label: Hind
-              value: 'Kohe või juhilt'
+              value: 'Kohe või meie spetsialistilt'
         price_items:
             - title: Kauba kaal
               text: 'Saadetise kogukaal.'
@@ -208,26 +208,26 @@ pages:
               a: 'Kuni 32 t.'
             - q: 'Kui kiiresti te tarnite?'
               a: 'Pealevõtt 24 h jooksul pärast kinnitamist, tarne 48 h jooksul pärast pealevõttu.'
-            - q: 'Millal tuleb hind juhilt?'
+            - q: 'Millal tuleb hind meie spetsialistilt?'
               a: 'Kui kaup ei ole standardne kaubaalus või marsruuti ei saa automaatselt hinnata.'
             - q: 'Kas veate ADR- ja temperatuurikaupu?'
               a: 'Ei.'
     oversized_cargo:
         visual: form
-        title: 'Erimõõdulise kauba vedu — hind juhilt | Hevvi'
-        description: 'Erimõõduline kaup: alus üle %weight% kg või %height% cm, mittestandardne alus või kaup ilma aluseta. Hinna koostab alati juht.'
+        title: 'Erimõõdulise kauba vedu — hind meie spetsialistilt | Hevvi'
+        description: 'Erimõõduline kaup: alus üle %weight% kg või %height% cm, mittestandardne alus või kaup ilma aluseta. Hinna koostab alati meie spetsialist.'
         h1: Erimõõdulise kauba vedu
-        lead: 'Kaubaalus üle %weight% kg või %height% cm, mittestandardne alus või kaup ilma aluseta. Hinna koostab alati juht mõõtude ja fotode põhjal.'
+        lead: 'Kaubaalus üle %weight% kg või %height% cm, mittestandardne alus või kaup ilma aluseta. Hinna koostab alati meie spetsialist mõõtude ja fotode põhjal.'
         chips:
             - 'Üle %weight% kg'
             - 'Üle %height% cm'
             - 'Ilma aluseta'
-            - 'Hind juhilt'
+            - 'Hind spetsialistilt'
         steps:
             - title: Esitage päring
               text: 'Mõõdud, kaal, aadressid ja fotod.'
-            - title: Juht arvutab hinna
-              text: 'Erimõõdulise kauba hinna annab alati juht.'
+            - title: Meie spetsialist arvutab hinna
+              text: 'Erimõõdulise kauba hinna arvutab alati meie spetsialist.'
             - title: Kinnitage pakkumine
               text: 'Pärast hinna kinnitamist lepime kokku pealevõtu.'
             - title: Pealevõtt ja tarne
@@ -242,7 +242,7 @@ pages:
             - label: Pakend
               value: 'Kaup ilma aluseta'
             - label: Hind
-              value: 'Alati juhilt'
+              value: 'Alati meie spetsialistilt'
             - label: Piir
               value: 'Kuni 32 t'
         price_items:
@@ -258,7 +258,7 @@ pages:
             - q: 'Mis on erimõõduline kaup?'
               a: 'Kaubaalus üle %weight% kg või %height% cm, mittestandardne alus või kaup ilma aluseta.'
             - q: 'Kas hind võib tulla kohe?'
-              a: 'Ei. Erimõõdulise kauba hinna koostab alati juht.'
+              a: 'Ei. Erimõõdulise kauba hinna koostab alati meie spetsialist.'
             - q: 'Mida päringule lisada?'
               a: 'Mõõdud, kaal, aadressid ja kauba fotod.'
             - q: 'Millal toimub pealevõtt?'
