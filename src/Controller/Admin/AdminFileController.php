@@ -12,9 +12,9 @@ use App\Repository\DocumentRepository;
 use App\Repository\InvoiceRepository;
 use App\Service\Document\StoredPdfPathResolver;
 use App\Service\OrderAttachmentContentTypeResolver;
+use App\Service\OrderAttachmentStorage;
 use App\Repository\OrderAttachmentRepository;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
-use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\HttpFoundation\BinaryFileResponse;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\ResponseHeaderBag;
@@ -39,8 +39,7 @@ class AdminFileController extends AbstractController
         private readonly OrderAttachmentRepository $attachmentRepository,
         private readonly InvoiceRepository $invoiceRepository,
         private readonly DocumentRepository $documentRepository,
-        #[Autowire('%kernel.project_dir%/public')]
-        private readonly string $publicDir,
+        private readonly OrderAttachmentStorage $attachmentStorage,
         private readonly StoredPdfPathResolver $storedPdfPathResolver,
         private readonly OrderAttachmentContentTypeResolver $contentTypeResolver,
     ) {
@@ -55,9 +54,9 @@ class AdminFileController extends AbstractController
             throw $this->createNotFoundException('File not found.');
         }
 
-        $absolutePath = $this->publicDir . '/' . $attachment->getFilePath();
+        $absolutePath = $this->attachmentStorage->resolveReadablePath($attachment);
 
-        if (!is_file($absolutePath)) {
+        if ($absolutePath === null) {
             throw $this->createNotFoundException('File not found on disk.');
         }
 

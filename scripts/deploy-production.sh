@@ -29,6 +29,7 @@ if [[ "${SKIP_RSYNC:-0}" != "1" ]]; then
     --exclude='public/bundles' \
     --exclude='public/uploads' \
     --exclude='var' \
+    --exclude='var/storage' \
     --exclude='docker/dumps' \
     --exclude='.env' \
     --exclude='.env.local' \
@@ -45,6 +46,7 @@ ssh "$DEPLOY_HOST" "cd ${DEPLOY_PATH} && export COMPOSE_FILE=${COMPOSE_FILE} && 
   docker compose exec -T php composer install --no-dev --optimize-autoloader --no-interaction && \
   docker compose exec -T php sh -c 'cd /var/www/app && npm install && npm run build' && \
   docker compose exec -T php php bin/console doctrine:migrations:migrate --no-interaction && \
+  docker compose exec -T php php bin/console app:attachments:move-out-of-public --no-interaction && \
   docker compose exec -T php php bin/console cache:clear --env=prod --no-warmup && \
   docker compose restart php nginx && \
   sleep 3 && \

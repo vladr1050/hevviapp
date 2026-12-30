@@ -4,20 +4,16 @@ import { useEffect, useState } from 'react'
 import { apiFetchCurrentTerms, type TermsCurrentResponse } from '@api/termsApi'
 import { AccountType, EMPTY_STRING } from '@config/constants'
 import { useAuth } from '@hooks/useAuth'
-import { DeviceType, useDevice } from '@hooks/useDevice'
 import { CircleChart } from '@ui/CircleChart/CircleChart'
 import { Modal } from '@ui/Modal/Modal'
 import { cn } from '@utils/cn'
 
 import styles from './Profile.module.css'
 
-import { MobilePage } from '../MobilePage/MobilePage'
-
 interface ProfilePageProps {
 	title: string
 	accountType: AccountType
 	isCarrier?: boolean
-	device?: DeviceType
 	user: {
 		company_address?: string
 		company_name?: string
@@ -38,15 +34,13 @@ interface ProfilePageProps {
 }
 
 export const ProfilePage: FC<ProfilePageProps> = (props) => {
-	const { title, accountType, isCarrier, user, orders, device } = props
+	const { title, accountType, isCarrier, user, orders } = props
 	const [termsOpen, setTermsOpen] = useState(false)
 	const [termsLoading, setTermsLoading] = useState(false)
 	const [termsError, setTermsError] = useState<string | null>(null)
 	const [termsData, setTermsData] = useState<TermsCurrentResponse | null>(null)
 
 	const { getValidAccessToken } = useAuth()
-
-	const { isMobile } = useDevice(device)
 
 	useEffect(() => {
 		if (!termsOpen) {
@@ -94,8 +88,6 @@ export const ProfilePage: FC<ProfilePageProps> = (props) => {
 		setTermsOpen(false)
 		setTermsError(null)
 	}
-
-	if (isMobile) return <MobilePage />
 
 	return (
 		<div className={cn('tw-container', styles.page)}>

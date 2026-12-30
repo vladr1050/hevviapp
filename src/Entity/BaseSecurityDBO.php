@@ -45,7 +45,7 @@ class BaseSecurityDBO extends BaseUUID implements UserInterface, PasswordAuthent
 
     public function setEmail(string $email): static
     {
-        $this->email = $email;
+        $this->email = mb_strtolower(trim($email));
 
         return $this;
     }

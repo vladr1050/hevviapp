@@ -15,7 +15,7 @@
  * is strictly forbidden unless prior written permission is obtained.
  */
 
-namespace App\Controller\Api;
+namespace App\Controller\Admin;
 
 use App\Entity\GeoArea;
 use App\Repository\GeoAreaRepository;
@@ -24,19 +24,15 @@ use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\HttpFoundation\JsonResponse;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\Routing\Attribute\Route;
+use Symfony\Component\Security\Http\Attribute\IsGranted;
 
 /**
- * GeoAreaController
- *
- * API контроллер для работы с гео-зонами.
- *
- * Следует принципам SOLID:
- * - Single Responsibility: отвечает только за API эндпоинты гео-зон
- * - Open/Closed: легко расширяемый новыми эндпоинтами
- * - Dependency Inversion: зависит от интерфейсов (Repository)
+ * Admin map endpoints. Served under /admin so the manager session firewall applies.
+ * The previous public /api/geo-area URLs are closed separately.
  */
-#[Route('/geo-area', name: 'api_geo_area_')]
-class GeoAreaController extends AbstractController
+#[Route('/admin/geo-area', name: 'admin_geo_area_')]
+#[IsGranted('ROLE_ADMIN')]
+class GeoAreaAdminController extends AbstractController
 {
     public function __construct(
         private readonly GeoAreaRepository $geoAreaRepository,

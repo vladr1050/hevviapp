@@ -23,6 +23,22 @@ class CarrierRepository extends ServiceEntityRepository
         return $this->findOneBy(['isDefaultForPricing' => true]);
     }
 
+    public function findOneByEmailIgnoreCase(string $email): ?Carrier
+    {
+        /** @var list<Carrier> $matches */
+        $matches = $this->createQueryBuilder('c')
+            ->where('LOWER(c.email) = :email')
+            ->setParameter('email', mb_strtolower(trim($email)))
+            ->getQuery()
+            ->getResult();
+
+        return \App\Security\CaseInsensitiveEmailLookup::pick(
+            $matches,
+            $email,
+            static fn (Carrier $carrier): ?string => $carrier->getEmail(),
+        );
+    }
+
     /**
      * Clears default-for-pricing on all carriers except the given id (if any).
      */

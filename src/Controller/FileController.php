@@ -14,8 +14,8 @@ use App\Entity\User;
 use App\Repository\OrderAssignmentRepository;
 use App\Repository\OrderAttachmentRepository;
 use App\Service\OrderAttachmentContentTypeResolver;
+use App\Service\OrderAttachmentStorage;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
-use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\HttpFoundation\StreamedResponse;
 use Symfony\Component\Routing\Attribute\Route;
 use Symfony\Component\Security\Http\Attribute\IsGranted;
@@ -34,8 +34,7 @@ class FileController extends AbstractController
     public function __construct(
         private readonly OrderAttachmentRepository $attachmentRepository,
         private readonly OrderAssignmentRepository $orderAssignmentRepository,
-        #[Autowire('%kernel.project_dir%/public')]
-        private readonly string $publicDir,
+        private readonly OrderAttachmentStorage $attachmentStorage,
         private readonly OrderAttachmentContentTypeResolver $contentTypeResolver,
     ) {
     }
@@ -62,9 +61,9 @@ class FileController extends AbstractController
             throw $this->createAccessDeniedException('You do not have access to this file.');
         }
 
-        $absolutePath = $this->publicDir . '/' . $attachment->getFilePath();
+        $absolutePath = $this->attachmentStorage->resolveReadablePath($attachment);
 
-        if (!is_file($absolutePath)) {
+        if ($absolutePath === null) {
             throw $this->createNotFoundException('File not found on disk.');
         }
 

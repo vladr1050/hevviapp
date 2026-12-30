@@ -18,6 +18,7 @@
 
 namespace App\Controller;
 
+use App\Entity\Carrier;
 use App\Entity\User;
 use App\Repository\RefreshTokenRepository;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
@@ -67,6 +68,8 @@ class PublicController extends AbstractController
 
         if ($user instanceof User) {
             $this->refreshTokenRepository->deleteAllForUser((string) $user->getId());
+        } elseif ($user instanceof Carrier) {
+            $this->refreshTokenRepository->deleteAllForCarrier((string) $user->getId());
         }
 
         $response = $this->render('public/logout.html.twig');

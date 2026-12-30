@@ -14,17 +14,10 @@ use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Component\HttpFoundation\File\UploadedFile;
 
 /**
- * Отвечает за:
- * - валидацию PDF-файлов по MIME-типу
- * - генерацию криптографически-стойкого salt (64 hex-символа)
- * - gzip-сжатие (уровень 6) для экономии места на диске
- * - сохранение файла в public/uploads/orders/
- * - создание и persist сущности OrderAttachment
- * - удаление файла с диска при remove
+ * Validates, compresses and stores order attachments outside the web root.
  */
 class OrderAttachmentUploader
 {
-    private const UPLOAD_SUBDIR   = 'uploads/orders';
     private const COMPRESS_LEVEL  = 6;
     private const ALLOWED_MIMES = [
         'application/pdf',
@@ -37,35 +30,32 @@ class OrderAttachmentUploader
     private const ALLOWED_EXTENSIONS = ['pdf', 'png', 'jpg', 'jpeg'];
 
     public function __construct(
-        private readonly string $publicDir,
         private readonly EntityManagerInterface $em,
+        private readonly OrderAttachmentStorage $storage,
     ) {
     }
 
     /**
-     * Загружает, сжимает и сохраняет файл к заказу.
-     * persist вызывается внутри; flush — на стороне вызывающего кода.
-     *
-     * @throws \InvalidArgumentException если файл не PDF/PNG/JPG
-     * @throws \RuntimeException         если не удалось записать файл
+     * @throws \InvalidArgumentException
+     * @throws \RuntimeException
      */
     public function upload(UploadedFile $file, Order $order): OrderAttachment
     {
         $this->assertAllowedFile($file);
 
-        $salt      = bin2hex(random_bytes(32));
-        $targetDir = $this->publicDir . '/' . self::UPLOAD_SUBDIR;
+        $salt = bin2hex(random_bytes(32));
+        $targetDir = $this->storage->getStorageDir() . '/' . OrderAttachmentStorage::RELATIVE_DIR;
         $this->ensureDirectoryExists($targetDir);
 
-        $extension   = $this->resolveStorageExtension($file);
-        $relPath     = self::UPLOAD_SUBDIR . '/' . $salt . '.' . $extension . '.gz';
-        $absolutePath = $this->publicDir . '/' . $relPath;
+        $extension = $this->resolveStorageExtension($file);
+        $filename = $salt . '.' . $extension . '.gz';
+        $absolutePath = $this->storage->absolutePathForNewFile($filename);
 
         $this->compressToGzip($file->getPathname(), $absolutePath);
 
         $attachment = new OrderAttachment();
         $attachment->setSalt($salt);
-        $attachment->setFilePath($relPath);
+        $attachment->setFilePath($this->storage->relativePathForNewFile($filename));
         $attachment->setOriginalName($file->getClientOriginalName() ?: 'document.' . $extension);
         $attachment->setFileSize((int) filesize($absolutePath));
         $attachment->setRelatedOrder($order);
@@ -75,22 +65,16 @@ class OrderAttachmentUploader
         return $attachment;
     }
 
-    /**
-     * Удаляет файл с диска и помечает сущность для удаления из БД.
-     * flush — на стороне вызывающего кода.
-     */
     public function delete(OrderAttachment $attachment): void
     {
-        $absolutePath = $this->publicDir . '/' . $attachment->getFilePath();
+        $absolutePath = $this->storage->resolveReadablePath($attachment);
 
-        if (is_file($absolutePath)) {
+        if ($absolutePath !== null && is_file($absolutePath)) {
             unlink($absolutePath);
         }
 
         $this->em->remove($attachment);
     }
-
-    // ------------------------------------------------------------------ private
 
     private function assertAllowedFile(UploadedFile $file): void
     {

@@ -35,8 +35,8 @@ class OrderAttachment extends BaseUUID
     private string $salt = '';
 
     /**
-     * Путь относительно public-директории.
-     * Хранится в виде: uploads/orders/{salt}.pdf.gz
+     * Storage path. New files use orders/{salt}.pdf.gz under var/storage/uploads.
+     * Legacy rows may still contain uploads/orders/{salt}.pdf.gz.
      */
     #[ORM\Column(length: 512)]
     private string $filePath = '';

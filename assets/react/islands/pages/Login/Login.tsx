@@ -4,7 +4,6 @@ import { Controller, SubmitHandler, useForm } from 'react-hook-form'
 import { apiFetchPublicTermsCurrent, type TermsCurrentResponse } from '@api/termsApi'
 import { apiLogin, apiResetPassword } from '@api/authApi'
 import { saveTokens } from '@hooks/useAuth'
-import { DeviceType, useDevice } from '@hooks/useDevice'
 import { Button } from '@ui/Button/Button'
 import { Checkbox } from '@ui/Checkbox/Checkbox'
 import { Icon } from '@ui/Icon/Icon'
@@ -15,17 +14,10 @@ import { cn } from '@utils/cn'
 
 import styles from './Login.module.css'
 
-import { MobilePage } from '../MobilePage/MobilePage'
 import profileStyles from '../Profile/Profile.module.css'
 import { type LoginFormValues, resolver } from './login.schema'
 
-interface LoginProps {
-	device?: DeviceType
-}
-
-export const LoginPage: FC<LoginProps> = ({ device }) => {
-	const { isMobile } = useDevice(device)
-
+export const LoginPage: FC = () => {
 	const [isReset, setIsReset] = useState(false)
 	const [isLoading, setIsLoading] = useState(false)
 	const [error, setError] = useState<string | null>(null)
@@ -137,8 +129,6 @@ export const LoginPage: FC<LoginProps> = ({ device }) => {
 
 		await apiResetPassword(watch('login'))
 	}
-
-	if (isMobile) return <MobilePage />
 
 	return (
 		<div className={cn('tw-container', styles.page)}>

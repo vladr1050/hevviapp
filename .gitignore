@@ -21,6 +21,8 @@ yarn-error.log
 .DS_Store
 .env.tmp
 .env.local.login.bak
+/docker-compose.override.yml
+/compose.override.local.yaml
 
 ###> lexik/jwt-authentication-bundle ###
 /config/jwt/*.pem

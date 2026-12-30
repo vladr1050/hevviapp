@@ -10,8 +10,8 @@ export const MobilePage: FC<MobilePageProps> = () => {
 	return (
 		<div className={styles.pageWrapper}>
 			<div className={cn('tw-container', styles.page)}>
-				<h1>Beta version available only on desktop devices</h1>
-				<span>Please login with PC or your laptop</span>
+				<h1>This page is available on a larger screen</h1>
+				<span>Please open Hevvi on a computer or tablet</span>
 			</div>
 		</div>
 	)

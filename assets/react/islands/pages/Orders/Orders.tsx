@@ -1,7 +1,6 @@
 import type { FC } from 'react'
 
 import { EMPTY_STRING, OrderStatusEnum, OrderType, Routes } from '@config/constants'
-import { DeviceType, useDevice } from '@hooks/useDevice'
 import { Icon } from '@ui/Icon/Icon'
 import { cn } from '@utils/cn'
 
@@ -10,8 +9,6 @@ import { OrdersFilters } from './components/OrdersFilters'
 import { OrdersPagination } from './components/OrdersPagination'
 import type { OrdersFiltersState } from './ordersQuery'
 import styles from './Orders.module.css'
-
-import { MobilePage } from '../MobilePage/MobilePage'
 
 interface OrdersPaginationProps {
 	page: number
@@ -26,7 +23,6 @@ interface OrdersPageProps {
 	orders?: OrderType[]
 	pagination?: OrdersPaginationProps
 	filters?: OrdersFiltersState
-	device?: DeviceType
 }
 
 const formatRoute = (order: OrderType): string => {
@@ -41,14 +37,10 @@ const formatRoute = (order: OrderType): string => {
 }
 
 export const OrdersPage: FC<OrdersPageProps> = (props) => {
-	const { title, orders, isCarrier, pagination, filters, device } = props
+	const { title, orders, isCarrier, pagination, filters } = props
 	const orderCount = pagination?.total ?? orders?.length ?? 0
 	const isEmpty = orderCount === 0
 	const ordersBaseUrl = isCarrier ? Routes.CARRIER_ORDERS : Routes.USER_ORDERS
-
-	const { isMobile } = useDevice(device)
-
-	if (isMobile) return <MobilePage />
 
 	return (
 		<div className={styles.page}>

@@ -24,6 +24,7 @@
     <link rel="icon" href="{{ asset('favicon/favicon.svg') }}" type="image/svg+xml">
     {% include 'public/_google_analytics.html.twig' %}
     {{ encore_entry_link_tags('app') }}
+    <link rel="stylesheet" href="{{ asset('styles/funding-logos.css') }}">
     <style>
         :root { color-scheme: light; }
         body { margin: 0; background: #f3f3f3; color: #111; font-family: Instrument_Sans, system-ui, sans-serif; }
@@ -102,5 +103,6 @@
             <p class="muted">Hevvi — smago un palešu kravu piegāde Latvijā. Atbalsts: <a href="mailto:support@hevvi.app">support@hevvi.app</a></p>
         </article>
     </div>
+    {% include 'public/_funding_logos.html.twig' %}
 </body>
 </html>

@@ -10,6 +10,7 @@ use App\Repository\CarrierRepository;
 use App\Repository\RefreshTokenRepository;
 use App\Repository\TermsOfUseRevisionRepository;
 use App\Repository\UserRepository;
+use App\Security\LoginAttemptLimiter;
 use App\Service\PortalLoginConsentLogService;
 use Doctrine\ORM\EntityManagerInterface;
 use Lexik\Bundle\JWTAuthenticationBundle\Services\JWTTokenManagerInterface;
@@ -36,6 +37,7 @@ class AuthController extends AbstractController
         private readonly JWTTokenManagerInterface $jwtManager,
         private readonly UserPasswordHasherInterface $passwordHasher,
         private readonly PortalLoginConsentLogService $portalLoginConsentLogService,
+        private readonly LoginAttemptLimiter $loginAttemptLimiter,
     ) {
     }
 
@@ -69,19 +71,29 @@ class AuthController extends AbstractController
             );
         }
 
-        $subject = $this->userRepository->findOneBy(['email' => $data['login']]);
+        $loginInput = trim((string) $data['login']);
+        $login = mb_strtolower($loginInput);
+        if ($this->loginAttemptLimiter->isBlocked($request, $login)) {
+            return $this->json(['error' => 'Too many login attempts. Try again later.'], JsonResponse::HTTP_TOO_MANY_REQUESTS);
+        }
+
+        $subject = $this->userRepository->findOneByEmailIgnoreCase($loginInput);
         $accountType = 'user';
 
         if (!$subject instanceof User) {
-            $subject = $this->carrierRepository->findOneBy(['email' => $data['login']]);
+            $subject = $this->carrierRepository->findOneByEmailIgnoreCase($loginInput);
             $accountType = 'carrier';
         }
 
         if (!$subject instanceof UserInterface) {
+            $this->loginAttemptLimiter->hit($request, $login);
+
             return $this->json(['error' => 'Invalid credentials'], JsonResponse::HTTP_UNAUTHORIZED);
         }
 
         if (!$this->passwordHasher->isPasswordValid($subject, $data['password'])) {
+            $this->loginAttemptLimiter->hit($request, $login);
+
             return $this->json(['error' => 'Invalid credentials'], JsonResponse::HTTP_UNAUTHORIZED);
         }
 
@@ -131,6 +143,13 @@ class AuthController extends AbstractController
         }
 
         $subject = $refreshToken->getSubject();
+        if (!$this->isSubjectEnabled($subject)) {
+            $this->entityManager->remove($refreshToken);
+            $this->entityManager->flush();
+
+            return $this->json(['error' => 'Account is disabled'], JsonResponse::HTTP_UNAUTHORIZED);
+        }
+
         $accessToken = $this->jwtManager->create($subject);
 
         $newRefreshToken = $this->createRefreshToken($subject);

@@ -16,6 +16,22 @@ class UserRepository extends ServiceEntityRepository
         parent::__construct($registry, User::class);
     }
 
+    public function findOneByEmailIgnoreCase(string $email): ?User
+    {
+        /** @var list<User> $matches */
+        $matches = $this->createQueryBuilder('u')
+            ->where('LOWER(u.email) = :email')
+            ->setParameter('email', mb_strtolower(trim($email)))
+            ->getQuery()
+            ->getResult();
+
+        return \App\Security\CaseInsensitiveEmailLookup::pick(
+            $matches,
+            $email,
+            static fn (User $user): ?string => $user->getEmail(),
+        );
+    }
+
 //    /**
 //     * @return User[] Returns an array of User objects
 //     */

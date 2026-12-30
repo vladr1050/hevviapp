@@ -133,9 +133,12 @@ services:
             $projectDir: '%kernel.project_dir%'
 
     ### FILE UPLOAD SERVICES ###
-    App\Service\OrderAttachmentUploader:
+    App\Security\LoginAttemptLimiter:
         arguments:
-            $publicDir: '%kernel.project_dir%/public'
+            $loginApiLimiter: '@limiter.login_api'
+
+    App\Service\OrderAttachmentUploader:
+        autowire: true
 
     App\Controller\Api\PublicSupportContactController:
         arguments:

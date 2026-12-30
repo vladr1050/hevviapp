@@ -46,4 +46,14 @@ class RefreshTokenRepository extends ServiceEntityRepository
             ->getQuery()
             ->execute();
     }
+
+    public function deleteAllForCarrier(string $carrierId): void
+    {
+        $this->createQueryBuilder('rt')
+            ->delete()
+            ->where('rt.carrier = :carrierId')
+            ->setParameter('carrierId', $carrierId)
+            ->getQuery()
+            ->execute();
+    }
 }

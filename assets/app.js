@@ -10,6 +10,7 @@ import './styles/app.css';
 import './styles/admin.scss';
 
 import './styles/tailwind.css'
+import './styles/funding-logos.css'
 
 import "@radix-ui/themes/styles.css";
 

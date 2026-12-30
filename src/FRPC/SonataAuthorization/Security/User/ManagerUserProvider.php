@@ -80,9 +80,17 @@ class ManagerUserProvider implements UserProviderInterfaceAlias
     {
 
         foreach ($this->securityClasses as $className) {
-            $user = $this->em->getRepository($className)->findOneBy([
-                "email" => $identifier,
-            ]);
+            /** @var list<object> $matches */
+            $matches = $this->em->getRepository($className)->createQueryBuilder('manager')
+                ->where('LOWER(manager.email) = :email')
+                ->setParameter('email', mb_strtolower(trim($identifier)))
+                ->getQuery()
+                ->getResult();
+            $user = \App\Security\CaseInsensitiveEmailLookup::pick(
+                $matches,
+                $identifier,
+                static fn (object $account): ?string => method_exists($account, 'getEmail') ? $account->getEmail() : null,
+            );
             if ($user instanceof $this->superClass && $user->isAccountIsActive()) {
                 return $user;
             }

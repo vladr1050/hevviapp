@@ -7,6 +7,12 @@ framework:
         fallbacks:
             - 'en'
 
+    rate_limiter:
+        login_api:
+            policy: sliding_window
+            limit: 5
+            interval: '15 minutes'
+
     # Note that the session will be started ONLY if you read or write from it.
     session:
         handler_id: Symfony\Component\HttpFoundation\Session\Storage\Handler\PdoSessionHandler

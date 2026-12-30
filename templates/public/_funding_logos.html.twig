@@ -1,0 +1,37 @@
+{#
+ # Grant visibility logos. Official files only; do not redraw.
+ # Order: EU funding emblem, NAP2027, LIAA.
+ # LV pages use the Latvian EU lockup and NAP2027_LV; every other language uses English.
+ # Light background uses colour files. NAP height matches the EU flag inside the lockup.
+ #}
+{% set funding_lang = app.request.pathInfo starts with '/lv' or app.request.locale starts with 'lv' ? 'lv' : 'en' %}
+{% set eu_file = funding_lang == 'lv' ? 'funding/eu/LV_Co-fundedbytheEU_RGB_POS.png' : 'funding/eu/EN_Co-fundedbytheEU_RGB_POS.png' %}
+{% set eu_alt = funding_lang == 'lv' ? 'Līdzfinansē Eiropas Savienība' : 'Co-funded by the European Union' %}
+{% set nap_ready = true %}
+{% set nap_file = funding_lang == 'lv' ? 'funding/nap2027/NAP2027_LV.svg' : 'funding/nap2027/NAP2027_EN.svg' %}
+{% set nap_alt = funding_lang == 'lv' ? 'Nacionālais attīstības plāns 2027' : 'National Development Plan 2027' %}
+<footer class="funding-logos" aria-label="{{ eu_alt }}">
+    <div class="funding-logos__row">
+        <img
+            class="funding-logos__eu"
+            src="{{ asset(eu_file) }}"
+            alt="{{ eu_alt }}"
+            height="48"
+        >
+        {% if nap_ready %}
+            <img
+                class="funding-logos__nap"
+                data-funding-slot="nap2027"
+                src="{{ asset(nap_file) }}"
+                alt="{{ nap_alt }}"
+                height="41"
+            >
+        {% endif %}
+        <img
+            class="funding-logos__liaa"
+            src="{{ asset('funding/liaa/LIAA_logo_RGB_Lat_pilnais.svg') }}"
+            alt="Latvijas Investīciju un attīstības aģentūra"
+            height="48"
+        >
+    </div>
+</footer>

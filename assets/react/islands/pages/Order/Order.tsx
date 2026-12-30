@@ -15,15 +15,12 @@ import {
 	YearsType,
 } from '@config/constants'
 import { useAuth } from '@hooks/useAuth'
-import { DeviceType, useDevice } from '@hooks/useDevice'
 import { Icon } from '@ui/Icon/Icon'
 import { Modal } from '@ui/Modal/Modal'
 import { cn } from '@utils/cn'
 import { addDays, parse, startOfDay } from 'date-fns'
 
 import styles from './Order.module.css'
-
-import { MobilePage } from '../MobilePage/MobilePage'
 
 interface OrderPageProps {
 	title: string
@@ -35,7 +32,6 @@ interface OrderPageProps {
 	change_eta_csrf_token?: string
 	sender_email?: string
 	isCarrier?: boolean
-	device?: DeviceType
 }
 
 /** Map stored pickup date (or ready-now) into When-step form defaults — same chrome as a fresh request. */
@@ -67,10 +63,7 @@ export const OrderPage: FC<OrderPageProps> = (props) => {
 		change_eta_csrf_token,
 		sender_email,
 		isCarrier,
-		device,
 	} = props
-
-	const { isMobile } = useDevice(device)
 
 	const { getValidAccessToken } = useAuth()
 
@@ -203,8 +196,6 @@ export const OrderPage: FC<OrderPageProps> = (props) => {
 			setSubmitError(err instanceof Error ? err.message : 'Could not open editor')
 		}
 	}
-
-	if (isMobile) return <MobilePage />
 
 	return (
 		<>
