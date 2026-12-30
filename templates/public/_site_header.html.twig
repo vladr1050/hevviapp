@@ -1,0 +1,95 @@
+{#
+ # Shared public header. Same logo file as the homepage.
+ # Registration appears only when REGISTRATION_OPEN is true; otherwise the early-access CTA.
+ # On mobile the bar is logo, login icon and burger; contacts and CTA live in an overlay menu.
+ #}
+{% set header_lang = header_lang|default('en') %}
+{% set quote_href = registration_open ? '/registration' : '/#early-access' %}
+{% set header_cta = registration_open ? 'header.registration'|trans({}, 'seo', header_lang) : 'header.early_access'|trans({}, 'seo', header_lang) %}
+<header class="site-header">
+    <div class="site-header__inner">
+        <a class="site-header__logo-link" href="/" aria-label="{{ 'header.home'|trans({}, 'seo', header_lang) }}">
+            <img class="site-header__logo" src="{{ asset('images/logo.png') }}" alt="Hevvi" width="71" height="19">
+        </a>
+        <nav class="site-header__nav" aria-label="{{ 'header.language'|trans({}, 'seo', header_lang) }}">
+            <a class="site-header__contact" href="tel:+37126166597">+371 26166597</a>
+            <a class="site-header__contact" href="mailto:support@hevvi.app">support@hevvi.app</a>
+            <div class="site-header__lang" aria-label="{{ 'header.language'|trans({}, 'seo', header_lang) }}">
+                <span class="site-header__lang-current">{{ header_lang|upper }}</span>
+            </div>
+            <a class="site-header__cta" href="{{ quote_href }}">{{ header_cta }}</a>
+            <a class="site-header__login" href="/login">
+                <span>{{ 'header.login'|trans({}, 'seo', header_lang) }}</span>
+                <img src="{{ asset('images/login-icon.png') }}" alt="" width="32" height="32">
+            </a>
+        </nav>
+        <div class="site-header__mobile">
+            <a class="site-header__login site-header__login--icon" href="/login" aria-label="{{ 'header.login'|trans({}, 'seo', header_lang) }}">
+                <img src="{{ asset('images/login-icon.png') }}" alt="" width="32" height="32">
+            </a>
+            <button
+                type="button"
+                class="site-header__burger"
+                data-header-menu-toggle
+                aria-expanded="false"
+                aria-controls="site-header-menu"
+                aria-label="{{ 'header.menu'|trans({}, 'seo', header_lang) }}"
+            >
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+    <div class="site-header__overlay" data-header-overlay hidden></div>
+    <div
+        class="site-header__panel"
+        id="site-header-menu"
+        data-header-menu
+        hidden
+        role="dialog"
+        aria-modal="true"
+        aria-label="{{ 'header.menu'|trans({}, 'seo', header_lang) }}"
+    >
+        <div class="site-header__panel-top">
+            <div class="site-header__lang" aria-label="{{ 'header.language'|trans({}, 'seo', header_lang) }}">
+                <span class="site-header__lang-label">{{ 'header.language'|trans({}, 'seo', header_lang) }}</span>
+                <span class="site-header__lang-current">{{ header_lang|upper }}</span>
+            </div>
+            <button
+                type="button"
+                class="site-header__close"
+                data-header-menu-close
+                aria-label="{{ 'header.close'|trans({}, 'seo', header_lang) }}"
+            >
+                ×
+            </button>
+        </div>
+        <a class="site-header__contact" href="tel:+37126166597">+371 26166597</a>
+        <a class="site-header__contact" href="mailto:support@hevvi.app">support@hevvi.app</a>
+        <a class="site-header__cta" href="{{ quote_href }}">{{ header_cta }}</a>
+    </div>
+</header>
+<script>
+    (function () {
+        var toggle = document.querySelector('[data-header-menu-toggle]');
+        var panel = document.querySelector('[data-header-menu]');
+        var overlay = document.querySelector('[data-header-overlay]');
+        var closeBtn = document.querySelector('[data-header-menu-close]');
+        if (!toggle || !panel || !overlay) return;
+
+        function setOpen(open) {
+            toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+            panel.hidden = !open;
+            overlay.hidden = !open;
+            document.body.classList.toggle('site-header-menu-open', open);
+        }
+
+        toggle.addEventListener('click', function () {
+            setOpen(toggle.getAttribute('aria-expanded') !== 'true');
+        });
+        overlay.addEventListener('click', function () { setOpen(false); });
+        if (closeBtn) closeBtn.addEventListener('click', function () { setOpen(false); });
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') setOpen(false);
+        });
+    })();
+</script>

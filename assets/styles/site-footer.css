@@ -34,6 +34,13 @@
 	padding-right: 20px;
 }
 
+.site-footer--seo-wide .site-footer__inner,
+.site-footer--seo-wide .funding-logos--embedded .funding-logos__row {
+	max-width: 1280px;
+	padding-left: clamp(16px, 8.125vw, 104px);
+	padding-right: clamp(16px, 8.125vw, 104px);
+}
+
 .site-footer__brand,
 .site-footer__services,
 .site-footer__legal {

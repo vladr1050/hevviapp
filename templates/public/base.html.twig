@@ -32,7 +32,7 @@
         <meta property="og:title" content="{% block og_title %}{{ 'public_site.browser_title'|trans({}, 'AppBundle') }}{% endblock %}">
         <meta property="og:description" content="{% block og_description %}{{ 'public_site.meta_description'|trans({}, 'AppBundle') }}{% endblock %}">
         <meta property="og:url" content="https://www.hevvi.app{{ app.request.pathInfo == '/' ? '/' : app.request.pathInfo }}">
-        <meta property="og:locale" content="en_US">
+        <meta property="og:locale" content="{{ app.request.locale == 'lv' ? 'lv_LV' : 'en_US' }}">
     {% endblock %}
     <meta name="apple-mobile-web-app-title" content="{{ 'public_site.browser_title'|trans({}, 'AppBundle') }}">
     <meta name="theme-color" content="#D7FF01">

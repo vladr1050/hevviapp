@@ -1,0 +1,12 @@
+header:
+    login: Login
+    early_access: Get early access
+    registration: Registration
+    language: Language
+    home: Hevvi home
+    menu: Menu
+    close: Close
+
+cta:
+    early_access: Get early access
+    quote: Get a quote

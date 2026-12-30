@@ -1,0 +1,143 @@
+{% extends 'public/base.html.twig' %}
+
+{% block html_lang %}{{ lang }}{% endblock %}
+{% block title %}{{ title }}{% endblock %}
+{% block og_title %}{{ title }}{% endblock %}
+{% block meta_description %}<meta name="description" content="{{ meta_description }}">{% endblock %}
+{% block og_description %}{{ meta_description }}{% endblock %}
+{% block canonical %}<link rel="canonical" href="{{ canonical }}">{% endblock %}
+{% block hreflang %}
+    {% for item in hreflang %}
+        <link rel="alternate" hreflang="{{ item.lang }}" href="{{ item.href }}">
+    {% endfor %}
+{% endblock %}
+
+{% block head_extra %}
+    <script type="application/ld+json">{{ faq_schema|json_encode|raw }}</script>
+{% endblock %}
+
+{% block header %}
+    {% include 'public/_site_header.html.twig' with { header_lang: lang } %}
+{% endblock %}
+
+{% block body %}
+    {% set quote_href = registration_open ? '/registration' : '/#early-access' %}
+    <main class="seo-page">
+        <div class="seo-page__wrap">
+            <section class="seo-hero">
+                <div class="seo-hero__copy">
+                    <h1>{{ h1 }}</h1>
+                    <p>{{ lead }}</p>
+                    <a class="seo-cta" href="{{ quote_href }}">{{ cta_label }}</a>
+                    <ul class="seo-hero__chips">
+                        {% for chip in chips %}
+                            <li>{{ chip }}</li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                <div class="seo-hero__visual" aria-hidden="true">
+                    {% if visual_key == 'stack' %}
+                        <div class="seo-hero__stack">
+                            <div class="seo-hero__map-frame"></div>
+                            <img class="seo-hero__map" src="{{ asset('images/seo/hero-map-content.png') }}" alt="" width="429" height="265">
+                            <img class="seo-hero__gradient" src="{{ asset('images/seo/hero-map-gradient.png') }}" alt="" width="165" height="289">
+                            <img class="seo-hero__cargo" src="{{ asset('images/seo/hero-cargo.png') }}" alt="" width="515" height="356">
+                            <img class="seo-hero__panel" src="{{ asset('images/seo/hero-delivery-panel.png') }}" alt="" width="255" height="140">
+                        </div>
+                    {% elseif visual %}
+                        <img
+                            class="seo-hero__photo seo-hero__photo--{{ visual_key }}"
+                            src="{{ asset(visual.src) }}"
+                            alt=""
+                            width="{{ visual.width }}"
+                            height="{{ visual.height }}"
+                        >
+                    {% endif %}
+                </div>
+            </section>
+
+            <section class="seo-section" aria-labelledby="seo-how">
+                <h2 id="seo-how">{{ how_title }}</h2>
+                <ol class="seo-steps">
+                    {% for step in steps %}
+                        <li class="seo-step">
+                            <span class="seo-step__icon" aria-hidden="true">{{ loop.index }}</span>
+                            <h3>{{ step.title }}</h3>
+                            <p>{{ step.text }}</p>
+                        </li>
+                    {% endfor %}
+                </ol>
+            </section>
+
+            <section class="seo-section" aria-labelledby="seo-facts">
+                <h2 id="seo-facts">{{ facts_title }}</h2>
+                <ul class="seo-facts">
+                    {% for fact in facts %}
+                        <li class="seo-fact">
+                            <strong>{{ fact.value }}</strong>
+                            <span>{{ fact.label }}</span>
+                        </li>
+                    {% endfor %}
+                </ul>
+            </section>
+
+            <section class="seo-section" aria-labelledby="seo-price">
+                <h2 id="seo-price">{{ price_title }}</h2>
+                <ul class="seo-price">
+                    {% for item in price_items %}
+                        <li class="seo-price__card">
+                            <span class="seo-price__icon" aria-hidden="true">
+                                {% if loop.index == 1 %}
+                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11z"/><circle cx="12" cy="10" r="2.2"/></svg>
+                                {% elseif loop.index == 2 %}
+                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19h16"/><path d="M7 19V9l5-4 5 4v10"/><path d="M9 19v-5h6v5"/></svg>
+                                {% elseif loop.index == 3 %}
+                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="7" width="16" height="12" rx="2"/><path d="M8 7V5h8v2"/><path d="M4 12h16"/></svg>
+                                {% else %}
+                                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10.5 12 4l8 6.5V20H4z"/><path d="M10 20v-6h4v6"/></svg>
+                                {% endif %}
+                            </span>
+                            <h3>{{ item.title }}</h3>
+                            <p>{{ item.text }}</p>
+                        </li>
+                    {% endfor %}
+                </ul>
+            </section>
+
+            <section class="seo-section" aria-labelledby="seo-faq">
+                <h2 id="seo-faq">{{ faq_title }}</h2>
+                <div class="seo-faq">
+                    {% for item in faq %}
+                        <details{% if loop.first %} open{% endif %}>
+                            <summary>{{ item.q }}</summary>
+                            <p>{{ item.a }}</p>
+                        </details>
+                    {% endfor %}
+                </div>
+            </section>
+
+            <section class="seo-section" aria-labelledby="seo-other">
+                <h2 id="seo-other">{{ other_title }}</h2>
+                <div class="seo-cards">
+                    {% for card in other %}
+                        <a class="seo-card" href="{{ card.href }}">
+                            <h3>{{ card.title }}</h3>
+                            <p>{{ card.text }}</p>
+                            <span class="seo-card__arrow" aria-hidden="true">→</span>
+                        </a>
+                    {% endfor %}
+                </div>
+            </section>
+
+            <section class="seo-final">
+                <h2>{{ final_title }}</h2>
+                <p>{{ final_text }}</p>
+                <a class="seo-cta" href="{{ quote_href }}">{{ cta_label }}</a>
+            </section>
+        </div>
+    </main>
+{% endblock %}
+
+{% block funding_footer %}
+    {% include 'public/_site_footer.html.twig' with { footer_lang: lang, footer_variant: 'seo-wide', terms_mode: 'dialog' } %}
+{% endblock %}

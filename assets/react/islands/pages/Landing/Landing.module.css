@@ -83,6 +83,20 @@
 	line-height: 14.64px;
 }
 
+.headerCta {
+	@apply inline-flex items-center justify-center text-[12px] font-semibold text-black hover:opacity-80 transition-opacity;
+	min-height: 32px;
+	padding: 0 12px;
+	border: 0;
+	border-radius: 999px;
+	background: #d7ff01;
+	cursor: pointer;
+	font-family: 'Instrument_Sans', sans-serif;
+	line-height: 14.64px;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
 .loginIcon {
 	@apply w-8 h-8 shrink-0 object-contain;
 }
@@ -430,20 +444,31 @@
 	padding-inline: 22px;
 	padding-top: 14px;
 	padding-bottom: 0;
+	flex-wrap: wrap;
+	row-gap: 10px;
 }
 
 .mobile .heroNav {
 	column-gap: 0;
-	flex-shrink: 0;
-	flex-wrap: nowrap;
+	flex-shrink: 1;
+	flex-wrap: wrap;
+	justify-content: flex-end;
 }
 
 .mobile .heroContact {
 	display: none;
 }
 
+.mobile .heroNav {
+	gap: 10px;
+}
+
+.mobile .headerCta {
+	padding: 0 10px;
+}
+
 .mobile .loginLink {
-	gap: 22px;
+	gap: 12px;
 }
 
 .mobile .loginLink span {

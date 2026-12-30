@@ -14,13 +14,14 @@ import styles from './Landing.module.css'
 
 interface LandingProps {
 	device?: DeviceType
+	registrationOpen?: boolean
 }
 
 const scrollToEarlyAccess = () => {
 	document.getElementById('early-access')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
 }
 
-export const LandingPage: FC<LandingProps> = ({ device }) => {
+export const LandingPage: FC<LandingProps> = ({ device, registrationOpen = false }) => {
 	const { isMobile } = useDevice(device)
 	const [termsOpen, setTermsOpen] = useState(false)
 	const [termsLoading, setTermsLoading] = useState(false)
@@ -89,6 +90,15 @@ export const LandingPage: FC<LandingProps> = ({ device }) => {
 								<a href="mailto:support@hevvi.app" className={styles.heroContact}>
 									support@hevvi.app
 								</a>
+								{registrationOpen ? (
+									<a href="/registration" className={styles.headerCta}>
+										Registration
+									</a>
+								) : (
+									<button type="button" className={styles.headerCta} onClick={scrollToEarlyAccess}>
+										Get early access
+									</button>
+								)}
 								<a href="/login" className={styles.loginLink} aria-label="Login">
 									<span>Login</span>
 									<img src={landingAssets.loginIcon} alt="" className={styles.loginIcon} width={32} height={32} />

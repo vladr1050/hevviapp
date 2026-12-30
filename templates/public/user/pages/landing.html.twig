@@ -46,7 +46,7 @@
     </noscript>
     <div
         data-react-island="LandingPage"
-        data-props='{{ { device: app.request.cookies.get('device') }|json_encode|e('html_attr') }}'
+        data-props='{{ { device: app.request.cookies.get('device'), registrationOpen: registration_open }|json_encode|e('html_attr') }}'
     ></div>
 {% endblock %}
 

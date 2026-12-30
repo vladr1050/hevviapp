@@ -1,0 +1,238 @@
+.site-header {
+	--site-gutter: clamp(16px, 8.125vw, 104px);
+	background: #f3f3f3;
+	font-family: 'Instrument_Sans', system-ui, sans-serif;
+}
+
+.site-header__inner {
+	box-sizing: border-box;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	width: 100%;
+	max-width: 1280px;
+	margin: 0 auto;
+	padding: 15px var(--site-gutter) 10px;
+}
+
+.site-header__logo-link {
+	display: inline-flex;
+	align-items: center;
+	flex: 0 0 auto;
+}
+
+.site-header__logo {
+	display: block;
+	width: 71px;
+	height: 19px;
+	object-fit: contain;
+}
+
+.site-header__nav {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 8px 40px;
+}
+
+.site-header__contact,
+.site-header__login,
+.site-header__lang-current {
+	color: rgba(0, 0, 0, 0.7);
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 1.22;
+	text-decoration: none;
+}
+
+.site-header__contact:hover,
+.site-header__login:hover {
+	color: #000;
+}
+
+.site-header__lang-current {
+	display: inline-flex;
+	align-items: center;
+	min-height: 32px;
+	padding: 0 8px;
+	border-radius: 999px;
+	background: #fff;
+	color: #111;
+}
+
+.site-header__lang-label {
+	display: none;
+}
+
+.site-header__cta {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 36px;
+	padding: 0 14px;
+	border-radius: 999px;
+	background: #d7ff01;
+	color: #111;
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.2;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.site-header__login {
+	display: inline-flex;
+	align-items: center;
+	gap: 9px;
+	color: #000;
+}
+
+.site-header__login img {
+	width: 32px;
+	height: 32px;
+	object-fit: contain;
+}
+
+.site-header__mobile,
+.site-header__panel,
+.site-header__overlay,
+.site-header__close {
+	display: none;
+}
+
+body.site-header-menu-open {
+	overflow: hidden;
+}
+
+.site-header__burger {
+	display: inline-flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 5px;
+	width: 40px;
+	height: 40px;
+	padding: 0 9px;
+	border: 0;
+	border-radius: 12px;
+	background: #fff;
+	cursor: pointer;
+}
+
+.site-header__burger span {
+	display: block;
+	height: 2px;
+	border-radius: 2px;
+	background: #111;
+}
+
+@media (max-width: 768px) {
+	.site-header__inner {
+		align-items: center;
+		flex-direction: row;
+		padding: 12px 16px;
+	}
+
+	.site-header__nav {
+		display: none;
+	}
+
+	.site-header__mobile {
+		display: inline-flex;
+		align-items: center;
+		gap: 8px;
+	}
+
+	.site-header__overlay {
+		display: none;
+		position: fixed;
+		inset: 0;
+		z-index: 40;
+		background: rgba(17, 17, 17, 0.36);
+	}
+
+	.site-header__overlay:not([hidden]) {
+		display: block;
+	}
+
+	.site-header__panel {
+		display: none;
+		position: fixed;
+		top: 0;
+		right: 0;
+		z-index: 50;
+		box-sizing: border-box;
+		flex-direction: column;
+		align-items: stretch;
+		gap: 8px;
+		width: min(100%, 360px);
+		height: 100%;
+		padding: 20px 20px 28px;
+		background: #f3f3f3;
+		box-shadow: -16px 0 40px rgba(17, 17, 17, 0.12);
+	}
+
+	.site-header__panel:not([hidden]) {
+		display: flex;
+	}
+
+	.site-header__panel-top {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 12px;
+		margin-bottom: 12px;
+	}
+
+	.site-header__panel .site-header__lang {
+		display: flex;
+		align-items: center;
+		gap: 10px;
+	}
+
+	.site-header__panel .site-header__lang-label {
+		display: inline;
+		color: #111;
+		font-size: 15px;
+		font-weight: 600;
+	}
+
+	.site-header__panel .site-header__lang-current {
+		min-height: 40px;
+		padding: 0 14px;
+		font-size: 15px;
+	}
+
+	.site-header__close {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		width: 44px;
+		height: 44px;
+		border: 0;
+		border-radius: 12px;
+		background: #fff;
+		color: #111;
+		font-size: 28px;
+		line-height: 1;
+		cursor: pointer;
+	}
+
+	.site-header__panel .site-header__contact {
+		display: flex;
+		align-items: center;
+		min-height: 52px;
+		padding: 0 4px;
+		font-size: 20px;
+		font-weight: 600;
+		color: #111;
+	}
+
+	.site-header__panel .site-header__cta {
+		width: 100%;
+		min-height: 52px;
+		margin-top: 12px;
+		font-size: 16px;
+	}
+}
