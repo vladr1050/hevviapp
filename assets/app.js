@@ -11,6 +11,7 @@ import './styles/admin.scss';
 
 import './styles/tailwind.css'
 import './styles/funding-logos.css'
+import './styles/site-footer.css'
 
 import "@radix-ui/themes/styles.css";
 

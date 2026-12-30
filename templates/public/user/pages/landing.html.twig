@@ -49,3 +49,7 @@
         data-props='{{ { device: app.request.cookies.get('device') }|json_encode|e('html_attr') }}'
     ></div>
 {% endblock %}
+
+{% block funding_footer %}
+    {% include 'public/_site_footer.html.twig' with { footer_lang: 'en', footer_variant: 'landing', terms_mode: 'react' } %}
+{% endblock %}

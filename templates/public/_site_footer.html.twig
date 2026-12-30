@@ -1,0 +1,79 @@
+{#
+ # Shared public footer. Layout only: contact block, language-specific service links, grant logos.
+ # EN pages have no English copies of the Latvian service pages, so those links stay on /lv/...
+ # under the heading "Services in Latvia".
+ #}
+{% set footer_lang = footer_lang|default(app.request.pathInfo starts with '/lv' ? 'lv' : 'en') %}
+{% set footer_variant = footer_variant|default('landing') %}
+{% set terms_mode = terms_mode|default('dialog') %}
+{% set services_title = footer_lang == 'lv' ? 'Pakalpojumi' : 'Services in Latvia' %}
+{% set terms_label = footer_lang == 'lv' ? 'Lietošanas noteikumi' : 'Terms & Conditions' %}
+<footer class="site-footer site-footer--{{ footer_variant }}">
+    <div class="site-footer__inner">
+        <div class="site-footer__brand">
+            <a class="site-footer__logo-link" href="/" aria-label="Hevvi">
+                <img class="site-footer__logo" src="{{ asset('images/logo-footer.png') }}" alt="Hevvi" width="75" height="19">
+            </a>
+            <p class="site-footer__team">Hevvi Operations Team</p>
+            <a class="site-footer__link" href="tel:+37126166597">+371 26166597</a>
+            <a class="site-footer__link" href="mailto:support@hevvi.app">support@hevvi.app</a>
+        </div>
+
+        <nav class="site-footer__services" aria-label="{{ services_title }}">
+            <p class="site-footer__heading">{{ services_title }}</p>
+            {% if footer_lang == 'lv' %}
+                <a class="site-footer__link" href="/lv/paletu-piegade">Palešu piegāde</a>
+                <a class="site-footer__link" href="/lv/palesu-parvadajumi">Palešu pārvadājumi</a>
+                <a class="site-footer__link" href="/lv/kravu-piegade-latvija">Kravu piegāde</a>
+                <a class="site-footer__link" href="/lv/nestandarta-kravu-piegade">Nestandarta kravas</a>
+            {% else %}
+                <a class="site-footer__link" href="/lv/paletu-piegade">Pallet delivery</a>
+                <a class="site-footer__link" href="/lv/palesu-parvadajumi">Pallet transport</a>
+                <a class="site-footer__link" href="/lv/kravu-piegade-latvija">Cargo delivery in Latvia</a>
+                <a class="site-footer__link" href="/lv/nestandarta-kravu-piegade">Oversized cargo delivery</a>
+            {% endif %}
+        </nav>
+
+        <div class="site-footer__legal">
+            <button type="button" class="site-footer__link site-footer__terms" data-footer-terms data-terms-mode="{{ terms_mode }}">
+                {{ terms_label }}
+            </button>
+            <p class="site-footer__copy">© 2026 HEVVI BALTICS SIA</p>
+        </div>
+    </div>
+
+    {% include 'public/_funding_logos.html.twig' with { funding_embedded: true } %}
+
+    {% if terms_mode == 'dialog' %}
+        <dialog class="site-footer__dialog" data-footer-terms-dialog>
+            <form method="dialog" class="site-footer__dialog-bar">
+                <button type="submit" class="site-footer__dialog-close">{{ footer_lang == 'lv' ? 'Aizvērt' : 'Close' }}</button>
+            </form>
+            <h2 data-footer-terms-title>{{ terms_label }}</h2>
+            <div data-footer-terms-body></div>
+        </dialog>
+        <script>
+            (function () {
+                var button = document.querySelector('[data-footer-terms][data-terms-mode="dialog"]');
+                var dialog = document.querySelector('[data-footer-terms-dialog]');
+                if (!button || !dialog || typeof dialog.showModal !== 'function') return;
+                var title = dialog.querySelector('[data-footer-terms-title]');
+                var body = dialog.querySelector('[data-footer-terms-body]');
+                button.addEventListener('click', function () {
+                    body.textContent = {{ footer_lang == 'lv' ? '"Ielādē…"' : '"Loading…"' }};
+                    dialog.showModal();
+                    fetch('/api/public/terms/current?audience=sender')
+                        .then(function (res) { return res.json().then(function (data) { return { ok: res.ok, data: data }; }); })
+                        .then(function (result) {
+                            if (!result.ok) throw new Error('terms');
+                            title.textContent = (result.data.title || '').trim() || title.textContent;
+                            body.innerHTML = result.data.html || '';
+                        })
+                        .catch(function () {
+                            body.textContent = {{ footer_lang == 'lv' ? '"Noteikumus neizdevās ielādēt."' : '"Could not load terms."' }};
+                        });
+                });
+            })();
+        </script>
+    {% endif %}
+</footer>

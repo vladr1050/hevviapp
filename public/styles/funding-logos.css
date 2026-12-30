@@ -15,7 +15,7 @@
 	flex-wrap: wrap;
 	align-items: center;
 	justify-content: flex-start;
-	gap: 28px;
+	gap: 32px;
 	max-width: 1280px;
 	margin: 0 auto;
 }
@@ -25,29 +25,23 @@
 .funding-logos__nap {
 	display: block;
 	width: auto;
+	height: 48px;
 	max-width: 100%;
 	object-fit: contain;
 }
 
-.funding-logos__eu,
-.funding-logos__liaa {
-	height: 48px;
-}
-
-/* Official EU lockup is 919px tall; the flag inside it is 788px. NAP matches the flag. */
-.funding-logos__nap {
-	height: calc(48px * 788 / 919);
-	max-height: calc(48px * 788 / 919);
-	max-width: min(180px, 40vw);
-}
-
-/* EU lockup is the size ceiling. LIAA must not exceed it. */
+/* EU lockup is the size ceiling. LIAA matches its box height.
+   NAP viewBox is cropped to the artwork; 45px keeps the mark level with LIAA and within the EU lockup. */
 .funding-logos__liaa {
 	max-height: 48px;
-	max-width: min(220px, 70vw);
 }
 
-@media (max-width: 767px) {
+.funding-logos__nap {
+	height: 45px;
+	max-height: 45px;
+}
+
+@media (max-width: 768px) {
 	.funding-logos {
 		padding: 16px;
 	}
@@ -59,14 +53,11 @@
 	.funding-logos__eu,
 	.funding-logos__liaa {
 		height: 40px;
-	}
-
-	.funding-logos__liaa {
 		max-height: 40px;
 	}
 
 	.funding-logos__nap {
-		height: calc(40px * 788 / 919);
-		max-height: calc(40px * 788 / 919);
+		height: 38px;
+		max-height: 38px;
 	}
 }

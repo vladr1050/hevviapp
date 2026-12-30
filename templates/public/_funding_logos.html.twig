@@ -2,7 +2,7 @@
  # Grant visibility logos. Official files only; do not redraw.
  # Order: EU funding emblem, NAP2027, LIAA.
  # LV pages use the Latvian EU lockup and NAP2027_LV; every other language uses English.
- # Light background uses colour files. NAP height matches the EU flag inside the lockup.
+ # Light background uses colour files. NAP viewBox is cropped to the artwork so the mark sits level with LIAA and stays within the EU lockup.
  #}
 {% set funding_lang = app.request.pathInfo starts with '/lv' or app.request.locale starts with 'lv' ? 'lv' : 'en' %}
 {% set eu_file = funding_lang == 'lv' ? 'funding/eu/LV_Co-fundedbytheEU_RGB_POS.png' : 'funding/eu/EN_Co-fundedbytheEU_RGB_POS.png' %}
@@ -10,7 +10,8 @@
 {% set nap_ready = true %}
 {% set nap_file = funding_lang == 'lv' ? 'funding/nap2027/NAP2027_LV.svg' : 'funding/nap2027/NAP2027_EN.svg' %}
 {% set nap_alt = funding_lang == 'lv' ? 'Nacionālais attīstības plāns 2027' : 'National Development Plan 2027' %}
-<footer class="funding-logos" aria-label="{{ eu_alt }}">
+{% set funding_embedded = funding_embedded|default(false) %}
+<div class="funding-logos{{ funding_embedded ? ' funding-logos--embedded' : '' }}" aria-label="{{ eu_alt }}">
     <div class="funding-logos__row">
         <img
             class="funding-logos__eu"
@@ -24,7 +25,7 @@
                 data-funding-slot="nap2027"
                 src="{{ asset(nap_file) }}"
                 alt="{{ nap_alt }}"
-                height="41"
+                height="45"
             >
         {% endif %}
         <img
@@ -34,4 +35,4 @@
             height="48"
         >
     </div>
-</footer>
+</div>

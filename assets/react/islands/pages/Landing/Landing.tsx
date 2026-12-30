@@ -28,6 +28,18 @@ export const LandingPage: FC<LandingProps> = ({ device }) => {
 	const [termsData, setTermsData] = useState<TermsCurrentResponse | null>(null)
 
 	useEffect(() => {
+		const openTerms = () => setTermsOpen(true)
+		document.addEventListener('hevvi:open-terms', openTerms)
+		const button = document.querySelector('[data-footer-terms][data-terms-mode="react"]')
+		button?.addEventListener('click', openTerms)
+
+		return () => {
+			document.removeEventListener('hevvi:open-terms', openTerms)
+			button?.removeEventListener('click', openTerms)
+		}
+	}, [])
+
+	useEffect(() => {
 		if (!termsOpen) {
 			return
 		}
@@ -148,26 +160,6 @@ export const LandingPage: FC<LandingProps> = ({ device }) => {
 					</div>
 				</section>
 			</main>
-
-			<footer className={styles.footer}>
-				<div className={styles.footerInner}>
-					<div className={styles.footerBrand}>
-						<img src={landingAssets.logoFooter} alt="Hevvi" className={styles.footerLogo} width={75} height={19} />
-						<span className={styles.footerTeam}>Hevvi Operations Team</span>
-					</div>
-					<div className={styles.footerLinks}>
-						<a href="tel:+37126166597">+371 26166597</a>
-						<a href="mailto:support@hevvi.app">support@hevvi.app</a>
-						<a href="/lv/paletu-piegade">Palešu piegāde</a>
-						<a href="/lv/palesu-parvadajumi">Palešu pārvadājumi</a>
-						<a href="/lv/kravu-piegade-latvija">Kravu piegāde</a>
-						<a href="/lv/nestandarta-kravu-piegade">Nestandarta kravas</a>
-						<button type="button" className={styles.footerTerms} onClick={() => setTermsOpen(true)}>
-							Terms &amp; Conditions
-						</button>
-					</div>
-				</div>
-			</footer>
 
 			<Modal isOpen={termsOpen} onClose={() => setTermsOpen(false)} maxWidth="min(92vw, 720px)">
 				<div className={styles.termsModal}>
