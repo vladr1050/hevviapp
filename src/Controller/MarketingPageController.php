@@ -4,29 +4,21 @@ declare(strict_types=1);
 
 namespace App\Controller;
 
+use App\Marketing\MarketingPages;
 use App\Service\OrderOffer\Oversized\OversizedCargoCalculator;
 use Symfony\Bundle\FrameworkBundle\Controller\AbstractController;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
+use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Response;
 use Symfony\Component\HttpKernel\Exception\NotFoundHttpException;
 use Symfony\Component\Routing\Attribute\Route;
 use Symfony\Contracts\Translation\TranslatorInterface;
 
 /**
- * Server-rendered Latvian marketing pages for organic search (SSR HTML for crawlers).
+ * Server-rendered marketing pages for organic search (SSR HTML for crawlers).
  */
 final class MarketingPageController extends AbstractController
 {
-    private const string CANONICAL_ORIGIN = 'https://www.hevvi.app';
-
-    /** @var list<string> */
-    private const array LV_SLUGS = [
-        'paletu-piegade',
-        'palesu-parvadajumi',
-        'kravu-piegade-latvija',
-        'nestandarta-kravu-piegade',
-    ];
-
     /** @var array<string, array{src: string, width: int, height: int}> */
     private const array VISUALS = [
         'status' => ['src' => 'images/seo/visual-status.png', 'width' => 1364, 'height' => 778],
@@ -34,30 +26,64 @@ final class MarketingPageController extends AbstractController
         'form' => ['src' => 'images/seo/visual-form.png', 'width' => 1372, 'height' => 752],
     ];
 
+    public function __construct(
+        private readonly MarketingPages $pages,
+    ) {
+    }
+
     #[Route(
-        '/lv/{slug}',
-        name: 'marketing_lv_page',
+        '/{slug}',
+        name: 'marketing_lv_legacy',
         requirements: ['slug' => 'paletu-piegade|palesu-parvadajumi|kravu-piegade-latvija|nestandarta-kravu-piegade'],
         methods: ['GET'],
     )]
-    public function lvPage(
+    public function lvLegacy(string $slug): RedirectResponse
+    {
+        return $this->redirect('/lv/' . $slug, Response::HTTP_MOVED_PERMANENTLY);
+    }
+
+    #[Route(
+        '/{lang}/{slug}',
+        name: 'marketing_page',
+        requirements: [
+            'lang' => 'en|lv|lt|et|nl',
+            'slug' => 'pallet-delivery|pallet-transport|cargo-delivery|oversized-cargo-delivery|paletu-piegade|palesu-parvadajumi|kravu-piegade-latvija|nestandarta-kravu-piegade|paleciu-pristatymas|paleciu-pervezimas|kroviniu-pristatymas|nestandartiniu-kroviniu-pristatymas|kaubaaluste-vedu|kaubaaluste-transport|kaubavedu|erimoodulise-kauba-vedu|palletlevering|palletransport|vrachtvervoer|exceptioneel-transport',
+        ],
+        methods: ['GET'],
+    )]
+    public function page(
+        string $lang,
         string $slug,
         TranslatorInterface $translator,
         #[Autowire('%app.registration_open%')] bool $registrationOpen,
     ): Response {
-        if (!\in_array($slug, self::LV_SLUGS, true)) {
+        $intent = $this->pages->intentForSlug($lang, $slug);
+        if ($intent === null) {
             throw new NotFoundHttpException();
         }
 
-        return $this->servicePage($slug, $translator, $registrationOpen);
+        return $this->servicePage($lang, $intent, $slug, $translator, $registrationOpen);
     }
 
-    private function servicePage(string $slug, TranslatorInterface $translator, bool $registrationOpen): Response
-    {
-        $pageKey = 'pages.' . str_replace('-', '_', $slug);
-        $height = (string) (int) OversizedCargoCalculator::PALLET_HEIGHT_CM;
-        $t = static fn (string $key): string => $translator->trans($key, ['%height%' => $height], 'seo', 'lv');
-        $canonical = self::CANONICAL_ORIGIN . '/lv/' . $slug;
+    private function servicePage(
+        string $lang,
+        string $intent,
+        string $slug,
+        TranslatorInterface $translator,
+        bool $registrationOpen,
+    ): Response {
+        $pageKey = 'pages.' . $intent;
+        $params = [
+            '%height%' => (string) (int) OversizedCargoCalculator::PALLET_HEIGHT_CM,
+            '%weight%' => (string) (int) OversizedCargoCalculator::PALLET_MAX_WEIGHT_KG,
+        ];
+        $t = static fn (string $key): string => $translator->trans($key, $params, 'seo', $lang);
+        $canonical = $this->pages->url($lang, $intent);
+        if ($canonical === null) {
+            throw new NotFoundHttpException();
+        }
+
+        $indexable = $this->pages->isLanguagePublic($lang);
 
         $faq = [];
         for ($i = 0; $i < 6; ++$i) {
@@ -97,14 +123,18 @@ final class MarketingPageController extends AbstractController
         }
 
         $other = [];
-        foreach (self::LV_SLUGS as $otherSlug) {
-            if ($otherSlug === $slug) {
+        foreach (MarketingPages::INTENTS as $otherIntent) {
+            if ($otherIntent === $intent) {
+                continue;
+            }
+            $href = $this->pages->path($lang, $otherIntent);
+            if ($href === null) {
                 continue;
             }
             $other[] = [
-                'href' => '/lv/' . $otherSlug,
-                'title' => $t('service.other.' . $otherSlug . '.title'),
-                'text' => $t('service.other.' . $otherSlug . '.text'),
+                'href' => $href,
+                'title' => $t('service.other.' . $otherIntent . '.title'),
+                'text' => $t('service.other.' . $otherIntent . '.text'),
             ];
         }
 
@@ -125,15 +155,15 @@ final class MarketingPageController extends AbstractController
         ];
 
         return $this->render('public/seo/service_page.html.twig', [
-            'lang' => 'lv',
+            'lang' => $lang,
             'registration_open' => $registrationOpen,
+            'indexable' => $indexable,
             'title' => $t($pageKey . '.title'),
             'meta_description' => $t($pageKey . '.description'),
             'canonical' => $canonical,
-            'hreflang' => [
-                ['lang' => 'lv', 'href' => $canonical],
-                ['lang' => 'x-default', 'href' => $canonical],
-            ],
+            'og_locale' => $this->pages->ogLocale($lang),
+            'hreflang' => $indexable ? $this->pages->hreflang($intent) : [],
+            'language_alternates' => $this->pages->languageAlternates($lang, $intent),
             'h1' => $t($pageKey . '.h1'),
             'lead' => $t($pageKey . '.lead'),
             'chips' => $chips,

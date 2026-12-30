@@ -24,6 +24,11 @@
     {% block hreflang %}
         <link rel="alternate" hreflang="en" href="https://www.hevvi.app/">
         <link rel="alternate" hreflang="lv" href="https://www.hevvi.app/lv/kravu-piegade-latvija">
+        <link rel="alternate" hreflang="lt" href="https://www.hevvi.app/lt/kroviniu-pristatymas">
+        <link rel="alternate" hreflang="et" href="https://www.hevvi.app/et/kaubavedu">
+        {% if seo_nl_published() %}
+        <link rel="alternate" hreflang="nl" href="https://www.hevvi.app/nl/vrachtvervoer">
+        {% endif %}
         <link rel="alternate" hreflang="x-default" href="https://www.hevvi.app/">
     {% endblock %}
     {% block og_tags %}

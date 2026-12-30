@@ -7,12 +7,12 @@
 
 {% set allow_mobile = true %}
 
-{% block title %}Hevvi — cargo delivery in Latvia in 48 hours{% endblock %}
-{% block og_title %}Hevvi — cargo delivery in Latvia in 48 hours{% endblock %}
+{% block title %}Hevvi — cargo delivery in LV, LT and EE in 48 hours{% endblock %}
+{% block og_title %}Hevvi — cargo delivery in LV, LT and EE in 48 hours{% endblock %}
 {% block meta_description %}
-    <meta name="description" content="Order 100kg+ pallet and heavy cargo delivery anywhere in Latvia with Hevvi — transparent price, delivery in up to 48 hours. Palešu piegāde un kravu piegāde Latvijā.">
+    <meta name="description" content="Order pallet and heavy cargo from 45 kg to 32 t in Latvia, Lithuania and Estonia, within each country and between them. Transparent price, delivery in up to 48 hours.">
 {% endblock %}
-{% block og_description %}Order 100kg+ pallet and heavy cargo delivery anywhere in Latvia with Hevvi — transparent price, delivery in up to 48 hours.{% endblock %}
+{% block og_description %}Order pallet and heavy cargo from 45 kg to 32 t in Latvia, Lithuania and Estonia, within each country and between them. Transparent price, delivery in up to 48 hours.{% endblock %}
 
 {% block head_extra %}
     <script type="application/ld+json">
@@ -23,8 +23,8 @@
         "url": "https://www.hevvi.app/",
         "telephone": "+37126166597",
         "email": "support@hevvi.app",
-        "areaServed": "LV",
-        "description": "Heavy and pallet cargo delivery across Latvia in up to 48 hours."
+        "areaServed": ["LV", "LT", "EE"],
+        "description": "Pallet and heavy cargo delivery from 45 kg to 32 t in Latvia, Lithuania and Estonia, within each country and between them, in up to 48 hours."
     }
     </script>
 {% endblock %}
@@ -33,7 +33,14 @@
     <noscript>
         <main style="max-width:880px;margin:24px auto;padding:0 16px;font-family:system-ui,sans-serif;">
             <h1>Heavy cargo, delivered in 48 hours</h1>
-            <p>Order 100kg+ cargo anywhere in Latvia — as easy as booking a taxi ride. Hevvi is built for pallet and heavy shipments, not only small parcels.</p>
+            <p>Order cargo from 45 kg to 32 t in LV, LT and EE, within each country and between them — as easy as booking a taxi ride. Hevvi is built for pallet and heavy shipments, not only small parcels.</p>
+            <h2>Services</h2>
+            <ul>
+                <li><a href="/en/pallet-delivery">Pallet delivery</a></li>
+                <li><a href="/en/pallet-transport">Pallet transport</a></li>
+                <li><a href="/en/cargo-delivery">Cargo delivery</a></li>
+                <li><a href="/en/oversized-cargo-delivery">Oversized cargo delivery</a></li>
+            </ul>
             <h2>Latviešu valodā</h2>
             <ul>
                 <li><a href="/lv/paletu-piegade">Palešu piegāde</a></li>
@@ -41,7 +48,7 @@
                 <li><a href="/lv/kravu-piegade-latvija">Kravu piegāde Latvijā</a></li>
                 <li><a href="/lv/nestandarta-kravu-piegade">Nestandarta kravu piegāde</a></li>
             </ul>
-            <p><a href="/registration">Get early access / Reģistrācija</a></p>
+            <p><a href="{{ registration_open ? '/registration' : '/#early-access' }}">{{ registration_open ? 'Registration' : 'Get early access' }}</a></p>
         </main>
     </noscript>
     <div

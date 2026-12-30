@@ -7,7 +7,7 @@ invoice:
 # Browser tab / PWA short name (public site)
 public_site:
     browser_title: Hevvi
-    meta_description: 'Order 100kg+ pallet and heavy cargo delivery in Latvia with Hevvi — transparent price, up to 48 hours.'
+    meta_description: 'Order pallet and heavy cargo from 45 kg to 32 t in Latvia, Lithuania and Estonia, within each country and between them. Transparent price, up to 48 hours.'
 
 action:
     notification_replay:         Resend

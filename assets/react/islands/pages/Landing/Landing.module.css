@@ -159,7 +159,7 @@
 
 .heroFeatures {
 	@apply w-full h-12 object-contain object-left;
-	max-width: 472px;
+	max-width: 490px;
 }
 
 .heroVisual {

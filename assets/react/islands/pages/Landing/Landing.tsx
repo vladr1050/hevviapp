@@ -115,7 +115,7 @@ export const LandingPage: FC<LandingProps> = ({ device, registrationOpen = false
 										delivered in 48{'\u00A0'}hours.
 									</h1>
 									<p className={styles.heroSubtitle}>
-										Order 100kg+ cargo anywhere in Latvia - as easy as booking a taxi ride.
+										Order cargo from 45 kg to 32 t in LV, LT and EE, within each country and between them — as easy as booking a taxi ride.
 									</p>
 									<Button type="button" className={styles.heroCta} onClick={scrollToEarlyAccess}>
 										Get early access
@@ -126,7 +126,7 @@ export const LandingPage: FC<LandingProps> = ({ device, registrationOpen = false
 									src={landingAssets.heroFeatures}
 									alt=""
 									className={styles.heroFeatures}
-									width={472}
+									width={490}
 									height={48}
 									loading="eager"
 									aria-hidden="true"
@@ -148,7 +148,7 @@ export const LandingPage: FC<LandingProps> = ({ device, registrationOpen = false
 							<h2>Claim your early access</h2>
 							<p>
 								We are onboarding early users and testing the platform with real shipments in
-								Latvia. Apply below and we&apos;ll be in touch.
+								LV, LT and EE. Apply below and we&apos;ll be in touch.
 							</p>
 						</div>
 

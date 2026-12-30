@@ -39,7 +39,8 @@
 
 .site-header__contact,
 .site-header__login,
-.site-header__lang-current {
+.site-header__lang-current,
+.site-header__lang-link {
 	color: rgba(0, 0, 0, 0.7);
 	font-size: 12px;
 	font-weight: 500;
@@ -52,7 +53,14 @@
 	color: #000;
 }
 
-.site-header__lang-current {
+.site-header__lang {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.site-header__lang-current,
+.site-header__lang-link {
 	display: inline-flex;
 	align-items: center;
 	min-height: 32px;
@@ -60,6 +68,16 @@
 	border-radius: 999px;
 	background: #fff;
 	color: #111;
+	text-decoration: none;
+}
+
+.site-header__lang-link {
+	background: transparent;
+	color: rgba(0, 0, 0, 0.7);
+}
+
+.site-header__lang-link:hover {
+	color: #000;
 }
 
 .site-header__lang-label {
@@ -185,10 +203,12 @@ body.site-header-menu-open {
 		margin-bottom: 12px;
 	}
 
-	.site-header__panel .site-header__lang {
+	.site-header__panel .site-header__lang--panel {
 		display: flex;
+		flex-wrap: wrap;
 		align-items: center;
-		gap: 10px;
+		gap: 8px;
+		margin-bottom: 8px;
 	}
 
 	.site-header__panel .site-header__lang-label {
@@ -198,7 +218,8 @@ body.site-header-menu-open {
 		font-weight: 600;
 	}
 
-	.site-header__panel .site-header__lang-current {
+	.site-header__panel .site-header__lang-current,
+	.site-header__panel .site-header__lang-link {
 		min-height: 40px;
 		padding: 0 14px;
 		font-size: 15px;

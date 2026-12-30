@@ -11,6 +11,17 @@ cta:
     early_access: Pieteikt agrīnu piekļuvi
     quote: Saņemt cenu
 
+footer:
+    services: Pakalpojumi
+    pallet_delivery: Palešu piegāde
+    pallet_transport: Palešu pārvadājumi
+    cargo_delivery: Kravu piegāde
+    oversized_cargo: Nestandarta kravas
+    terms: Lietošanas noteikumi
+    close: Aizvērt
+    terms_loading: Ielādē…
+    terms_error: Noteikumus neizdevās ielādēt.
+
 service:
     how_title: Kā tas darbojas
     facts_title: Galvenie fakti
@@ -18,30 +29,30 @@ service:
     faq_title: Biežāk uzdotie jautājumi
     other_title: Citi pakalpojumi
     other:
-        paletu-piegade:
+        pallet_delivery:
             title: Palešu piegāde
             text: 'Viena vai vairākas paletes: cena uzreiz, paņemšana līdz 24 h, piegāde līdz 48 h.'
-        palesu-parvadajumi:
+        pallet_transport:
             title: Palešu pārvadājumi
             text: 'Uzņēmumiem, kas sūta paletes bieži: kabinets, statusi un viens Hevvi rēķins.'
-        kravu-piegade-latvija:
+        cargo_delivery:
             title: Kravu piegāde
             text: 'Smagās kravas no 45 kg līdz 32 t Latvijā, kā arī starp LV, LT un EE.'
-        nestandarta-kravu-piegade:
+        oversized_cargo:
             title: Nestandarta kravas
-            text: 'Palete virs 900 kg vai %height% cm, nestandarta pamatne vai krava bez paletes.'
+            text: 'Palete virs %weight% kg vai %height% cm, nestandarta pamatne vai krava bez paletes.'
     final_early_title: Piesakieties agrīnai piekļuvei
     final_early_text: 'Atstājiet pieteikumu, un mēs sazināsimies, kad Hevvi būs gatavs jūsu kravām.'
     final_quote_title: Saņemiet cenu savai kravai
     final_quote_text: 'Norādiet kravu un maršrutu — cena parādīsies uzreiz vai pēc menedžera pārbaudes.'
 
 pages:
-    paletu_piegade:
+    pallet_delivery:
         visual: stack
         title: 'Palešu piegāde — viena vai vairākas paletes | Hevvi'
         description: 'Pasūtiet palešu piegādi: viena vai vairākas paletes, cena uzreiz, paņemšana līdz 24 h pēc apstiprināšanas, piegāde līdz 48 h.'
         h1: Palešu piegāde
-        lead: 'Viena vai vairākas paletes — no pieprasījuma līdz piegādei. Cena uzreiz, ja palete ir līdz 900 kg un %height% cm augsta.'
+        lead: 'Viena vai vairākas paletes — no pieprasījuma līdz piegādei. Cena uzreiz, ja palete ir līdz %weight% kg un %height% cm augsta.'
         chips:
             - 'Paletes'
             - 'Cena uzreiz'
@@ -60,7 +71,7 @@ pages:
             - label: Paletes
               value: '120×80, 120×100, 120×120'
             - label: Cena uzreiz
-              value: 'Līdz 900 kg un %height% cm'
+              value: 'Līdz %weight% kg un %height% cm'
             - label: Paņemšana
               value: 'Līdz 24 h pēc apstiprināšanas'
             - label: Piegāde
@@ -82,7 +93,7 @@ pages:
             - q: 'Cik paletes var sūtīt vienā pasūtījumā?'
               a: 'Vienu vai vairākas, kamēr kopējais svars nepārsniedz 32 t.'
             - q: 'Kad cena ir uzreiz?'
-              a: 'Ja palete ir līdz 900 kg un %height% cm augsta. Citādi cenu dod menedžeris.'
+              a: 'Ja palete ir līdz %weight% kg un %height% cm augsta. Citādi cenu dod menedžeris.'
             - q: 'Kādi palešu izmēri der?'
               a: '120×80, 120×100 un 120×120 cm.'
             - q: 'Cik ātri paņem un piegādā?'
@@ -91,7 +102,7 @@ pages:
               a: 'Latvijā, Lietuvā un Igaunijā, valstu iekšienē un starp tām.'
             - q: 'Vai vedat ADR un temperatūras kravas?'
               a: 'Nē.'
-    palesu_parvadajumi:
+    pallet_transport:
         visual: status
         title: 'Palešu pārvadājumi uzņēmumiem | Hevvi'
         description: 'Palešu pārvadājumi uzņēmumiem, kas sūta paletes bieži: ātrs pasūtījums kabinetā, viens Hevvi rēķins, statusi un rēķins pēc vienošanās.'
@@ -146,7 +157,7 @@ pages:
               a: 'Noliktava–veikals, noliktava–klients, arī starp LV, LT un EE.'
             - q: 'Vai vedat ADR un temperatūras kravas?'
               a: 'Nē.'
-    kravu_piegade_latvija:
+    cargo_delivery:
         visual: trucks
         title: 'Kravu piegāde līdz 32 t — LV, LT, EE | Hevvi'
         description: 'Smago kravu piegāde no 45 kg līdz 32 t: būvmateriāli, iekārtas, mēbeles. Latvijā, kā arī starp LV, LT un EE.'
@@ -201,14 +212,14 @@ pages:
               a: 'Ja krava nav standarta palete vai maršrutu nevar aprēķināt automātiski.'
             - q: 'Vai vedat ADR un temperatūras kravas?'
               a: 'Nē.'
-    nestandarta_kravu_piegade:
+    oversized_cargo:
         visual: form
         title: 'Nestandarta kravu piegāde — cena no menedžera | Hevvi'
-        description: 'Nestandarta krava: palete virs 900 kg vai %height% cm, nestandarta pamatne vai krava bez paletes. Cenu vienmēr sagatavo menedžeris.'
+        description: 'Nestandarta krava: palete virs %weight% kg vai %height% cm, nestandarta pamatne vai krava bez paletes. Cenu vienmēr sagatavo menedžeris.'
         h1: Nestandarta kravu piegāde
-        lead: 'Palete virs 900 kg vai %height% cm, nestandarta pamatne vai krava bez paletes. Cenu vienmēr sagatavo menedžeris pēc izmēriem un foto.'
+        lead: 'Palete virs %weight% kg vai %height% cm, nestandarta pamatne vai krava bez paletes. Cenu vienmēr sagatavo menedžeris pēc izmēriem un foto.'
         chips:
-            - 'Virs 900 kg'
+            - 'Virs %weight% kg'
             - 'Virs %height% cm'
             - 'Bez paletes'
             - 'Cena no menedžera'
@@ -223,7 +234,7 @@ pages:
               text: 'Paņemšanas laiku saskaņojam pēc cenas apstiprināšanas.'
         facts:
             - label: Svars
-              value: 'Palete virs 900 kg'
+              value: 'Palete virs %weight% kg'
             - label: Augstums
               value: 'Virs %height% cm'
             - label: Pamatne
@@ -245,7 +256,7 @@ pages:
               text: 'Adreses un tas, kā kravu var paņemt.'
         faq:
             - q: 'Kas ir nestandarta krava?'
-              a: 'Palete virs 900 kg vai %height% cm, nestandarta pamatne vai krava bez paletes.'
+              a: 'Palete virs %weight% kg vai %height% cm, nestandarta pamatne vai krava bez paletes.'
             - q: 'Vai cena var būt uzreiz?'
               a: 'Nē. Nestandarta kravai cenu vienmēr sagatavo menedžeris.'
             - q: 'Kas jāpievieno pieteikumam?'

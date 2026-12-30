@@ -1,0 +1,269 @@
+header:
+    login: Logi sisse
+    early_access: Taotle varajast ligipääsu
+    registration: Registreerimine
+    language: Keel
+    home: Hevvi avaleht
+    menu: Menüü
+    close: Sulge
+
+cta:
+    early_access: Taotle varajast ligipääsu
+    quote: Küsi hinda
+
+footer:
+    services: Teenused
+    pallet_delivery: Kaubaaluste vedu
+    pallet_transport: Kaubaaluste transport
+    cargo_delivery: Kaubavedu
+    oversized_cargo: Erimõõduline kaup
+    terms: Kasutustingimused
+    close: Sulge
+    terms_loading: Laadin…
+    terms_error: Tingimusi ei õnnestunud laadida.
+
+service:
+    how_title: Kuidas see töötab
+    facts_title: Peamised faktid
+    price_title: Mis mõjutab hinda
+    faq_title: Korduma kippuvad küsimused
+    other_title: Muud teenused
+    other:
+        pallet_delivery:
+            title: Kaubaaluste vedu
+            text: 'Üks või mitu kaubaalust: hind kohe, pealevõtt 24 h jooksul, kohaletoimetamine 48 h jooksul.'
+        pallet_transport:
+            title: Kaubaaluste transport
+            text: 'Ettevõtetele, kes saadavad kaubaaluseid sageli: kabinet, staatused ja üks Hevvi arve.'
+        cargo_delivery:
+            title: Kaubavedu
+            text: 'Rasked kaubad 45 kg kuni 32 t Eestis ning LV, LT ja EE vahel.'
+        oversized_cargo:
+            title: Erimõõduline kaup
+            text: 'Kaubaalus üle %weight% kg või %height% cm, mittestandardne alus või kaup ilma aluseta.'
+    final_early_title: Taotlege varajast ligipääsu
+    final_early_text: 'Jätke päring ja võtame ühendust, kui Hevvi on teie kaupadeks valmis.'
+    final_quote_title: Küsige hinda oma kaubale
+    final_quote_text: 'Märkige kaup ja marsruut — hind ilmub kohe või pärast juhi kontrolli.'
+
+pages:
+    pallet_delivery:
+        visual: stack
+        title: 'Kaubaaluste vedu — üks või mitu kaubaalust | Hevvi'
+        description: 'Tellige kaubaaluste vedu: üks või mitu kaubaalust, hind kohe, pealevõtt 24 h jooksul pärast kinnitamist, kohaletoimetamine 48 h jooksul.'
+        h1: Kaubaaluste vedu
+        lead: 'Üks või mitu kaubaalust — päringust kohaletoimetamiseni. Hind kohe, kui alus kaalub kuni %weight% kg ja on kuni %height% cm kõrge.'
+        chips:
+            - 'Kaubaalused'
+            - 'Hind kohe'
+            - 'Pealevõtt 24 h'
+            - 'Tarne 48 h'
+        steps:
+            - title: Sisestage kaubaalused
+              text: 'Mõõdud, kaal, kogus ja aadressid.'
+            - title: Saage hind kohe
+              text: 'Standardsele kaubaalusele näidatakse hind kohe.'
+            - title: Kinnitage tellimus
+              text: 'Pärast kinnitamist pealevõtt 24 h jooksul.'
+            - title: Võtke tarne vastu
+              text: '48 h jooksul pärast pealevõttu.'
+        facts:
+            - label: Kaubaalused
+              value: '120×80, 120×100, 120×120'
+            - label: Hind kohe
+              value: 'Kuni %weight% kg ja %height% cm'
+            - label: Pealevõtt
+              value: '24 h jooksul pärast kinnitamist'
+            - label: Tarne
+              value: '48 h jooksul pärast pealevõttu'
+            - label: Saadetis
+              value: 'Alates 45 kg'
+            - label: Marsruut
+              value: 'LV, LT, EE'
+        price_items:
+            - title: Aluste arv
+              text: 'Mitu kaubaalust on ühes saadetises.'
+            - title: Kaal ja kõrgus
+              text: 'Kaubaaluse kaal ja kõrgus mõjutavad arvutust.'
+            - title: Marsruut LV/LT/EE
+              text: 'Pealevõtu ja tarne riigid.'
+            - title: Aadressid ja ligipääs
+              text: 'Peale- ja mahalaadimise kohad.'
+        faq:
+            - q: 'Mitu kaubaalust saab ühe tellimusega saata?'
+              a: 'Ühe või mitu, kuni kogukaal ei ületa 32 t.'
+            - q: 'Millal on hind kohe?'
+              a: 'Kui alus kaalub kuni %weight% kg ja on kuni %height% cm kõrge. Muul juhul annab hinna juht.'
+            - q: 'Millised kaubaaluse mõõdud sobivad?'
+              a: '120×80, 120×100 ja 120×120 cm.'
+            - q: 'Kui kiiresti toimub pealevõtt ja tarne?'
+              a: 'Pealevõtt 24 h jooksul pärast kinnitamist, tarne 48 h jooksul pärast pealevõttu.'
+            - q: 'Kuhu te kaubaaluseid veate?'
+              a: 'Eestis, Lätis ja Leedus, riikide sees ja nende vahel.'
+            - q: 'Kas veate ADR- ja temperatuurikaupu?'
+              a: 'Ei.'
+    pallet_transport:
+        visual: status
+        title: 'Kaubaaluste transport ettevõtetele | Hevvi'
+        description: 'Kaubaaluste transport ettevõtetele, kes saadavad kaubaaluseid sageli: kiire tellimus kabinetis, üks Hevvi arve, staatused ja arveldamine kokkuleppel.'
+        h1: Kaubaaluste transport
+        lead: 'Ettevõtetele, kes saadavad kaubaaluseid sageli: kiire tellimus kabinetis, arve alusel tasumine kokkuleppel, üks Hevvi arve ja nähtavad tellimuste staatused.'
+        chips:
+            - 'Kiire tellimus'
+            - 'Üks Hevvi arve'
+            - 'Staatused kabinetis'
+            - 'LV/LT/EE'
+        steps:
+            - title: Looge tellimus
+              text: 'Kaubaalused, kaal, aadressid.'
+            - title: Saage hind
+              text: 'Kohe standardsetele alustele või juhilt.'
+            - title: Kinnitage ja jälgige
+              text: 'Staatus on nähtav pealevõtust tarneni.'
+            - title: Võtke tarne ja üks Hevvi arve
+              text: 'Pärast tarnet jääb teenuse eest üks Hevvi arve.'
+        facts:
+            - label: Tüüp
+              value: 'Ettevõtetele'
+            - label: Marsruut
+              value: 'Ladu ↔ klient'
+            - label: Tasumine
+              value: 'Arve kokkuleppel'
+            - label: Arveldus
+              value: 'Üks Hevvi arve'
+            - label: Staatus
+              value: 'Staatus kabinetis'
+            - label: Geograafia
+              value: 'LV, LT, EE'
+        price_items:
+            - title: Aluste arv ja kaal
+              text: 'Mitu alust saadate ja kui palju need kaaluvad.'
+            - title: Marsruut LV/LT/EE
+              text: 'Pealevõtu ja tarne riigid.'
+            - title: Aadressid ja ligipääs
+              text: 'Peale- ja mahalaadimise kohad.'
+            - title: Standardne või erimõõduline alus
+              text: 'Standardsele alusele võib hind tulla kohe; erimõõdulisele — juhilt.'
+        faq:
+            - q: 'Kas Hevvi sobib ettevõtetele, kes saadavad kaubaaluseid sageli?'
+              a: 'Jah. Iga saadetise vormistate kabinetis ja tellimuste nimekiri staatustega on ühes kohas. Hevvi väljastab arve iga tellimuse kohta ja saadab selle e-postiga.'
+            - q: 'Kas ettevõte saab maksta arve alusel?'
+              a: 'Jah, kokkuleppel.'
+            - q: 'Kas tuleb üks arve?'
+              a: 'Jah, Hevvi väljastab teenuse eest ühe arve.'
+            - q: 'Kas staatust saab jälgida?'
+              a: 'Jah, pealevõtust tarneni.'
+            - q: 'Millised marsruudid sobivad?'
+              a: 'Ladu–pood, ladu–klient, ka LV, LT ja EE vahel.'
+            - q: 'Kas veate ADR- ja temperatuurikaupu?'
+              a: 'Ei.'
+    cargo_delivery:
+        visual: trucks
+        title: 'Kaubavedu kuni 32 t — LV, LT, EE | Hevvi'
+        description: 'Raske kauba vedu 45 kg kuni 32 t: ehitusmaterjalid, seadmed, mööbel. Eestis ning LV, LT ja EE vahel.'
+        h1: Kaubavedu
+        lead: 'Rasked kaubad 45 kg kuni 32 t — kaubaalused, ehitusmaterjalid, seadmed ja mööbel. Eestis ning LV, LT ja EE vahel.'
+        chips:
+            - '45 kg–32 t'
+            - 'Mitte ainult alused'
+            - 'LV, LT, EE'
+            - 'Tarne 48 h'
+        steps:
+            - title: Kirjeldage kaupa
+              text: 'Tüüp, kaal, mõõdud ja aadressid.'
+            - title: Saage hind
+              text: 'Kohe või juhilt, kui kaup on erimõõduline.'
+            - title: Kinnitage tellimus
+              text: 'Pealevõtt 24 h jooksul pärast kinnitamist.'
+            - title: Võtke tarne vastu
+              text: '48 h jooksul pärast pealevõttu.'
+        facts:
+            - label: Kaal
+              value: '45 kg – 32 t'
+            - label: Kaubad
+              value: 'Kaubaalused, ehitusmaterjalid, seadmed, mööbel'
+            - label: Geograafia
+              value: 'Eestis ning LV, LT ja EE vahel'
+            - label: Pealevõtt
+              value: '24 h jooksul pärast kinnitamist'
+            - label: Tähtaeg
+              value: 'Tarne 48 h jooksul pärast pealevõttu'
+            - label: Hind
+              value: 'Kohe või juhilt'
+        price_items:
+            - title: Kauba kaal
+              text: 'Saadetise kogukaal.'
+            - title: Mõõdud ja pakend
+              text: 'Mõõtmed ja kuidas kaup on veoks ette valmistatud.'
+            - title: Marsruut
+              text: 'Eestis ning LV, LT ja EE vahel.'
+            - title: Laadimine ja ligipääs
+              text: 'Kuidas kaupa saab peale võtta ja maha laadida.'
+        faq:
+            - q: 'Kas veate ainult kaubaaluseid?'
+              a: 'Ei. Veame raskeid kaupu 45 kg kuni 32 t, ka ehitusmaterjale, seadmeid ja mööblit.'
+            - q: 'Kuhu toimub tarne?'
+              a: 'Eestis ning LV, LT ja EE vahel.'
+            - q: 'Mis on maksimaalne kaal?'
+              a: 'Kuni 32 t.'
+            - q: 'Kui kiiresti te tarnite?'
+              a: 'Pealevõtt 24 h jooksul pärast kinnitamist, tarne 48 h jooksul pärast pealevõttu.'
+            - q: 'Millal tuleb hind juhilt?'
+              a: 'Kui kaup ei ole standardne kaubaalus või marsruuti ei saa automaatselt hinnata.'
+            - q: 'Kas veate ADR- ja temperatuurikaupu?'
+              a: 'Ei.'
+    oversized_cargo:
+        visual: form
+        title: 'Erimõõdulise kauba vedu — hind juhilt | Hevvi'
+        description: 'Erimõõduline kaup: alus üle %weight% kg või %height% cm, mittestandardne alus või kaup ilma aluseta. Hinna koostab alati juht.'
+        h1: Erimõõdulise kauba vedu
+        lead: 'Kaubaalus üle %weight% kg või %height% cm, mittestandardne alus või kaup ilma aluseta. Hinna koostab alati juht mõõtude ja fotode põhjal.'
+        chips:
+            - 'Üle %weight% kg'
+            - 'Üle %height% cm'
+            - 'Ilma aluseta'
+            - 'Hind juhilt'
+        steps:
+            - title: Esitage päring
+              text: 'Mõõdud, kaal, aadressid ja fotod.'
+            - title: Juht arvutab hinna
+              text: 'Erimõõdulise kauba hinna annab alati juht.'
+            - title: Kinnitage pakkumine
+              text: 'Pärast hinna kinnitamist lepime kokku pealevõtu.'
+            - title: Pealevõtt ja tarne
+              text: 'Pealevõtu aja lepime kokku pärast hinna kinnitamist.'
+        facts:
+            - label: Kaal
+              value: 'Alus üle %weight% kg'
+            - label: Kõrgus
+              value: 'Üle %height% cm'
+            - label: Alus
+              value: 'Mittestandardne mõõt'
+            - label: Pakend
+              value: 'Kaup ilma aluseta'
+            - label: Hind
+              value: 'Alati juhilt'
+            - label: Piir
+              value: 'Kuni 32 t'
+        price_items:
+            - title: Tegelikud mõõdud
+              text: 'Kauba pikkus, laius ja kõrgus.'
+            - title: Kaal üle standardi
+              text: 'Kaal, mis ületab standardse kaubaaluse piiri.'
+            - title: Kas kaup on alusel
+              text: 'Mittestandardne alus või kaup ilma aluseta.'
+            - title: Marsruut ja laadimine
+              text: 'Aadressid ja kuidas kaupa saab peale võtta.'
+        faq:
+            - q: 'Mis on erimõõduline kaup?'
+              a: 'Kaubaalus üle %weight% kg või %height% cm, mittestandardne alus või kaup ilma aluseta.'
+            - q: 'Kas hind võib tulla kohe?'
+              a: 'Ei. Erimõõdulise kauba hinna koostab alati juht.'
+            - q: 'Mida päringule lisada?'
+              a: 'Mõõdud, kaal, aadressid ja kauba fotod.'
+            - q: 'Millal toimub pealevõtt?'
+              a: 'Pealevõtu aja lepime kokku pärast hinna kinnitamist.'
+            - q: 'Kuhu te erimõõdulist kaupa veate?'
+              a: 'Eestis, Lätis ja Leedus.'
+            - q: 'Kas veate ADR- ja temperatuurikaupu?'
+              a: 'Ei.'

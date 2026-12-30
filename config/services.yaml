@@ -16,6 +16,8 @@ parameters:
     mailjet_enabled:      '%env(bool:MAILJET_ENABLED)%'
     app.registration_open: '%env(bool:default:app.registration_open_default:REGISTRATION_OPEN)%'
     app.registration_open_default: false
+    app.nl_seo_published: '%env(bool:default:app.nl_seo_published_default:NL_SEO_PUBLISHED)%'
+    app.nl_seo_published_default: false
 
 services:
     # default configuration for services in *this* file

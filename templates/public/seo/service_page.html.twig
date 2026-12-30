@@ -3,6 +3,7 @@
 {% block html_lang %}{{ lang }}{% endblock %}
 {% block title %}{{ title }}{% endblock %}
 {% block og_title %}{{ title }}{% endblock %}
+{% block meta_robots %}<meta name="robots" content="{{ indexable ? 'index,follow,max-image-preview:large' : 'noindex,nofollow' }}">{% endblock %}
 {% block meta_description %}<meta name="description" content="{{ meta_description }}">{% endblock %}
 {% block og_description %}{{ meta_description }}{% endblock %}
 {% block canonical %}<link rel="canonical" href="{{ canonical }}">{% endblock %}
@@ -11,13 +12,21 @@
         <link rel="alternate" hreflang="{{ item.lang }}" href="{{ item.href }}">
     {% endfor %}
 {% endblock %}
+{% block og_tags %}
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Hevvi">
+    <meta property="og:title" content="{{ title }}">
+    <meta property="og:description" content="{{ meta_description }}">
+    <meta property="og:url" content="{{ canonical }}">
+    <meta property="og:locale" content="{{ og_locale }}">
+{% endblock %}
 
 {% block head_extra %}
     <script type="application/ld+json">{{ faq_schema|json_encode|raw }}</script>
 {% endblock %}
 
 {% block header %}
-    {% include 'public/_site_header.html.twig' with { header_lang: lang } %}
+    {% include 'public/_site_header.html.twig' with { header_lang: lang, language_alternates: language_alternates } %}
 {% endblock %}
 
 {% block body %}

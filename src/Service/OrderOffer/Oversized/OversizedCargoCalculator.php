@@ -9,6 +9,7 @@ namespace App\Service\OrderOffer\Oversized;
  *
  * Standard pallet footprint: 120 cm (L) × 80 cm (W).
  * Standard pallet height envelope: 188 cm (H).
+ * Standard pallet weight envelope: 900 kg.
  * Maximum allowed cargo height for all types: 270 cm.
  */
 final class OversizedCargoCalculator
@@ -18,6 +19,8 @@ final class OversizedCargoCalculator
     public const float PALLET_WIDTH_CM = 80.0;
 
     public const float PALLET_HEIGHT_CM = 188.0;
+
+    public const float PALLET_MAX_WEIGHT_KG = 900.0;
 
     public const float PALLET_AREA_CM2 = self::PALLET_LENGTH_CM * self::PALLET_WIDTH_CM;
 

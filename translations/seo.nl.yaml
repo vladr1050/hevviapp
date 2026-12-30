@@ -1,0 +1,269 @@
+header:
+    login: Inloggen
+    early_access: Vroege toegang aanvragen
+    registration: Registratie
+    language: Taal
+    home: Hevvi start
+    menu: Menu
+    close: Sluiten
+
+cta:
+    early_access: Vroege toegang aanvragen
+    quote: Prijs aanvragen
+
+footer:
+    services: Diensten
+    pallet_delivery: Palletlevering
+    pallet_transport: Palletransport
+    cargo_delivery: Vrachtvervoer
+    oversized_cargo: Exceptioneel transport
+    terms: Gebruiksvoorwaarden
+    close: Sluiten
+    terms_loading: Laden…
+    terms_error: Voorwaarden konden niet worden geladen.
+
+service:
+    how_title: Hoe het werkt
+    facts_title: Belangrijkste feiten
+    price_title: Wat de prijs beïnvloedt
+    faq_title: Veelgestelde vragen
+    other_title: Andere diensten
+    other:
+        pallet_delivery:
+            title: Palletlevering
+            text: 'Eén of meerdere pallets: prijs direct, ophalen binnen 24 u, levering binnen 48 u.'
+        pallet_transport:
+            title: Palletransport
+            text: 'Voor bedrijven die vaak pallets versturen: account, statussen en één Hevvi-factuur.'
+        cargo_delivery:
+            title: Vrachtvervoer
+            text: 'Zware vracht van 45 kg tot 32 t in Letland, Litouwen en Estland, ook grensoverschrijdend.'
+        oversized_cargo:
+            title: Exceptioneel transport
+            text: 'Een pallet boven %weight% kg of %height% cm, een afwijkende basis, of vracht zonder pallet.'
+    final_early_title: Vraag vroege toegang aan
+    final_early_text: 'Laat een aanvraag achter en we nemen contact op wanneer Hevvi klaar is voor uw vracht.'
+    final_quote_title: Vraag een prijs aan voor uw vracht
+    final_quote_text: 'Deel de vracht en de route — de prijs verschijnt direct of na controle door een manager.'
+
+pages:
+    pallet_delivery:
+        visual: stack
+        title: 'Palletlevering — één of meerdere pallets | Hevvi'
+        description: 'Boek palletlevering: één of meerdere pallets, prijs direct, ophalen binnen 24 u na bevestiging, levering binnen 48 u.'
+        h1: Palletlevering
+        lead: 'Eén of meerdere pallets — van aanvraag tot levering. Prijs direct als een pallet tot %weight% kg weegt en tot %height% cm hoog is.'
+        chips:
+            - 'Pallets'
+            - 'Prijs direct'
+            - 'Ophalen 24 u'
+            - 'Levering 48 u'
+        steps:
+            - title: Vul de pallets in
+              text: 'Afmetingen, gewicht, aantal en adressen.'
+            - title: Ontvang de prijs direct
+              text: 'Een standaardpallet krijgt meteen een prijs.'
+            - title: Bevestig de order
+              text: 'Ophalen binnen 24 u na bevestiging.'
+            - title: Ontvang de levering
+              text: 'Binnen 48 u na ophalen.'
+        facts:
+            - label: Pallets
+              value: '120×80, 120×100, 120×120'
+            - label: Prijs direct
+              value: 'Tot %weight% kg en %height% cm'
+            - label: Ophalen
+              value: 'Binnen 24 u na bevestiging'
+            - label: Levering
+              value: 'Binnen 48 u na ophalen'
+            - label: Zending
+              value: 'Vanaf 45 kg'
+            - label: Route
+              value: 'LV, LT, EE'
+        price_items:
+            - title: Aantal pallets
+              text: 'Hoeveel pallets in één zending zitten.'
+            - title: Gewicht en hoogte
+              text: 'Gewicht en hoogte van de pallet beïnvloeden de berekening.'
+            - title: Route LV/LT/EE
+              text: 'Landen van ophalen en levering.'
+            - title: Adressen en toegang
+              text: 'Laad- en loslocaties.'
+        faq:
+            - q: 'Hoeveel pallets kan ik in één order versturen?'
+              a: 'Eén of meerdere, zolang het totale gewicht binnen 32 t blijft.'
+            - q: 'Wanneer is de prijs direct?'
+              a: 'Als een pallet tot %weight% kg weegt en tot %height% cm hoog is. Anders maakt een manager de offerte.'
+            - q: 'Welke palletmaten werken?'
+              a: '120×80, 120×100 en 120×120 cm.'
+            - q: 'Hoe snel is ophalen en leveren?'
+              a: 'Ophalen binnen 24 u na bevestiging, levering binnen 48 u na ophalen.'
+            - q: 'Waar leveren jullie pallets?'
+              a: 'In Letland, Litouwen en Estland, binnen die landen en ertussen.'
+            - q: 'Vervoeren jullie ADR- of temperatuurgevoelige vracht?'
+              a: 'Nee.'
+    pallet_transport:
+        visual: status
+        title: 'Palletransport voor bedrijven | Hevvi'
+        description: 'Palletransport voor bedrijven die vaak pallets versturen: snelle orders in het account, één Hevvi-factuur, statussen en facturatie op afspraak.'
+        h1: Palletransport
+        lead: 'Voor bedrijven die vaak pallets versturen: een snelle order in het account, betaling op factuur na afspraak, één Hevvi-factuur en zichtbare orderstatussen.'
+        chips:
+            - 'Snelle order'
+            - 'Eén Hevvi-factuur'
+            - 'Statussen in account'
+            - 'LV/LT/EE'
+        steps:
+            - title: Maak de order aan
+              text: 'Pallets, gewicht, adressen.'
+            - title: Ontvang de prijs
+              text: 'Direct voor standaardpallets, of via een manager.'
+            - title: Bevestig en volg
+              text: 'De status is zichtbaar van ophalen tot levering.'
+            - title: Ontvang levering en één Hevvi-factuur
+              text: 'Na levering blijft één Hevvi-factuur voor de dienst over.'
+        facts:
+            - label: Type
+              value: 'Voor bedrijven'
+            - label: Route
+              value: 'Magazijn ↔ klant'
+            - label: Betaling
+              value: 'Factuur op afspraak'
+            - label: Facturatie
+              value: 'Eén Hevvi-factuur'
+            - label: Status
+              value: 'Status in het account'
+            - label: Gebied
+              value: 'LV, LT, EE'
+        price_items:
+            - title: Aantal pallets en gewicht
+              text: 'Hoeveel pallets u verstuurt en wat ze wegen.'
+            - title: Route LV/LT/EE
+              text: 'Landen van ophalen en levering.'
+            - title: Adressen en toegang
+              text: 'Laad- en loslocaties.'
+            - title: Standaard- of afwijkende pallet
+              text: 'Een standaardpallet kan direct een prijs krijgen; afwijkende vracht via een manager.'
+        faq:
+            - q: 'Past Hevvi bij bedrijven die vaak pallets versturen?'
+              a: 'Ja. U plaatst elke zending in het account, en de orderlijst met statussen blijft op één plek. Hevvi maakt per order een factuur en mailt die.'
+            - q: 'Kan een bedrijf op factuur betalen?'
+              a: 'Ja, op afspraak.'
+            - q: 'Komt er één factuur?'
+              a: 'Ja, Hevvi maakt één factuur voor de dienst.'
+            - q: 'Kan ik de status volgen?'
+              a: 'Ja, van ophalen tot levering.'
+            - q: 'Welke routes werken?'
+              a: 'Magazijn naar winkel, magazijn naar klant, ook tussen LV, LT en EE.'
+            - q: 'Vervoeren jullie ADR- of temperatuurgevoelige vracht?'
+              a: 'Nee.'
+    cargo_delivery:
+        visual: trucks
+        title: 'Vrachtvervoer tot 32 t — LV, LT, EE | Hevvi'
+        description: 'Zwaar vrachtvervoer van 45 kg tot 32 t: bouwmaterialen, apparatuur, meubels. In Letland, Litouwen en Estland, ook grensoverschrijdend.'
+        h1: Vrachtvervoer
+        lead: 'Zware vracht van 45 kg tot 32 t — pallets, bouwmaterialen, apparatuur en meubels. In Letland, Litouwen en Estland, ook tussen deze landen.'
+        chips:
+            - '45 kg–32 t'
+            - 'Niet alleen pallets'
+            - 'LV, LT, EE'
+            - 'Levering 48 u'
+        steps:
+            - title: Beschrijf de vracht
+              text: 'Type, gewicht, afmetingen en adressen.'
+            - title: Ontvang de prijs
+              text: 'Direct, of via een manager als de vracht afwijkend is.'
+            - title: Bevestig de order
+              text: 'Ophalen binnen 24 u na bevestiging.'
+            - title: Ontvang de levering
+              text: 'Binnen 48 u na ophalen.'
+        facts:
+            - label: Gewicht
+              value: '45 kg – 32 t'
+            - label: Vracht
+              value: 'Pallets, bouwmaterialen, apparatuur, meubels'
+            - label: Gebied
+              value: 'LV, LT, EE, ook grensoverschrijdend'
+            - label: Ophalen
+              value: 'Binnen 24 u na bevestiging'
+            - label: Timing
+              value: 'Levering binnen 48 u na ophalen'
+            - label: Prijs
+              value: 'Direct of via een manager'
+        price_items:
+            - title: Vrachtgewicht
+              text: 'Het totale zendingsgewicht.'
+            - title: Afmeting en verpakking
+              text: 'Maten en hoe de vracht klaarstaat voor transport.'
+            - title: Route
+              text: 'In Letland, Litouwen en Estland, ook tussen deze landen.'
+            - title: Laden en toegang
+              text: 'Hoe de vracht kan worden opgehaald en gelost.'
+        faq:
+            - q: 'Vervoeren jullie alleen pallets?'
+              a: 'Nee. We vervoeren zware vracht van 45 kg tot 32 t, ook bouwmaterialen, apparatuur en meubels.'
+            - q: 'Waar leveren jullie?'
+              a: 'In Letland, Litouwen en Estland, ook tussen deze landen.'
+            - q: 'Wat is het maximale gewicht?'
+              a: 'Tot 32 t.'
+            - q: 'Hoe snel leveren jullie?'
+              a: 'Ophalen binnen 24 u na bevestiging, levering binnen 48 u na ophalen.'
+            - q: 'Wanneer maakt een manager de prijs?'
+              a: 'Als de vracht geen standaardpallet is, of de route niet automatisch te prijzen is.'
+            - q: 'Vervoeren jullie ADR- of temperatuurgevoelige vracht?'
+              a: 'Nee.'
+    oversized_cargo:
+        visual: form
+        title: 'Exceptioneel transport — offerte via manager | Hevvi'
+        description: 'Exceptionele vracht: een pallet boven %weight% kg of %height% cm, een afwijkende basis, of vracht zonder pallet. Een manager maakt altijd de offerte.'
+        h1: Exceptioneel transport
+        lead: 'Een pallet boven %weight% kg of %height% cm, een afwijkende basis, of vracht zonder pallet. Een manager maakt de offerte altijd op basis van maten en foto’s.'
+        chips:
+            - 'Boven %weight% kg'
+            - 'Boven %height% cm'
+            - 'Zonder pallet'
+            - 'Offerte via manager'
+        steps:
+            - title: Dien een aanvraag in
+              text: 'Afmetingen, gewicht, adressen en foto’s.'
+            - title: Een manager berekent de prijs
+              text: 'Exceptionele vracht krijgt altijd een offerte van een manager.'
+            - title: Bevestig het aanbod
+              text: 'Na akkoord op de prijs spreken we het ophalen af.'
+            - title: Ophalen en levering
+              text: 'Het ophaalmoment spreken we af na bevestiging van de prijs.'
+        facts:
+            - label: Gewicht
+              value: 'Pallet boven %weight% kg'
+            - label: Hoogte
+              value: 'Boven %height% cm'
+            - label: Basis
+              value: 'Afwijkende maat'
+            - label: Verpakking
+              value: 'Vracht zonder pallet'
+            - label: Prijs
+              value: 'Altijd via een manager'
+            - label: Limiet
+              value: 'Tot 32 t'
+        price_items:
+            - title: Werkelijke afmetingen
+              text: 'Lengte, breedte en hoogte van de vracht.'
+            - title: Gewicht boven standaard
+              text: 'Gewicht dat de limiet van een standaardpallet overschrijdt.'
+            - title: Of de vracht op een pallet staat
+              text: 'Een afwijkende basis of vracht zonder pallet.'
+            - title: Route en laden
+              text: 'Adressen en hoe de vracht kan worden opgehaald.'
+        faq:
+            - q: 'Wat is exceptionele vracht?'
+              a: 'Een pallet boven %weight% kg of %height% cm, een afwijkende basis, of vracht zonder pallet.'
+            - q: 'Kan de prijs direct zijn?'
+              a: 'Nee. Exceptionele vracht krijgt altijd een offerte van een manager.'
+            - q: 'Wat moet ik bij de aanvraag voegen?'
+              a: 'Afmetingen, gewicht, adressen en foto’s van de vracht.'
+            - q: 'Wanneer is het ophalen?'
+              a: 'Het ophaalmoment spreken we af na bevestiging van de prijs.'
+            - q: 'Waar leveren jullie exceptionele vracht?'
+              a: 'In Letland, Litouwen en Estland.'
+            - q: 'Vervoeren jullie ADR- of temperatuurgevoelige vracht?'
+              a: 'Nee.'

@@ -4,6 +4,7 @@
  # On mobile the bar is logo, login icon and burger; contacts and CTA live in an overlay menu.
  #}
 {% set header_lang = header_lang|default('en') %}
+{% set language_alternates = language_alternates|default([]) %}
 {% set quote_href = registration_open ? '/registration' : '/#early-access' %}
 {% set header_cta = registration_open ? 'header.registration'|trans({}, 'seo', header_lang) : 'header.early_access'|trans({}, 'seo', header_lang) %}
 <header class="site-header">
@@ -15,7 +16,17 @@
             <a class="site-header__contact" href="tel:+37126166597">+371 26166597</a>
             <a class="site-header__contact" href="mailto:support@hevvi.app">support@hevvi.app</a>
             <div class="site-header__lang" aria-label="{{ 'header.language'|trans({}, 'seo', header_lang) }}">
-                <span class="site-header__lang-current">{{ header_lang|upper }}</span>
+                {% if language_alternates|length > 1 %}
+                    {% for item in language_alternates %}
+                        {% if item.current %}
+                            <span class="site-header__lang-current">{{ item.lang|upper }}</span>
+                        {% else %}
+                            <a class="site-header__lang-link" href="{{ item.href }}" hreflang="{{ item.lang }}" lang="{{ item.lang }}">{{ item.lang|upper }}</a>
+                        {% endif %}
+                    {% endfor %}
+                {% else %}
+                    <span class="site-header__lang-current">{{ header_lang|upper }}</span>
+                {% endif %}
             </div>
             <a class="site-header__cta" href="{{ quote_href }}">{{ header_cta }}</a>
             <a class="site-header__login" href="/login">
@@ -50,10 +61,7 @@
         aria-label="{{ 'header.menu'|trans({}, 'seo', header_lang) }}"
     >
         <div class="site-header__panel-top">
-            <div class="site-header__lang" aria-label="{{ 'header.language'|trans({}, 'seo', header_lang) }}">
-                <span class="site-header__lang-label">{{ 'header.language'|trans({}, 'seo', header_lang) }}</span>
-                <span class="site-header__lang-current">{{ header_lang|upper }}</span>
-            </div>
+            <span class="site-header__lang-label">{{ 'header.language'|trans({}, 'seo', header_lang) }}</span>
             <button
                 type="button"
                 class="site-header__close"
@@ -62,6 +70,19 @@
             >
                 ×
             </button>
+        </div>
+        <div class="site-header__lang site-header__lang--panel" aria-label="{{ 'header.language'|trans({}, 'seo', header_lang) }}">
+            {% if language_alternates|length > 1 %}
+                {% for item in language_alternates %}
+                    {% if item.current %}
+                        <span class="site-header__lang-current">{{ item.lang|upper }}</span>
+                    {% else %}
+                        <a class="site-header__lang-link" href="{{ item.href }}" hreflang="{{ item.lang }}" lang="{{ item.lang }}">{{ item.lang|upper }}</a>
+                    {% endif %}
+                {% endfor %}
+            {% else %}
+                <span class="site-header__lang-current">{{ header_lang|upper }}</span>
+            {% endif %}
         </div>
         <a class="site-header__contact" href="tel:+37126166597">+371 26166597</a>
         <a class="site-header__contact" href="mailto:support@hevvi.app">support@hevvi.app</a>
