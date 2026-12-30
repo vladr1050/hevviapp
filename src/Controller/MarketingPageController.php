@@ -65,7 +65,7 @@ final class MarketingPageController extends AbstractController
                         'body' => 'Cenu ietekmē paņemšanas un piegādes zona, kopējais svars, palešu vietas un tas, vai krava ir nestandarta. Aprēķins notiek automātiski, lai jūs redzētu kopējo summu pirms apstiprinājuma.',
                     ],
                     [
-                        'h2' => 'Saistītie pakalpojumi',
+                        'h2' => 'Citi pakalpojumi',
                         'body' => 'Papildus palešu pārvadājumiem Hevvi nodrošina arī vispārēju kravu piegādi Latvijā un nestandarta kravu piegādi, kad gabarīti pārsniedz standarta palešu izmēru.',
                     ],
                 ],
